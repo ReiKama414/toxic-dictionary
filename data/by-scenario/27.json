@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01266",
+    "base_id": "G27-01",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "復活後的行動還有進步空間呢。",
+      "ja": "復活後の動きにはまだ伸びしろがありますね。",
+      "ko": "부활 후 움직임, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการเล่นหลังเกิดใหม่ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01267",
+    "base_id": "G27-01",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，復活後的行動還有進步空間呢。",
+      "ja": "正直なところ、復活後の動きにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 부활 후 움직임, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเล่นหลังเกิดใหม่ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01268",
+    "base_id": "G27-01",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，復活後的行動還有進步空間呢。",
+      "ja": "この試合に限って言えば、復活後の動きにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 부활 후 움직임, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเล่นหลังเกิดใหม่ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01269",
+    "base_id": "G27-01",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，復活後的行動還有進步空間呢。",
+      "ja": "別の角度から考えると、復活後の動きにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 부활 후 움직임, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเล่นหลังเกิดใหม่ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01270",
+    "base_id": "G27-02",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "復活後的行動真是讓人大開眼界。",
+      "ja": "復活後の動きには驚かされますね。",
+      "ko": "부활 후 움직임, 정말 놀랍네요.",
+      "th": "เรื่องการเล่นหลังเกิดใหม่นี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to post-respawn decisions was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01271",
+    "base_id": "G27-02",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，復活後的行動真是讓人大開眼界。",
+      "ja": "正直なところ、復活後の動きには驚かされますね。",
+      "ko": "솔직히 말해서, 부활 후 움직임, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเล่นหลังเกิดใหม่นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to post-respawn decisions was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01272",
+    "base_id": "G27-02",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，復活後的行動真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、復活後の動きには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 부활 후 움직임, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเล่นหลังเกิดใหม่นี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to post-respawn decisions was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01273",
+    "base_id": "G27-02",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，復活後的行動真是讓人大開眼界。",
+      "ja": "別の角度から考えると、復活後の動きには驚かされますね。",
+      "ko": "다른 관점에서 보면, 부활 후 움직임, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเล่นหลังเกิดใหม่นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to post-respawn decisions was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01274",
+    "base_id": "G27-03",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對復活後的行動的理解不太一樣。",
+      "ja": "復活後の動きについての認識が違うようですね。",
+      "ko": "부활 후 움직임에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการเล่นหลังเกิดใหม่ต่างกันนะ",
+      "en": "Apparently we have different ideas about post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01275",
+    "base_id": "G27-03",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對復活後的行動的理解不太一樣。",
+      "ja": "正直なところ、復活後の動きについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 부활 후 움직임에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการเล่นหลังเกิดใหม่ต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01276",
+    "base_id": "G27-03",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對復活後的行動的理解不太一樣。",
+      "ja": "この試合に限って言えば、復活後の動きについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 부활 후 움직임에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการเล่นหลังเกิดใหม่ต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01277",
+    "base_id": "G27-03",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對復活後的行動的理解不太一樣。",
+      "ja": "別の角度から考えると、復活後の動きについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 부활 후 움직임에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการเล่นหลังเกิดใหม่ต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01278",
+    "base_id": "G27-04",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下復活後的行動？",
+      "ja": "まず復活後の動きを見直してみませんか？",
+      "ko": "먼저 부활 후 움직임부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการเล่นหลังเกิดใหม่ก่อนดีไหม",
+      "en": "Shall we reconsider post-respawn decisions first?"
+    }
+  },
+  {
+    "id": "TD-01279",
+    "base_id": "G27-04",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下復活後的行動？",
+      "ja": "正直なところ、まず復活後の動きを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 부활 후 움직임부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการเล่นหลังเกิดใหม่ก่อนดีไหม",
+      "en": "Frankly, shall we reconsider post-respawn decisions first?"
+    }
+  },
+  {
+    "id": "TD-01280",
+    "base_id": "G27-04",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下復活後的行動？",
+      "ja": "この試合に限って言えば、まず復活後の動きを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 부활 후 움직임부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการเล่นหลังเกิดใหม่ก่อนดีไหม",
+      "en": "In this match, shall we reconsider post-respawn decisions first?"
+    }
+  },
+  {
+    "id": "TD-01281",
+    "base_id": "G27-04",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下復活後的行動？",
+      "ja": "別の角度から考えると、まず復活後の動きを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 부활 후 움직임부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการเล่นหลังเกิดใหม่ก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider post-respawn decisions first?"
+    }
+  },
+  {
+    "id": "TD-01282",
+    "base_id": "G27-05",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了復活後的行動。",
+      "ja": "自信だけでは復活後の動きは改善しませんよ。",
+      "ko": "자신감만으로는 부활 후 움직임이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นหลังเกิดใหม่ดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01283",
+    "base_id": "G27-05",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了復活後的行動。",
+      "ja": "正直なところ、自信だけでは復活後の動きは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 부활 후 움직임이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นหลังเกิดใหม่ดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01284",
+    "base_id": "G27-05",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了復活後的行動。",
+      "ja": "この試合に限って言えば、自信だけでは復活後の動きは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 부활 후 움직임이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นหลังเกิดใหม่ดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01285",
+    "base_id": "G27-05",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了復活後的行動。",
+      "ja": "別の角度から考えると、自信だけでは復活後の動きは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 부활 후 움직임이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นหลังเกิดใหม่ดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01286",
+    "base_id": "G27-06",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善復活後的行動。",
+      "ja": "言い争うより復活後の動きを改善したいですね。",
+      "ko": "말싸움보다는 부활 후 움직임 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นหลังเกิดใหม่มากกว่า",
+      "en": "I'd rather improve post-respawn decisions than argue."
+    }
+  },
+  {
+    "id": "TD-01287",
+    "base_id": "G27-06",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善復活後的行動。",
+      "ja": "正直なところ、言い争うより復活後の動きを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 부활 후 움직임 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นหลังเกิดใหม่มากกว่า",
+      "en": "Frankly, i'd rather improve post-respawn decisions than argue."
+    }
+  },
+  {
+    "id": "TD-01288",
+    "base_id": "G27-06",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善復活後的行動。",
+      "ja": "この試合に限って言えば、言い争うより復活後の動きを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 부활 후 움직임 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นหลังเกิดใหม่มากกว่า",
+      "en": "In this match, i'd rather improve post-respawn decisions than argue."
+    }
+  },
+  {
+    "id": "TD-01289",
+    "base_id": "G27-06",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善復活後的行動。",
+      "ja": "別の角度から考えると、言い争うより復活後の動きを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 부활 후 움직임 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นหลังเกิดใหม่มากกว่า",
+      "en": "Looking at it another way, i'd rather improve post-respawn decisions than argue."
+    }
+  },
+  {
+    "id": "TD-01290",
+    "base_id": "G27-07",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的復活後的行動能更有說服力。",
+      "ja": "次は復活後の動きでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 부활 후 움직임에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการเล่นหลังเกิดใหม่ได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01291",
+    "base_id": "G27-07",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的復活後的行動能更有說服力。",
+      "ja": "正直なところ、次は復活後の動きでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 부활 후 움직임에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการเล่นหลังเกิดใหม่ได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01292",
+    "base_id": "G27-07",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的復活後的行動能更有說服力。",
+      "ja": "この試合に限って言えば、次は復活後の動きでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 부활 후 움직임에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการเล่นหลังเกิดใหม่ได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01293",
+    "base_id": "G27-07",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的復活後的行動能更有說服力。",
+      "ja": "別の角度から考えると、次は復活後の動きでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 부활 후 움직임에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการเล่นหลังเกิดใหม่ได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01294",
+    "base_id": "G27-08",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "復活後的行動似乎不是我們今天的強項。",
+      "ja": "今日は復活後の動きが得意とは言えなさそうですね。",
+      "ko": "오늘은 부활 후 움직임이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการเล่นหลังเกิดใหม่จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently post-respawn decisions isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01295",
+    "base_id": "G27-08",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，復活後的行動似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は復活後の動きが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 부활 후 움직임이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการเล่นหลังเกิดใหม่จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently post-respawn decisions isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01296",
+    "base_id": "G27-08",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，復活後的行動似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は復活後の動きが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 부활 후 움직임이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการเล่นหลังเกิดใหม่จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently post-respawn decisions isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01297",
+    "base_id": "G27-08",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，復活後的行動似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は復活後の動きが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 부활 후 움직임이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการเล่นหลังเกิดใหม่จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently post-respawn decisions isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01298",
+    "base_id": "G27-09",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把復活後的行動做好，再談其他的吧。",
+      "ja": "まず復活後の動きをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 부활 후 움직임부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการเล่นหลังเกิดใหม่ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get post-respawn decisions right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01299",
+    "base_id": "G27-09",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把復活後的行動做好，再談其他的吧。",
+      "ja": "正直なところ、まず復活後の動きをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 부활 후 움직임부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการเล่นหลังเกิดใหม่ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get post-respawn decisions right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01300",
+    "base_id": "G27-09",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把復活後的行動做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず復活後の動きをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 부활 후 움직임부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการเล่นหลังเกิดใหม่ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get post-respawn decisions right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01301",
+    "base_id": "G27-09",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把復活後的行動做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず復活後の動きをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 부활 후 움직임부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการเล่นหลังเกิดใหม่ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get post-respawn decisions right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01302",
+    "base_id": "G27-10",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的復活後的行動嗎？真有意思。",
+      "ja": "これが私たちの復活後の動きですか。面白いですね。",
+      "ko": "이게 우리 팀의 부활 후 움직임인가요? 흥미롭네요.",
+      "th": "นี่คือการเล่นหลังเกิดใหม่ของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our post-respawn decisions? Interesting."
+    }
+  },
+  {
+    "id": "TD-01303",
+    "base_id": "G27-10",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的復活後的行動嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの復活後の動きですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 부활 후 움직임인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการเล่นหลังเกิดใหม่ของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our post-respawn decisions? Interesting."
+    }
+  },
+  {
+    "id": "TD-01304",
+    "base_id": "G27-10",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的復活後的行動嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの復活後の動きですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 부활 후 움직임인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการเล่นหลังเกิดใหม่ของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our post-respawn decisions? Interesting."
+    }
+  },
+  {
+    "id": "TD-01305",
+    "base_id": "G27-10",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的復活後的行動嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの復活後の動きですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 부활 후 움직임인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการเล่นหลังเกิดใหม่ของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our post-respawn decisions? Interesting."
+    }
+  },
+  {
+    "id": "TD-01306",
+    "base_id": "G27-11",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "復活後的行動需要的是行動，不是藉口。",
+      "ja": "復活後の動きに必要なのは行動であって、言い訳ではありません。",
+      "ko": "부활 후 움직임에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการเล่นหลังเกิดใหม่ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What post-respawn decisions needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01307",
+    "base_id": "G27-11",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，復活後的行動需要的是行動，不是藉口。",
+      "ja": "正直なところ、復活後の動きに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 부활 후 움직임에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเล่นหลังเกิดใหม่ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what post-respawn decisions needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01308",
+    "base_id": "G27-11",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，復活後的行動需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、復活後の動きに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 부활 후 움직임에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเล่นหลังเกิดใหม่ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what post-respawn decisions needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01309",
+    "base_id": "G27-11",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，復活後的行動需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、復活後の動きに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 부활 후 움직임에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเล่นหลังเกิดใหม่ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what post-respawn decisions needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01310",
+    "base_id": "G27-12",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的復活後的行動。",
+      "ja": "もっと効果的な復活後の動きを見たいですね。",
+      "ko": "좀 더 효과적인 부활 후 움직임을 보고 싶네요.",
+      "th": "อยากเห็นการเล่นหลังเกิดใหม่ที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01311",
+    "base_id": "G27-12",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的復活後的行動。",
+      "ja": "正直なところ、もっと効果的な復活後の動きを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 부활 후 움직임을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการเล่นหลังเกิดใหม่ที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01312",
+    "base_id": "G27-12",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的復活後的行動。",
+      "ja": "この試合に限って言えば、もっと効果的な復活後の動きを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 부활 후 움직임을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการเล่นหลังเกิดใหม่ที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective post-respawn decisions."
+    }
+  },
+  {
+    "id": "TD-01313",
+    "base_id": "G27-12",
+    "category": "遊戲情境",
+    "scenario": "復活後的行動",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "復活後的行動",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的復活後的行動。",
+      "ja": "別の角度から考えると、もっと効果的な復活後の動きを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 부활 후 움직임을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการเล่นหลังเกิดใหม่ที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective post-respawn decisions."
+    }
+  }
+]

@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00546",
+    "base_id": "G12-01",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "支援還有進步空間呢。",
+      "ja": "味方への援護にはまだ伸びしろがありますね。",
+      "ko": "아군 지원, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการช่วยเพื่อนร่วมทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00547",
+    "base_id": "G12-01",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，支援還有進步空間呢。",
+      "ja": "正直なところ、味方への援護にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 아군 지원, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการช่วยเพื่อนร่วมทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00548",
+    "base_id": "G12-01",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，支援還有進步空間呢。",
+      "ja": "この試合に限って言えば、味方への援護にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 아군 지원, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการช่วยเพื่อนร่วมทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00549",
+    "base_id": "G12-01",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，支援還有進步空間呢。",
+      "ja": "別の角度から考えると、味方への援護にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 아군 지원, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการช่วยเพื่อนร่วมทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00550",
+    "base_id": "G12-02",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "支援真是讓人大開眼界。",
+      "ja": "味方への援護には驚かされますね。",
+      "ko": "아군 지원, 정말 놀랍네요.",
+      "th": "เรื่องการช่วยเพื่อนร่วมทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to supporting teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00551",
+    "base_id": "G12-02",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，支援真是讓人大開眼界。",
+      "ja": "正直なところ、味方への援護には驚かされますね。",
+      "ko": "솔직히 말해서, 아군 지원, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการช่วยเพื่อนร่วมทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to supporting teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00552",
+    "base_id": "G12-02",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，支援真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、味方への援護には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 아군 지원, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการช่วยเพื่อนร่วมทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to supporting teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00553",
+    "base_id": "G12-02",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，支援真是讓人大開眼界。",
+      "ja": "別の角度から考えると、味方への援護には驚かされますね。",
+      "ko": "다른 관점에서 보면, 아군 지원, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการช่วยเพื่อนร่วมทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to supporting teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00554",
+    "base_id": "G12-03",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對支援的理解不太一樣。",
+      "ja": "味方への援護についての認識が違うようですね。",
+      "ko": "아군 지원에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการช่วยเพื่อนร่วมทีมต่างกันนะ",
+      "en": "Apparently we have different ideas about supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00555",
+    "base_id": "G12-03",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對支援的理解不太一樣。",
+      "ja": "正直なところ、味方への援護についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 아군 지원에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการช่วยเพื่อนร่วมทีมต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00556",
+    "base_id": "G12-03",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對支援的理解不太一樣。",
+      "ja": "この試合に限って言えば、味方への援護についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 아군 지원에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการช่วยเพื่อนร่วมทีมต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00557",
+    "base_id": "G12-03",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對支援的理解不太一樣。",
+      "ja": "別の角度から考えると、味方への援護についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 아군 지원에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการช่วยเพื่อนร่วมทีมต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00558",
+    "base_id": "G12-04",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下支援？",
+      "ja": "まず味方への援護を見直してみませんか？",
+      "ko": "먼저 아군 지원부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการช่วยเพื่อนร่วมทีมก่อนดีไหม",
+      "en": "Shall we reconsider supporting teammates first?"
+    }
+  },
+  {
+    "id": "TD-00559",
+    "base_id": "G12-04",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下支援？",
+      "ja": "正直なところ、まず味方への援護を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 아군 지원부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการช่วยเพื่อนร่วมทีมก่อนดีไหม",
+      "en": "Frankly, shall we reconsider supporting teammates first?"
+    }
+  },
+  {
+    "id": "TD-00560",
+    "base_id": "G12-04",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下支援？",
+      "ja": "この試合に限って言えば、まず味方への援護を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 아군 지원부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการช่วยเพื่อนร่วมทีมก่อนดีไหม",
+      "en": "In this match, shall we reconsider supporting teammates first?"
+    }
+  },
+  {
+    "id": "TD-00561",
+    "base_id": "G12-04",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下支援？",
+      "ja": "別の角度から考えると、まず味方への援護を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 아군 지원부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการช่วยเพื่อนร่วมทีมก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider supporting teammates first?"
+    }
+  },
+  {
+    "id": "TD-00562",
+    "base_id": "G12-05",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了支援。",
+      "ja": "自信だけでは味方への援護は改善しませんよ。",
+      "ko": "자신감만으로는 아군 지원이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การช่วยเพื่อนร่วมทีมดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00563",
+    "base_id": "G12-05",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了支援。",
+      "ja": "正直なところ、自信だけでは味方への援護は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 아군 지원이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การช่วยเพื่อนร่วมทีมดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00564",
+    "base_id": "G12-05",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了支援。",
+      "ja": "この試合に限って言えば、自信だけでは味方への援護は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 아군 지원이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การช่วยเพื่อนร่วมทีมดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00565",
+    "base_id": "G12-05",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了支援。",
+      "ja": "別の角度から考えると、自信だけでは味方への援護は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 아군 지원이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การช่วยเพื่อนร่วมทีมดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00566",
+    "base_id": "G12-06",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善支援。",
+      "ja": "言い争うより味方への援護を改善したいですね。",
+      "ko": "말싸움보다는 아군 지원 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการช่วยเพื่อนร่วมทีมมากกว่า",
+      "en": "I'd rather improve supporting teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00567",
+    "base_id": "G12-06",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善支援。",
+      "ja": "正直なところ、言い争うより味方への援護を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 아군 지원 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการช่วยเพื่อนร่วมทีมมากกว่า",
+      "en": "Frankly, i'd rather improve supporting teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00568",
+    "base_id": "G12-06",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善支援。",
+      "ja": "この試合に限って言えば、言い争うより味方への援護を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 아군 지원 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการช่วยเพื่อนร่วมทีมมากกว่า",
+      "en": "In this match, i'd rather improve supporting teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00569",
+    "base_id": "G12-06",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善支援。",
+      "ja": "別の角度から考えると、言い争うより味方への援護を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 아군 지원 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการช่วยเพื่อนร่วมทีมมากกว่า",
+      "en": "Looking at it another way, i'd rather improve supporting teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00570",
+    "base_id": "G12-07",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的支援能更有說服力。",
+      "ja": "次は味方への援護でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 아군 지원에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการช่วยเพื่อนร่วมทีมได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00571",
+    "base_id": "G12-07",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的支援能更有說服力。",
+      "ja": "正直なところ、次は味方への援護でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 아군 지원에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการช่วยเพื่อนร่วมทีมได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00572",
+    "base_id": "G12-07",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的支援能更有說服力。",
+      "ja": "この試合に限って言えば、次は味方への援護でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 아군 지원에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการช่วยเพื่อนร่วมทีมได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00573",
+    "base_id": "G12-07",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的支援能更有說服力。",
+      "ja": "別の角度から考えると、次は味方への援護でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 아군 지원에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการช่วยเพื่อนร่วมทีมได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00574",
+    "base_id": "G12-08",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "支援似乎不是我們今天的強項。",
+      "ja": "今日は味方への援護が得意とは言えなさそうですね。",
+      "ko": "오늘은 아군 지원이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการช่วยเพื่อนร่วมทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently supporting teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00575",
+    "base_id": "G12-08",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，支援似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は味方への援護が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 아군 지원이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการช่วยเพื่อนร่วมทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently supporting teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00576",
+    "base_id": "G12-08",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，支援似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は味方への援護が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 아군 지원이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการช่วยเพื่อนร่วมทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently supporting teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00577",
+    "base_id": "G12-08",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，支援似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は味方への援護が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 아군 지원이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการช่วยเพื่อนร่วมทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently supporting teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00578",
+    "base_id": "G12-09",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把支援做好，再談其他的吧。",
+      "ja": "まず味方への援護をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 아군 지원부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการช่วยเพื่อนร่วมทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get supporting teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00579",
+    "base_id": "G12-09",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把支援做好，再談其他的吧。",
+      "ja": "正直なところ、まず味方への援護をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 아군 지원부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการช่วยเพื่อนร่วมทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get supporting teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00580",
+    "base_id": "G12-09",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把支援做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず味方への援護をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 아군 지원부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการช่วยเพื่อนร่วมทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get supporting teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00581",
+    "base_id": "G12-09",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把支援做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず味方への援護をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 아군 지원부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการช่วยเพื่อนร่วมทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get supporting teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00582",
+    "base_id": "G12-10",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的支援嗎？真有意思。",
+      "ja": "これが私たちの味方への援護ですか。面白いですね。",
+      "ko": "이게 우리 팀의 아군 지원인가요? 흥미롭네요.",
+      "th": "นี่คือการช่วยเพื่อนร่วมทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our supporting teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00583",
+    "base_id": "G12-10",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的支援嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの味方への援護ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 아군 지원인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการช่วยเพื่อนร่วมทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our supporting teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00584",
+    "base_id": "G12-10",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的支援嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの味方への援護ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 아군 지원인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการช่วยเพื่อนร่วมทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our supporting teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00585",
+    "base_id": "G12-10",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的支援嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの味方への援護ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 아군 지원인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการช่วยเพื่อนร่วมทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our supporting teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00586",
+    "base_id": "G12-11",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "支援需要的是行動，不是藉口。",
+      "ja": "味方への援護に必要なのは行動であって、言い訳ではありません。",
+      "ko": "아군 지원에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการช่วยเพื่อนร่วมทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What supporting teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00587",
+    "base_id": "G12-11",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，支援需要的是行動，不是藉口。",
+      "ja": "正直なところ、味方への援護に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 아군 지원에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการช่วยเพื่อนร่วมทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what supporting teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00588",
+    "base_id": "G12-11",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，支援需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、味方への援護に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 아군 지원에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการช่วยเพื่อนร่วมทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what supporting teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00589",
+    "base_id": "G12-11",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，支援需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、味方への援護に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 아군 지원에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการช่วยเพื่อนร่วมทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what supporting teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00590",
+    "base_id": "G12-12",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的支援。",
+      "ja": "もっと効果的な味方への援護を見たいですね。",
+      "ko": "좀 더 효과적인 아군 지원을 보고 싶네요.",
+      "th": "อยากเห็นการช่วยเพื่อนร่วมทีมที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00591",
+    "base_id": "G12-12",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的支援。",
+      "ja": "正直なところ、もっと効果的な味方への援護を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 아군 지원을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการช่วยเพื่อนร่วมทีมที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00592",
+    "base_id": "G12-12",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的支援。",
+      "ja": "この試合に限って言えば、もっと効果的な味方への援護を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 아군 지원을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการช่วยเพื่อนร่วมทีมที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective supporting teammates."
+    }
+  },
+  {
+    "id": "TD-00593",
+    "base_id": "G12-12",
+    "category": "遊戲情境",
+    "scenario": "支援",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "支援",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的支援。",
+      "ja": "別の角度から考えると、もっと効果的な味方への援護を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 아군 지원을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการช่วยเพื่อนร่วมทีมที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective supporting teammates."
+    }
+  }
+]

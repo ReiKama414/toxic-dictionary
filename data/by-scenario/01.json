@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00018",
+    "base_id": "G01-01",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "團隊合作還有進步空間呢。",
+      "ja": "チームワークにはまだ伸びしろがありますね。",
+      "ko": "팀워크, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการเล่นเป็นทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in teamwork."
+    }
+  },
+  {
+    "id": "TD-00019",
+    "base_id": "G01-01",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，團隊合作還有進步空間呢。",
+      "ja": "正直なところ、チームワークにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 팀워크, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเล่นเป็นทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in teamwork."
+    }
+  },
+  {
+    "id": "TD-00020",
+    "base_id": "G01-01",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，團隊合作還有進步空間呢。",
+      "ja": "この試合に限って言えば、チームワークにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 팀워크, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเล่นเป็นทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in teamwork."
+    }
+  },
+  {
+    "id": "TD-00021",
+    "base_id": "G01-01",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，團隊合作還有進步空間呢。",
+      "ja": "別の角度から考えると、チームワークにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 팀워크, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเล่นเป็นทีมยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in teamwork."
+    }
+  },
+  {
+    "id": "TD-00022",
+    "base_id": "G01-02",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "團隊合作真是讓人大開眼界。",
+      "ja": "チームワークには驚かされますね。",
+      "ko": "팀워크, 정말 놀랍네요.",
+      "th": "เรื่องการเล่นเป็นทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to teamwork was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00023",
+    "base_id": "G01-02",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，團隊合作真是讓人大開眼界。",
+      "ja": "正直なところ、チームワークには驚かされますね。",
+      "ko": "솔직히 말해서, 팀워크, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเล่นเป็นทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to teamwork was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00024",
+    "base_id": "G01-02",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，團隊合作真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、チームワークには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 팀워크, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเล่นเป็นทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to teamwork was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00025",
+    "base_id": "G01-02",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，團隊合作真是讓人大開眼界。",
+      "ja": "別の角度から考えると、チームワークには驚かされますね。",
+      "ko": "다른 관점에서 보면, 팀워크, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเล่นเป็นทีมนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to teamwork was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00026",
+    "base_id": "G01-03",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對團隊合作的理解不太一樣。",
+      "ja": "チームワークについての認識が違うようですね。",
+      "ko": "팀워크에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการเล่นเป็นทีมต่างกันนะ",
+      "en": "Apparently we have different ideas about teamwork."
+    }
+  },
+  {
+    "id": "TD-00027",
+    "base_id": "G01-03",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對團隊合作的理解不太一樣。",
+      "ja": "正直なところ、チームワークについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 팀워크에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการเล่นเป็นทีมต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about teamwork."
+    }
+  },
+  {
+    "id": "TD-00028",
+    "base_id": "G01-03",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對團隊合作的理解不太一樣。",
+      "ja": "この試合に限って言えば、チームワークについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 팀워크에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการเล่นเป็นทีมต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about teamwork."
+    }
+  },
+  {
+    "id": "TD-00029",
+    "base_id": "G01-03",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對團隊合作的理解不太一樣。",
+      "ja": "別の角度から考えると、チームワークについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 팀워크에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการเล่นเป็นทีมต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about teamwork."
+    }
+  },
+  {
+    "id": "TD-00030",
+    "base_id": "G01-04",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下團隊合作？",
+      "ja": "まずチームワークを見直してみませんか？",
+      "ko": "먼저 팀워크부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการเล่นเป็นทีมก่อนดีไหม",
+      "en": "Shall we reconsider teamwork first?"
+    }
+  },
+  {
+    "id": "TD-00031",
+    "base_id": "G01-04",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下團隊合作？",
+      "ja": "正直なところ、まずチームワークを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 팀워크부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการเล่นเป็นทีมก่อนดีไหม",
+      "en": "Frankly, shall we reconsider teamwork first?"
+    }
+  },
+  {
+    "id": "TD-00032",
+    "base_id": "G01-04",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下團隊合作？",
+      "ja": "この試合に限って言えば、まずチームワークを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 팀워크부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการเล่นเป็นทีมก่อนดีไหม",
+      "en": "In this match, shall we reconsider teamwork first?"
+    }
+  },
+  {
+    "id": "TD-00033",
+    "base_id": "G01-04",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下團隊合作？",
+      "ja": "別の角度から考えると、まずチームワークを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 팀워크부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการเล่นเป็นทีมก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider teamwork first?"
+    }
+  },
+  {
+    "id": "TD-00034",
+    "base_id": "G01-05",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了團隊合作。",
+      "ja": "自信だけではチームワークは改善しませんよ。",
+      "ko": "자신감만으로는 팀워크가든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นเป็นทีมดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve teamwork."
+    }
+  },
+  {
+    "id": "TD-00035",
+    "base_id": "G01-05",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了團隊合作。",
+      "ja": "正直なところ、自信だけではチームワークは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 팀워크가든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นเป็นทีมดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve teamwork."
+    }
+  },
+  {
+    "id": "TD-00036",
+    "base_id": "G01-05",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了團隊合作。",
+      "ja": "この試合に限って言えば、自信だけではチームワークは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 팀워크가든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นเป็นทีมดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve teamwork."
+    }
+  },
+  {
+    "id": "TD-00037",
+    "base_id": "G01-05",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了團隊合作。",
+      "ja": "別の角度から考えると、自信だけではチームワークは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 팀워크가든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเล่นเป็นทีมดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve teamwork."
+    }
+  },
+  {
+    "id": "TD-00038",
+    "base_id": "G01-06",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善團隊合作。",
+      "ja": "言い争うよりチームワークを改善したいですね。",
+      "ko": "말싸움보다는 팀워크 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นเป็นทีมมากกว่า",
+      "en": "I'd rather improve teamwork than argue."
+    }
+  },
+  {
+    "id": "TD-00039",
+    "base_id": "G01-06",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善團隊合作。",
+      "ja": "正直なところ、言い争うよりチームワークを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 팀워크 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นเป็นทีมมากกว่า",
+      "en": "Frankly, i'd rather improve teamwork than argue."
+    }
+  },
+  {
+    "id": "TD-00040",
+    "base_id": "G01-06",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善團隊合作。",
+      "ja": "この試合に限って言えば、言い争うよりチームワークを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 팀워크 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นเป็นทีมมากกว่า",
+      "en": "In this match, i'd rather improve teamwork than argue."
+    }
+  },
+  {
+    "id": "TD-00041",
+    "base_id": "G01-06",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善團隊合作。",
+      "ja": "別の角度から考えると、言い争うよりチームワークを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 팀워크 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเล่นเป็นทีมมากกว่า",
+      "en": "Looking at it another way, i'd rather improve teamwork than argue."
+    }
+  },
+  {
+    "id": "TD-00042",
+    "base_id": "G01-07",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的團隊合作能更有說服力。",
+      "ja": "次はチームワークでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 팀워크에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการเล่นเป็นทีมได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing teamwork."
+    }
+  },
+  {
+    "id": "TD-00043",
+    "base_id": "G01-07",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的團隊合作能更有說服力。",
+      "ja": "正直なところ、次はチームワークでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 팀워크에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการเล่นเป็นทีมได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing teamwork."
+    }
+  },
+  {
+    "id": "TD-00044",
+    "base_id": "G01-07",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的團隊合作能更有說服力。",
+      "ja": "この試合に限って言えば、次はチームワークでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 팀워크에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการเล่นเป็นทีมได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing teamwork."
+    }
+  },
+  {
+    "id": "TD-00045",
+    "base_id": "G01-07",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的團隊合作能更有說服力。",
+      "ja": "別の角度から考えると、次はチームワークでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 팀워크에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการเล่นเป็นทีมได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing teamwork."
+    }
+  },
+  {
+    "id": "TD-00046",
+    "base_id": "G01-08",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "團隊合作似乎不是我們今天的強項。",
+      "ja": "今日はチームワークが得意とは言えなさそうですね。",
+      "ko": "오늘은 팀워크가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการเล่นเป็นทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently teamwork isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00047",
+    "base_id": "G01-08",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，團隊合作似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はチームワークが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 팀워크가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการเล่นเป็นทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently teamwork isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00048",
+    "base_id": "G01-08",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，團隊合作似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はチームワークが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 팀워크가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการเล่นเป็นทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently teamwork isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00049",
+    "base_id": "G01-08",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，團隊合作似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はチームワークが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 팀워크가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการเล่นเป็นทีมจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently teamwork isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00050",
+    "base_id": "G01-09",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把團隊合作做好，再談其他的吧。",
+      "ja": "まずチームワークをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 팀워크부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการเล่นเป็นทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get teamwork right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00051",
+    "base_id": "G01-09",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把團隊合作做好，再談其他的吧。",
+      "ja": "正直なところ、まずチームワークをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 팀워크부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการเล่นเป็นทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get teamwork right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00052",
+    "base_id": "G01-09",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把團隊合作做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずチームワークをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 팀워크부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการเล่นเป็นทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get teamwork right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00053",
+    "base_id": "G01-09",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把團隊合作做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずチームワークをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 팀워크부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการเล่นเป็นทีมให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get teamwork right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00054",
+    "base_id": "G01-10",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的團隊合作嗎？真有意思。",
+      "ja": "これが私たちのチームワークですか。面白いですね。",
+      "ko": "이게 우리 팀의 팀워크인가요? 흥미롭네요.",
+      "th": "นี่คือการเล่นเป็นทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our teamwork? Interesting."
+    }
+  },
+  {
+    "id": "TD-00055",
+    "base_id": "G01-10",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的團隊合作嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのチームワークですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 팀워크인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการเล่นเป็นทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our teamwork? Interesting."
+    }
+  },
+  {
+    "id": "TD-00056",
+    "base_id": "G01-10",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的團隊合作嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのチームワークですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 팀워크인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการเล่นเป็นทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our teamwork? Interesting."
+    }
+  },
+  {
+    "id": "TD-00057",
+    "base_id": "G01-10",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的團隊合作嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのチームワークですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 팀워크인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการเล่นเป็นทีมของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our teamwork? Interesting."
+    }
+  },
+  {
+    "id": "TD-00058",
+    "base_id": "G01-11",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "團隊合作需要的是行動，不是藉口。",
+      "ja": "チームワークに必要なのは行動であって、言い訳ではありません。",
+      "ko": "팀워크에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการเล่นเป็นทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What teamwork needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00059",
+    "base_id": "G01-11",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，團隊合作需要的是行動，不是藉口。",
+      "ja": "正直なところ、チームワークに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 팀워크에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเล่นเป็นทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what teamwork needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00060",
+    "base_id": "G01-11",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，團隊合作需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、チームワークに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 팀워크에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเล่นเป็นทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what teamwork needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00061",
+    "base_id": "G01-11",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，團隊合作需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、チームワークに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 팀워크에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเล่นเป็นทีมต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what teamwork needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00062",
+    "base_id": "G01-12",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的團隊合作。",
+      "ja": "もっと効果的なチームワークを見たいですね。",
+      "ko": "좀 더 효과적인 팀워크를 보고 싶네요.",
+      "th": "อยากเห็นการเล่นเป็นทีมที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective teamwork."
+    }
+  },
+  {
+    "id": "TD-00063",
+    "base_id": "G01-12",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的團隊合作。",
+      "ja": "正直なところ、もっと効果的なチームワークを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 팀워크를 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการเล่นเป็นทีมที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective teamwork."
+    }
+  },
+  {
+    "id": "TD-00064",
+    "base_id": "G01-12",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的團隊合作。",
+      "ja": "この試合に限って言えば、もっと効果的なチームワークを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 팀워크를 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการเล่นเป็นทีมที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective teamwork."
+    }
+  },
+  {
+    "id": "TD-00065",
+    "base_id": "G01-12",
+    "category": "遊戲情境",
+    "scenario": "團隊合作",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "團隊合作",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的團隊合作。",
+      "ja": "別の角度から考えると、もっと効果的なチームワークを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 팀워크를 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการเล่นเป็นทีมที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective teamwork."
+    }
+  }
+]

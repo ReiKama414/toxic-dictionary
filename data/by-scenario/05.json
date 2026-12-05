@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00210",
+    "base_id": "G05-01",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資源分配還有進步空間呢。",
+      "ja": "リソース配分にはまだ伸びしろがありますね。",
+      "ko": "자원 분배, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการแบ่งทรัพยากรยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in resource allocation."
+    }
+  },
+  {
+    "id": "TD-00211",
+    "base_id": "G05-01",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資源分配還有進步空間呢。",
+      "ja": "正直なところ、リソース配分にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 자원 분배, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการแบ่งทรัพยากรยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in resource allocation."
+    }
+  },
+  {
+    "id": "TD-00212",
+    "base_id": "G05-01",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資源分配還有進步空間呢。",
+      "ja": "この試合に限って言えば、リソース配分にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 자원 분배, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการแบ่งทรัพยากรยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in resource allocation."
+    }
+  },
+  {
+    "id": "TD-00213",
+    "base_id": "G05-01",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資源分配還有進步空間呢。",
+      "ja": "別の角度から考えると、リソース配分にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 자원 분배, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการแบ่งทรัพยากรยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in resource allocation."
+    }
+  },
+  {
+    "id": "TD-00214",
+    "base_id": "G05-02",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資源分配真是讓人大開眼界。",
+      "ja": "リソース配分には驚かされますね。",
+      "ko": "자원 분배, 정말 놀랍네요.",
+      "th": "เรื่องการแบ่งทรัพยากรนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to resource allocation was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00215",
+    "base_id": "G05-02",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資源分配真是讓人大開眼界。",
+      "ja": "正直なところ、リソース配分には驚かされますね。",
+      "ko": "솔직히 말해서, 자원 분배, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการแบ่งทรัพยากรนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to resource allocation was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00216",
+    "base_id": "G05-02",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資源分配真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、リソース配分には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 자원 분배, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการแบ่งทรัพยากรนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to resource allocation was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00217",
+    "base_id": "G05-02",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資源分配真是讓人大開眼界。",
+      "ja": "別の角度から考えると、リソース配分には驚かされますね。",
+      "ko": "다른 관점에서 보면, 자원 분배, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการแบ่งทรัพยากรนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to resource allocation was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00218",
+    "base_id": "G05-03",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對資源分配的理解不太一樣。",
+      "ja": "リソース配分についての認識が違うようですね。",
+      "ko": "자원 분배에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการแบ่งทรัพยากรต่างกันนะ",
+      "en": "Apparently we have different ideas about resource allocation."
+    }
+  },
+  {
+    "id": "TD-00219",
+    "base_id": "G05-03",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對資源分配的理解不太一樣。",
+      "ja": "正直なところ、リソース配分についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 자원 분배에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการแบ่งทรัพยากรต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about resource allocation."
+    }
+  },
+  {
+    "id": "TD-00220",
+    "base_id": "G05-03",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對資源分配的理解不太一樣。",
+      "ja": "この試合に限って言えば、リソース配分についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 자원 분배에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการแบ่งทรัพยากรต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about resource allocation."
+    }
+  },
+  {
+    "id": "TD-00221",
+    "base_id": "G05-03",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對資源分配的理解不太一樣。",
+      "ja": "別の角度から考えると、リソース配分についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 자원 분배에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการแบ่งทรัพยากรต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about resource allocation."
+    }
+  },
+  {
+    "id": "TD-00222",
+    "base_id": "G05-04",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下資源分配？",
+      "ja": "まずリソース配分を見直してみませんか？",
+      "ko": "먼저 자원 분배부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการแบ่งทรัพยากรก่อนดีไหม",
+      "en": "Shall we reconsider resource allocation first?"
+    }
+  },
+  {
+    "id": "TD-00223",
+    "base_id": "G05-04",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下資源分配？",
+      "ja": "正直なところ、まずリソース配分を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 자원 분배부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการแบ่งทรัพยากรก่อนดีไหม",
+      "en": "Frankly, shall we reconsider resource allocation first?"
+    }
+  },
+  {
+    "id": "TD-00224",
+    "base_id": "G05-04",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下資源分配？",
+      "ja": "この試合に限って言えば、まずリソース配分を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 자원 분배부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการแบ่งทรัพยากรก่อนดีไหม",
+      "en": "In this match, shall we reconsider resource allocation first?"
+    }
+  },
+  {
+    "id": "TD-00225",
+    "base_id": "G05-04",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下資源分配？",
+      "ja": "別の角度から考えると、まずリソース配分を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 자원 분배부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการแบ่งทรัพยากรก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider resource allocation first?"
+    }
+  },
+  {
+    "id": "TD-00226",
+    "base_id": "G05-05",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了資源分配。",
+      "ja": "自信だけではリソース配分は改善しませんよ。",
+      "ko": "자신감만으로는 자원 분배가든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแบ่งทรัพยากรดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve resource allocation."
+    }
+  },
+  {
+    "id": "TD-00227",
+    "base_id": "G05-05",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了資源分配。",
+      "ja": "正直なところ、自信だけではリソース配分は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 자원 분배가든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแบ่งทรัพยากรดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve resource allocation."
+    }
+  },
+  {
+    "id": "TD-00228",
+    "base_id": "G05-05",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了資源分配。",
+      "ja": "この試合に限って言えば、自信だけではリソース配分は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 자원 분배가든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแบ่งทรัพยากรดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve resource allocation."
+    }
+  },
+  {
+    "id": "TD-00229",
+    "base_id": "G05-05",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了資源分配。",
+      "ja": "別の角度から考えると、自信だけではリソース配分は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 자원 분배가든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแบ่งทรัพยากรดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve resource allocation."
+    }
+  },
+  {
+    "id": "TD-00230",
+    "base_id": "G05-06",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善資源分配。",
+      "ja": "言い争うよりリソース配分を改善したいですね。",
+      "ko": "말싸움보다는 자원 분배 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแบ่งทรัพยากรมากกว่า",
+      "en": "I'd rather improve resource allocation than argue."
+    }
+  },
+  {
+    "id": "TD-00231",
+    "base_id": "G05-06",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善資源分配。",
+      "ja": "正直なところ、言い争うよりリソース配分を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 자원 분배 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแบ่งทรัพยากรมากกว่า",
+      "en": "Frankly, i'd rather improve resource allocation than argue."
+    }
+  },
+  {
+    "id": "TD-00232",
+    "base_id": "G05-06",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善資源分配。",
+      "ja": "この試合に限って言えば、言い争うよりリソース配分を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 자원 분배 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแบ่งทรัพยากรมากกว่า",
+      "en": "In this match, i'd rather improve resource allocation than argue."
+    }
+  },
+  {
+    "id": "TD-00233",
+    "base_id": "G05-06",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善資源分配。",
+      "ja": "別の角度から考えると、言い争うよりリソース配分を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 자원 분배 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแบ่งทรัพยากรมากกว่า",
+      "en": "Looking at it another way, i'd rather improve resource allocation than argue."
+    }
+  },
+  {
+    "id": "TD-00234",
+    "base_id": "G05-07",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的資源分配能更有說服力。",
+      "ja": "次はリソース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 자원 분배에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการแบ่งทรัพยากรได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing resource allocation."
+    }
+  },
+  {
+    "id": "TD-00235",
+    "base_id": "G05-07",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的資源分配能更有說服力。",
+      "ja": "正直なところ、次はリソース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 자원 분배에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการแบ่งทรัพยากรได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing resource allocation."
+    }
+  },
+  {
+    "id": "TD-00236",
+    "base_id": "G05-07",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的資源分配能更有說服力。",
+      "ja": "この試合に限って言えば、次はリソース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 자원 분배에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการแบ่งทรัพยากรได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing resource allocation."
+    }
+  },
+  {
+    "id": "TD-00237",
+    "base_id": "G05-07",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的資源分配能更有說服力。",
+      "ja": "別の角度から考えると、次はリソース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 자원 분배에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการแบ่งทรัพยากรได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing resource allocation."
+    }
+  },
+  {
+    "id": "TD-00238",
+    "base_id": "G05-08",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資源分配似乎不是我們今天的強項。",
+      "ja": "今日はリソース配分が得意とは言えなさそうですね。",
+      "ko": "오늘은 자원 분배가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการแบ่งทรัพยากรจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently resource allocation isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00239",
+    "base_id": "G05-08",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資源分配似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はリソース配分が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 자원 분배가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการแบ่งทรัพยากรจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently resource allocation isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00240",
+    "base_id": "G05-08",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資源分配似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はリソース配分が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 자원 분배가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการแบ่งทรัพยากรจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently resource allocation isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00241",
+    "base_id": "G05-08",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資源分配似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はリソース配分が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 자원 분배가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการแบ่งทรัพยากรจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently resource allocation isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00242",
+    "base_id": "G05-09",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把資源分配做好，再談其他的吧。",
+      "ja": "まずリソース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 자원 분배부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการแบ่งทรัพยากรให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get resource allocation right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00243",
+    "base_id": "G05-09",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把資源分配做好，再談其他的吧。",
+      "ja": "正直なところ、まずリソース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 자원 분배부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการแบ่งทรัพยากรให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get resource allocation right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00244",
+    "base_id": "G05-09",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把資源分配做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずリソース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 자원 분배부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการแบ่งทรัพยากรให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get resource allocation right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00245",
+    "base_id": "G05-09",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把資源分配做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずリソース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 자원 분배부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการแบ่งทรัพยากรให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get resource allocation right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00246",
+    "base_id": "G05-10",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的資源分配嗎？真有意思。",
+      "ja": "これが私たちのリソース配分ですか。面白いですね。",
+      "ko": "이게 우리 팀의 자원 분배인가요? 흥미롭네요.",
+      "th": "นี่คือการแบ่งทรัพยากรของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our resource allocation? Interesting."
+    }
+  },
+  {
+    "id": "TD-00247",
+    "base_id": "G05-10",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的資源分配嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのリソース配分ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 자원 분배인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการแบ่งทรัพยากรของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our resource allocation? Interesting."
+    }
+  },
+  {
+    "id": "TD-00248",
+    "base_id": "G05-10",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的資源分配嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのリソース配分ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 자원 분배인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการแบ่งทรัพยากรของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our resource allocation? Interesting."
+    }
+  },
+  {
+    "id": "TD-00249",
+    "base_id": "G05-10",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的資源分配嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのリソース配分ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 자원 분배인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการแบ่งทรัพยากรของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our resource allocation? Interesting."
+    }
+  },
+  {
+    "id": "TD-00250",
+    "base_id": "G05-11",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資源分配需要的是行動，不是藉口。",
+      "ja": "リソース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "자원 분배에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการแบ่งทรัพยากรต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What resource allocation needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00251",
+    "base_id": "G05-11",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資源分配需要的是行動，不是藉口。",
+      "ja": "正直なところ、リソース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 자원 분배에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการแบ่งทรัพยากรต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what resource allocation needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00252",
+    "base_id": "G05-11",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資源分配需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、リソース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 자원 분배에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการแบ่งทรัพยากรต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what resource allocation needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00253",
+    "base_id": "G05-11",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資源分配需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、リソース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 자원 분배에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการแบ่งทรัพยากรต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what resource allocation needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00254",
+    "base_id": "G05-12",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的資源分配。",
+      "ja": "もっと効果的なリソース配分を見たいですね。",
+      "ko": "좀 더 효과적인 자원 분배를 보고 싶네요.",
+      "th": "อยากเห็นการแบ่งทรัพยากรที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective resource allocation."
+    }
+  },
+  {
+    "id": "TD-00255",
+    "base_id": "G05-12",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的資源分配。",
+      "ja": "正直なところ、もっと効果的なリソース配分を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 자원 분배를 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการแบ่งทรัพยากรที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective resource allocation."
+    }
+  },
+  {
+    "id": "TD-00256",
+    "base_id": "G05-12",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的資源分配。",
+      "ja": "この試合に限って言えば、もっと効果的なリソース配分を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 자원 분배를 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการแบ่งทรัพยากรที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective resource allocation."
+    }
+  },
+  {
+    "id": "TD-00257",
+    "base_id": "G05-12",
+    "category": "遊戲情境",
+    "scenario": "資源分配",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資源分配",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的資源分配。",
+      "ja": "別の角度から考えると、もっと効果的なリソース配分を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 자원 분배를 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการแบ่งทรัพยากรที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective resource allocation."
+    }
+  }
+]

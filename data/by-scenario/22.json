@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01026",
+    "base_id": "G22-01",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "路線選擇還有進步空間呢。",
+      "ja": "ルート選びにはまだ伸びしろがありますね。",
+      "ko": "경로 선택, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการเลือกเส้นทางยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in route selection."
+    }
+  },
+  {
+    "id": "TD-01027",
+    "base_id": "G22-01",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，路線選擇還有進步空間呢。",
+      "ja": "正直なところ、ルート選びにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 경로 선택, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเลือกเส้นทางยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in route selection."
+    }
+  },
+  {
+    "id": "TD-01028",
+    "base_id": "G22-01",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，路線選擇還有進步空間呢。",
+      "ja": "この試合に限って言えば、ルート選びにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 경로 선택, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเลือกเส้นทางยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in route selection."
+    }
+  },
+  {
+    "id": "TD-01029",
+    "base_id": "G22-01",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，路線選擇還有進步空間呢。",
+      "ja": "別の角度から考えると、ルート選びにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 경로 선택, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเลือกเส้นทางยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in route selection."
+    }
+  },
+  {
+    "id": "TD-01030",
+    "base_id": "G22-02",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "路線選擇真是讓人大開眼界。",
+      "ja": "ルート選びには驚かされますね。",
+      "ko": "경로 선택, 정말 놀랍네요.",
+      "th": "เรื่องการเลือกเส้นทางนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to route selection was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01031",
+    "base_id": "G22-02",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，路線選擇真是讓人大開眼界。",
+      "ja": "正直なところ、ルート選びには驚かされますね。",
+      "ko": "솔직히 말해서, 경로 선택, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเลือกเส้นทางนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to route selection was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01032",
+    "base_id": "G22-02",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，路線選擇真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、ルート選びには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 경로 선택, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเลือกเส้นทางนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to route selection was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01033",
+    "base_id": "G22-02",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，路線選擇真是讓人大開眼界。",
+      "ja": "別の角度から考えると、ルート選びには驚かされますね。",
+      "ko": "다른 관점에서 보면, 경로 선택, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเลือกเส้นทางนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to route selection was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01034",
+    "base_id": "G22-03",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對路線選擇的理解不太一樣。",
+      "ja": "ルート選びについての認識が違うようですね。",
+      "ko": "경로 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการเลือกเส้นทางต่างกันนะ",
+      "en": "Apparently we have different ideas about route selection."
+    }
+  },
+  {
+    "id": "TD-01035",
+    "base_id": "G22-03",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對路線選擇的理解不太一樣。",
+      "ja": "正直なところ、ルート選びについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 경로 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการเลือกเส้นทางต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about route selection."
+    }
+  },
+  {
+    "id": "TD-01036",
+    "base_id": "G22-03",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對路線選擇的理解不太一樣。",
+      "ja": "この試合に限って言えば、ルート選びについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 경로 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการเลือกเส้นทางต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about route selection."
+    }
+  },
+  {
+    "id": "TD-01037",
+    "base_id": "G22-03",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對路線選擇的理解不太一樣。",
+      "ja": "別の角度から考えると、ルート選びについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 경로 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการเลือกเส้นทางต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about route selection."
+    }
+  },
+  {
+    "id": "TD-01038",
+    "base_id": "G22-04",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下路線選擇？",
+      "ja": "まずルート選びを見直してみませんか？",
+      "ko": "먼저 경로 선택부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการเลือกเส้นทางก่อนดีไหม",
+      "en": "Shall we reconsider route selection first?"
+    }
+  },
+  {
+    "id": "TD-01039",
+    "base_id": "G22-04",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下路線選擇？",
+      "ja": "正直なところ、まずルート選びを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 경로 선택부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการเลือกเส้นทางก่อนดีไหม",
+      "en": "Frankly, shall we reconsider route selection first?"
+    }
+  },
+  {
+    "id": "TD-01040",
+    "base_id": "G22-04",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下路線選擇？",
+      "ja": "この試合に限って言えば、まずルート選びを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 경로 선택부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการเลือกเส้นทางก่อนดีไหม",
+      "en": "In this match, shall we reconsider route selection first?"
+    }
+  },
+  {
+    "id": "TD-01041",
+    "base_id": "G22-04",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下路線選擇？",
+      "ja": "別の角度から考えると、まずルート選びを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 경로 선택부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการเลือกเส้นทางก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider route selection first?"
+    }
+  },
+  {
+    "id": "TD-01042",
+    "base_id": "G22-05",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了路線選擇。",
+      "ja": "自信だけではルート選びは改善しませんよ。",
+      "ko": "자신감만으로는 경로 선택이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกเส้นทางดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve route selection."
+    }
+  },
+  {
+    "id": "TD-01043",
+    "base_id": "G22-05",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了路線選擇。",
+      "ja": "正直なところ、自信だけではルート選びは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 경로 선택이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกเส้นทางดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve route selection."
+    }
+  },
+  {
+    "id": "TD-01044",
+    "base_id": "G22-05",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了路線選擇。",
+      "ja": "この試合に限って言えば、自信だけではルート選びは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 경로 선택이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกเส้นทางดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve route selection."
+    }
+  },
+  {
+    "id": "TD-01045",
+    "base_id": "G22-05",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了路線選擇。",
+      "ja": "別の角度から考えると、自信だけではルート選びは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 경로 선택이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกเส้นทางดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve route selection."
+    }
+  },
+  {
+    "id": "TD-01046",
+    "base_id": "G22-06",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善路線選擇。",
+      "ja": "言い争うよりルート選びを改善したいですね。",
+      "ko": "말싸움보다는 경로 선택 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกเส้นทางมากกว่า",
+      "en": "I'd rather improve route selection than argue."
+    }
+  },
+  {
+    "id": "TD-01047",
+    "base_id": "G22-06",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善路線選擇。",
+      "ja": "正直なところ、言い争うよりルート選びを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 경로 선택 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกเส้นทางมากกว่า",
+      "en": "Frankly, i'd rather improve route selection than argue."
+    }
+  },
+  {
+    "id": "TD-01048",
+    "base_id": "G22-06",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善路線選擇。",
+      "ja": "この試合に限って言えば、言い争うよりルート選びを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 경로 선택 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกเส้นทางมากกว่า",
+      "en": "In this match, i'd rather improve route selection than argue."
+    }
+  },
+  {
+    "id": "TD-01049",
+    "base_id": "G22-06",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善路線選擇。",
+      "ja": "別の角度から考えると、言い争うよりルート選びを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 경로 선택 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกเส้นทางมากกว่า",
+      "en": "Looking at it another way, i'd rather improve route selection than argue."
+    }
+  },
+  {
+    "id": "TD-01050",
+    "base_id": "G22-07",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的路線選擇能更有說服力。",
+      "ja": "次はルート選びでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 경로 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการเลือกเส้นทางได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing route selection."
+    }
+  },
+  {
+    "id": "TD-01051",
+    "base_id": "G22-07",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的路線選擇能更有說服力。",
+      "ja": "正直なところ、次はルート選びでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 경로 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการเลือกเส้นทางได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing route selection."
+    }
+  },
+  {
+    "id": "TD-01052",
+    "base_id": "G22-07",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的路線選擇能更有說服力。",
+      "ja": "この試合に限って言えば、次はルート選びでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 경로 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการเลือกเส้นทางได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing route selection."
+    }
+  },
+  {
+    "id": "TD-01053",
+    "base_id": "G22-07",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的路線選擇能更有說服力。",
+      "ja": "別の角度から考えると、次はルート選びでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 경로 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการเลือกเส้นทางได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing route selection."
+    }
+  },
+  {
+    "id": "TD-01054",
+    "base_id": "G22-08",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "路線選擇似乎不是我們今天的強項。",
+      "ja": "今日はルート選びが得意とは言えなさそうですね。",
+      "ko": "오늘은 경로 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการเลือกเส้นทางจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently route selection isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01055",
+    "base_id": "G22-08",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，路線選擇似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はルート選びが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 경로 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการเลือกเส้นทางจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently route selection isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01056",
+    "base_id": "G22-08",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，路線選擇似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はルート選びが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 경로 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการเลือกเส้นทางจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently route selection isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01057",
+    "base_id": "G22-08",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，路線選擇似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はルート選びが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 경로 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการเลือกเส้นทางจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently route selection isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01058",
+    "base_id": "G22-09",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把路線選擇做好，再談其他的吧。",
+      "ja": "まずルート選びをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 경로 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการเลือกเส้นทางให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get route selection right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01059",
+    "base_id": "G22-09",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把路線選擇做好，再談其他的吧。",
+      "ja": "正直なところ、まずルート選びをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 경로 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการเลือกเส้นทางให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get route selection right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01060",
+    "base_id": "G22-09",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把路線選擇做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずルート選びをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 경로 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการเลือกเส้นทางให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get route selection right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01061",
+    "base_id": "G22-09",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把路線選擇做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずルート選びをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 경로 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการเลือกเส้นทางให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get route selection right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01062",
+    "base_id": "G22-10",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的路線選擇嗎？真有意思。",
+      "ja": "これが私たちのルート選びですか。面白いですね。",
+      "ko": "이게 우리 팀의 경로 선택인가요? 흥미롭네요.",
+      "th": "นี่คือการเลือกเส้นทางของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our route selection? Interesting."
+    }
+  },
+  {
+    "id": "TD-01063",
+    "base_id": "G22-10",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的路線選擇嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのルート選びですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 경로 선택인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการเลือกเส้นทางของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our route selection? Interesting."
+    }
+  },
+  {
+    "id": "TD-01064",
+    "base_id": "G22-10",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的路線選擇嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのルート選びですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 경로 선택인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการเลือกเส้นทางของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our route selection? Interesting."
+    }
+  },
+  {
+    "id": "TD-01065",
+    "base_id": "G22-10",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的路線選擇嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのルート選びですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 경로 선택인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการเลือกเส้นทางของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our route selection? Interesting."
+    }
+  },
+  {
+    "id": "TD-01066",
+    "base_id": "G22-11",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "路線選擇需要的是行動，不是藉口。",
+      "ja": "ルート選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "경로 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการเลือกเส้นทางต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What route selection needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01067",
+    "base_id": "G22-11",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，路線選擇需要的是行動，不是藉口。",
+      "ja": "正直なところ、ルート選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 경로 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเลือกเส้นทางต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what route selection needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01068",
+    "base_id": "G22-11",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，路線選擇需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、ルート選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 경로 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเลือกเส้นทางต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what route selection needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01069",
+    "base_id": "G22-11",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，路線選擇需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、ルート選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 경로 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเลือกเส้นทางต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what route selection needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01070",
+    "base_id": "G22-12",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的路線選擇。",
+      "ja": "もっと効果的なルート選びを見たいですね。",
+      "ko": "좀 더 효과적인 경로 선택을 보고 싶네요.",
+      "th": "อยากเห็นการเลือกเส้นทางที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective route selection."
+    }
+  },
+  {
+    "id": "TD-01071",
+    "base_id": "G22-12",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的路線選擇。",
+      "ja": "正直なところ、もっと効果的なルート選びを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 경로 선택을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการเลือกเส้นทางที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective route selection."
+    }
+  },
+  {
+    "id": "TD-01072",
+    "base_id": "G22-12",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的路線選擇。",
+      "ja": "この試合に限って言えば、もっと効果的なルート選びを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 경로 선택을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการเลือกเส้นทางที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective route selection."
+    }
+  },
+  {
+    "id": "TD-01073",
+    "base_id": "G22-12",
+    "category": "遊戲情境",
+    "scenario": "路線選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "路線選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的路線選擇。",
+      "ja": "別の角度から考えると、もっと効果的なルート選びを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 경로 선택을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการเลือกเส้นทางที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective route selection."
+    }
+  }
+]

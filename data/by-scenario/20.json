@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00930",
+    "base_id": "G20-01",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "掩護還有進步空間呢。",
+      "ja": "カバーにはまだ伸びしろがありますね。",
+      "ko": "엄호, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการคุ้มกันยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in covering teammates."
+    }
+  },
+  {
+    "id": "TD-00931",
+    "base_id": "G20-01",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，掩護還有進步空間呢。",
+      "ja": "正直なところ、カバーにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 엄호, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการคุ้มกันยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in covering teammates."
+    }
+  },
+  {
+    "id": "TD-00932",
+    "base_id": "G20-01",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，掩護還有進步空間呢。",
+      "ja": "この試合に限って言えば、カバーにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 엄호, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการคุ้มกันยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in covering teammates."
+    }
+  },
+  {
+    "id": "TD-00933",
+    "base_id": "G20-01",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，掩護還有進步空間呢。",
+      "ja": "別の角度から考えると、カバーにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 엄호, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการคุ้มกันยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in covering teammates."
+    }
+  },
+  {
+    "id": "TD-00934",
+    "base_id": "G20-02",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "掩護真是讓人大開眼界。",
+      "ja": "カバーには驚かされますね。",
+      "ko": "엄호, 정말 놀랍네요.",
+      "th": "เรื่องการคุ้มกันนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to covering teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00935",
+    "base_id": "G20-02",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，掩護真是讓人大開眼界。",
+      "ja": "正直なところ、カバーには驚かされますね。",
+      "ko": "솔직히 말해서, 엄호, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการคุ้มกันนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to covering teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00936",
+    "base_id": "G20-02",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，掩護真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、カバーには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 엄호, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการคุ้มกันนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to covering teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00937",
+    "base_id": "G20-02",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，掩護真是讓人大開眼界。",
+      "ja": "別の角度から考えると、カバーには驚かされますね。",
+      "ko": "다른 관점에서 보면, 엄호, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการคุ้มกันนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to covering teammates was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00938",
+    "base_id": "G20-03",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對掩護的理解不太一樣。",
+      "ja": "カバーについての認識が違うようですね。",
+      "ko": "엄호에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการคุ้มกันต่างกันนะ",
+      "en": "Apparently we have different ideas about covering teammates."
+    }
+  },
+  {
+    "id": "TD-00939",
+    "base_id": "G20-03",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對掩護的理解不太一樣。",
+      "ja": "正直なところ、カバーについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 엄호에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการคุ้มกันต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about covering teammates."
+    }
+  },
+  {
+    "id": "TD-00940",
+    "base_id": "G20-03",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對掩護的理解不太一樣。",
+      "ja": "この試合に限って言えば、カバーについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 엄호에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการคุ้มกันต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about covering teammates."
+    }
+  },
+  {
+    "id": "TD-00941",
+    "base_id": "G20-03",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對掩護的理解不太一樣。",
+      "ja": "別の角度から考えると、カバーについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 엄호에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการคุ้มกันต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about covering teammates."
+    }
+  },
+  {
+    "id": "TD-00942",
+    "base_id": "G20-04",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下掩護？",
+      "ja": "まずカバーを見直してみませんか？",
+      "ko": "먼저 엄호부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการคุ้มกันก่อนดีไหม",
+      "en": "Shall we reconsider covering teammates first?"
+    }
+  },
+  {
+    "id": "TD-00943",
+    "base_id": "G20-04",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下掩護？",
+      "ja": "正直なところ、まずカバーを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 엄호부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการคุ้มกันก่อนดีไหม",
+      "en": "Frankly, shall we reconsider covering teammates first?"
+    }
+  },
+  {
+    "id": "TD-00944",
+    "base_id": "G20-04",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下掩護？",
+      "ja": "この試合に限って言えば、まずカバーを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 엄호부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการคุ้มกันก่อนดีไหม",
+      "en": "In this match, shall we reconsider covering teammates first?"
+    }
+  },
+  {
+    "id": "TD-00945",
+    "base_id": "G20-04",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下掩護？",
+      "ja": "別の角度から考えると、まずカバーを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 엄호부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการคุ้มกันก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider covering teammates first?"
+    }
+  },
+  {
+    "id": "TD-00946",
+    "base_id": "G20-05",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了掩護。",
+      "ja": "自信だけではカバーは改善しませんよ。",
+      "ko": "자신감만으로는 엄호가든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การคุ้มกันดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve covering teammates."
+    }
+  },
+  {
+    "id": "TD-00947",
+    "base_id": "G20-05",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了掩護。",
+      "ja": "正直なところ、自信だけではカバーは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 엄호가든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การคุ้มกันดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve covering teammates."
+    }
+  },
+  {
+    "id": "TD-00948",
+    "base_id": "G20-05",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了掩護。",
+      "ja": "この試合に限って言えば、自信だけではカバーは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 엄호가든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การคุ้มกันดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve covering teammates."
+    }
+  },
+  {
+    "id": "TD-00949",
+    "base_id": "G20-05",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了掩護。",
+      "ja": "別の角度から考えると、自信だけではカバーは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 엄호가든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การคุ้มกันดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve covering teammates."
+    }
+  },
+  {
+    "id": "TD-00950",
+    "base_id": "G20-06",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善掩護。",
+      "ja": "言い争うよりカバーを改善したいですね。",
+      "ko": "말싸움보다는 엄호 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการคุ้มกันมากกว่า",
+      "en": "I'd rather improve covering teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00951",
+    "base_id": "G20-06",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善掩護。",
+      "ja": "正直なところ、言い争うよりカバーを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 엄호 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการคุ้มกันมากกว่า",
+      "en": "Frankly, i'd rather improve covering teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00952",
+    "base_id": "G20-06",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善掩護。",
+      "ja": "この試合に限って言えば、言い争うよりカバーを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 엄호 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการคุ้มกันมากกว่า",
+      "en": "In this match, i'd rather improve covering teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00953",
+    "base_id": "G20-06",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善掩護。",
+      "ja": "別の角度から考えると、言い争うよりカバーを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 엄호 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการคุ้มกันมากกว่า",
+      "en": "Looking at it another way, i'd rather improve covering teammates than argue."
+    }
+  },
+  {
+    "id": "TD-00954",
+    "base_id": "G20-07",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的掩護能更有說服力。",
+      "ja": "次はカバーでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 엄호에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการคุ้มกันได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing covering teammates."
+    }
+  },
+  {
+    "id": "TD-00955",
+    "base_id": "G20-07",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的掩護能更有說服力。",
+      "ja": "正直なところ、次はカバーでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 엄호에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการคุ้มกันได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing covering teammates."
+    }
+  },
+  {
+    "id": "TD-00956",
+    "base_id": "G20-07",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的掩護能更有說服力。",
+      "ja": "この試合に限って言えば、次はカバーでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 엄호에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการคุ้มกันได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing covering teammates."
+    }
+  },
+  {
+    "id": "TD-00957",
+    "base_id": "G20-07",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的掩護能更有說服力。",
+      "ja": "別の角度から考えると、次はカバーでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 엄호에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการคุ้มกันได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing covering teammates."
+    }
+  },
+  {
+    "id": "TD-00958",
+    "base_id": "G20-08",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "掩護似乎不是我們今天的強項。",
+      "ja": "今日はカバーが得意とは言えなさそうですね。",
+      "ko": "오늘은 엄호가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการคุ้มกันจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently covering teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00959",
+    "base_id": "G20-08",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，掩護似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はカバーが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 엄호가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการคุ้มกันจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently covering teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00960",
+    "base_id": "G20-08",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，掩護似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はカバーが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 엄호가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการคุ้มกันจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently covering teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00961",
+    "base_id": "G20-08",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，掩護似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はカバーが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 엄호가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการคุ้มกันจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently covering teammates isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00962",
+    "base_id": "G20-09",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把掩護做好，再談其他的吧。",
+      "ja": "まずカバーをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 엄호부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการคุ้มกันให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get covering teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00963",
+    "base_id": "G20-09",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把掩護做好，再談其他的吧。",
+      "ja": "正直なところ、まずカバーをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 엄호부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการคุ้มกันให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get covering teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00964",
+    "base_id": "G20-09",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把掩護做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずカバーをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 엄호부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการคุ้มกันให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get covering teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00965",
+    "base_id": "G20-09",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把掩護做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずカバーをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 엄호부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการคุ้มกันให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get covering teammates right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00966",
+    "base_id": "G20-10",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的掩護嗎？真有意思。",
+      "ja": "これが私たちのカバーですか。面白いですね。",
+      "ko": "이게 우리 팀의 엄호인가요? 흥미롭네요.",
+      "th": "นี่คือการคุ้มกันของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our covering teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00967",
+    "base_id": "G20-10",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的掩護嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのカバーですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 엄호인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการคุ้มกันของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our covering teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00968",
+    "base_id": "G20-10",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的掩護嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのカバーですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 엄호인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการคุ้มกันของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our covering teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00969",
+    "base_id": "G20-10",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的掩護嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのカバーですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 엄호인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการคุ้มกันของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our covering teammates? Interesting."
+    }
+  },
+  {
+    "id": "TD-00970",
+    "base_id": "G20-11",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "掩護需要的是行動，不是藉口。",
+      "ja": "カバーに必要なのは行動であって、言い訳ではありません。",
+      "ko": "엄호에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการคุ้มกันต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What covering teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00971",
+    "base_id": "G20-11",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，掩護需要的是行動，不是藉口。",
+      "ja": "正直なところ、カバーに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 엄호에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการคุ้มกันต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what covering teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00972",
+    "base_id": "G20-11",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，掩護需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、カバーに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 엄호에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการคุ้มกันต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what covering teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00973",
+    "base_id": "G20-11",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，掩護需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、カバーに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 엄호에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการคุ้มกันต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what covering teammates needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00974",
+    "base_id": "G20-12",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的掩護。",
+      "ja": "もっと効果的なカバーを見たいですね。",
+      "ko": "좀 더 효과적인 엄호를 보고 싶네요.",
+      "th": "อยากเห็นการคุ้มกันที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective covering teammates."
+    }
+  },
+  {
+    "id": "TD-00975",
+    "base_id": "G20-12",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的掩護。",
+      "ja": "正直なところ、もっと効果的なカバーを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 엄호를 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการคุ้มกันที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective covering teammates."
+    }
+  },
+  {
+    "id": "TD-00976",
+    "base_id": "G20-12",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的掩護。",
+      "ja": "この試合に限って言えば、もっと効果的なカバーを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 엄호를 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการคุ้มกันที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective covering teammates."
+    }
+  },
+  {
+    "id": "TD-00977",
+    "base_id": "G20-12",
+    "category": "遊戲情境",
+    "scenario": "掩護",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "掩護",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的掩護。",
+      "ja": "別の角度から考えると、もっと効果的なカバーを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 엄호를 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการคุ้มกันที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective covering teammates."
+    }
+  }
+]

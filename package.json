@@ -1,0 +1,39 @@
+{
+  "name": "toxic-dictionary",
+  "private": false,
+  "version": "0.2.0",
+  "description": "嘴替 Retort — multilingual clean comebacks without swearing",
+  "license": "MIT",
+  "author": "ReiKama414",
+  "homepage": "https://reikama414.github.io/toxic-dictionary/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ReiKama414/toxic-dictionary.git"
+  },
+  "type": "module",
+  "scripts": {
+    "migrate": "node scripts/migrate-legacy.mjs",
+    "corpus": "node scripts/build-corpus.mjs",
+    "qa": "node scripts/build-corpus.mjs --qa",
+    "dev": "vite",
+    "build": "node scripts/build-corpus.mjs && tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "shots": "node tests/shots.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "fuse.js": "^7.5.0",
+    "idb-keyval": "^6.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "opencc-js": "^1.4.2",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}

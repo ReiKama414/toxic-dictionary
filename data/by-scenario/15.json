@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00690",
+    "base_id": "G15-01",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "裝備選擇還有進步空間呢。",
+      "ja": "装備選びにはまだ伸びしろがありますね。",
+      "ko": "장비 선택, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการเลือกอุปกรณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in equipment choices."
+    }
+  },
+  {
+    "id": "TD-00691",
+    "base_id": "G15-01",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，裝備選擇還有進步空間呢。",
+      "ja": "正直なところ、装備選びにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 장비 선택, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเลือกอุปกรณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in equipment choices."
+    }
+  },
+  {
+    "id": "TD-00692",
+    "base_id": "G15-01",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，裝備選擇還有進步空間呢。",
+      "ja": "この試合に限って言えば、装備選びにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 장비 선택, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเลือกอุปกรณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in equipment choices."
+    }
+  },
+  {
+    "id": "TD-00693",
+    "base_id": "G15-01",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，裝備選擇還有進步空間呢。",
+      "ja": "別の角度から考えると、装備選びにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 장비 선택, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเลือกอุปกรณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in equipment choices."
+    }
+  },
+  {
+    "id": "TD-00694",
+    "base_id": "G15-02",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "裝備選擇真是讓人大開眼界。",
+      "ja": "装備選びには驚かされますね。",
+      "ko": "장비 선택, 정말 놀랍네요.",
+      "th": "เรื่องการเลือกอุปกรณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to equipment choices was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00695",
+    "base_id": "G15-02",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，裝備選擇真是讓人大開眼界。",
+      "ja": "正直なところ、装備選びには驚かされますね。",
+      "ko": "솔직히 말해서, 장비 선택, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเลือกอุปกรณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to equipment choices was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00696",
+    "base_id": "G15-02",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，裝備選擇真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、装備選びには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 장비 선택, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเลือกอุปกรณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to equipment choices was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00697",
+    "base_id": "G15-02",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，裝備選擇真是讓人大開眼界。",
+      "ja": "別の角度から考えると、装備選びには驚かされますね。",
+      "ko": "다른 관점에서 보면, 장비 선택, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเลือกอุปกรณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to equipment choices was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00698",
+    "base_id": "G15-03",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對裝備選擇的理解不太一樣。",
+      "ja": "装備選びについての認識が違うようですね。",
+      "ko": "장비 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการเลือกอุปกรณ์ต่างกันนะ",
+      "en": "Apparently we have different ideas about equipment choices."
+    }
+  },
+  {
+    "id": "TD-00699",
+    "base_id": "G15-03",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對裝備選擇的理解不太一樣。",
+      "ja": "正直なところ、装備選びについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 장비 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการเลือกอุปกรณ์ต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about equipment choices."
+    }
+  },
+  {
+    "id": "TD-00700",
+    "base_id": "G15-03",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對裝備選擇的理解不太一樣。",
+      "ja": "この試合に限って言えば、装備選びについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 장비 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการเลือกอุปกรณ์ต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about equipment choices."
+    }
+  },
+  {
+    "id": "TD-00701",
+    "base_id": "G15-03",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對裝備選擇的理解不太一樣。",
+      "ja": "別の角度から考えると、装備選びについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 장비 선택에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการเลือกอุปกรณ์ต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about equipment choices."
+    }
+  },
+  {
+    "id": "TD-00702",
+    "base_id": "G15-04",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下裝備選擇？",
+      "ja": "まず装備選びを見直してみませんか？",
+      "ko": "먼저 장비 선택부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการเลือกอุปกรณ์ก่อนดีไหม",
+      "en": "Shall we reconsider equipment choices first?"
+    }
+  },
+  {
+    "id": "TD-00703",
+    "base_id": "G15-04",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下裝備選擇？",
+      "ja": "正直なところ、まず装備選びを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 장비 선택부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการเลือกอุปกรณ์ก่อนดีไหม",
+      "en": "Frankly, shall we reconsider equipment choices first?"
+    }
+  },
+  {
+    "id": "TD-00704",
+    "base_id": "G15-04",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下裝備選擇？",
+      "ja": "この試合に限って言えば、まず装備選びを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 장비 선택부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการเลือกอุปกรณ์ก่อนดีไหม",
+      "en": "In this match, shall we reconsider equipment choices first?"
+    }
+  },
+  {
+    "id": "TD-00705",
+    "base_id": "G15-04",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下裝備選擇？",
+      "ja": "別の角度から考えると、まず装備選びを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 장비 선택부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการเลือกอุปกรณ์ก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider equipment choices first?"
+    }
+  },
+  {
+    "id": "TD-00706",
+    "base_id": "G15-05",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了裝備選擇。",
+      "ja": "自信だけでは装備選びは改善しませんよ。",
+      "ko": "자신감만으로는 장비 선택이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกอุปกรณ์ดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve equipment choices."
+    }
+  },
+  {
+    "id": "TD-00707",
+    "base_id": "G15-05",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了裝備選擇。",
+      "ja": "正直なところ、自信だけでは装備選びは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 장비 선택이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกอุปกรณ์ดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve equipment choices."
+    }
+  },
+  {
+    "id": "TD-00708",
+    "base_id": "G15-05",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了裝備選擇。",
+      "ja": "この試合に限って言えば、自信だけでは装備選びは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 장비 선택이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกอุปกรณ์ดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve equipment choices."
+    }
+  },
+  {
+    "id": "TD-00709",
+    "base_id": "G15-05",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了裝備選擇。",
+      "ja": "別の角度から考えると、自信だけでは装備選びは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 장비 선택이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเลือกอุปกรณ์ดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve equipment choices."
+    }
+  },
+  {
+    "id": "TD-00710",
+    "base_id": "G15-06",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善裝備選擇。",
+      "ja": "言い争うより装備選びを改善したいですね。",
+      "ko": "말싸움보다는 장비 선택 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกอุปกรณ์มากกว่า",
+      "en": "I'd rather improve equipment choices than argue."
+    }
+  },
+  {
+    "id": "TD-00711",
+    "base_id": "G15-06",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善裝備選擇。",
+      "ja": "正直なところ、言い争うより装備選びを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 장비 선택 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกอุปกรณ์มากกว่า",
+      "en": "Frankly, i'd rather improve equipment choices than argue."
+    }
+  },
+  {
+    "id": "TD-00712",
+    "base_id": "G15-06",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善裝備選擇。",
+      "ja": "この試合に限って言えば、言い争うより装備選びを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 장비 선택 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกอุปกรณ์มากกว่า",
+      "en": "In this match, i'd rather improve equipment choices than argue."
+    }
+  },
+  {
+    "id": "TD-00713",
+    "base_id": "G15-06",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善裝備選擇。",
+      "ja": "別の角度から考えると、言い争うより装備選びを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 장비 선택 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเลือกอุปกรณ์มากกว่า",
+      "en": "Looking at it another way, i'd rather improve equipment choices than argue."
+    }
+  },
+  {
+    "id": "TD-00714",
+    "base_id": "G15-07",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的裝備選擇能更有說服力。",
+      "ja": "次は装備選びでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 장비 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการเลือกอุปกรณ์ได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing equipment choices."
+    }
+  },
+  {
+    "id": "TD-00715",
+    "base_id": "G15-07",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的裝備選擇能更有說服力。",
+      "ja": "正直なところ、次は装備選びでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 장비 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการเลือกอุปกรณ์ได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing equipment choices."
+    }
+  },
+  {
+    "id": "TD-00716",
+    "base_id": "G15-07",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的裝備選擇能更有說服力。",
+      "ja": "この試合に限って言えば、次は装備選びでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 장비 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการเลือกอุปกรณ์ได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing equipment choices."
+    }
+  },
+  {
+    "id": "TD-00717",
+    "base_id": "G15-07",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的裝備選擇能更有說服力。",
+      "ja": "別の角度から考えると、次は装備選びでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 장비 선택에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการเลือกอุปกรณ์ได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing equipment choices."
+    }
+  },
+  {
+    "id": "TD-00718",
+    "base_id": "G15-08",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "裝備選擇似乎不是我們今天的強項。",
+      "ja": "今日は装備選びが得意とは言えなさそうですね。",
+      "ko": "오늘은 장비 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการเลือกอุปกรณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently equipment choices isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00719",
+    "base_id": "G15-08",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，裝備選擇似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は装備選びが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 장비 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการเลือกอุปกรณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently equipment choices isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00720",
+    "base_id": "G15-08",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，裝備選擇似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は装備選びが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 장비 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการเลือกอุปกรณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently equipment choices isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00721",
+    "base_id": "G15-08",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，裝備選擇似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は装備選びが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 장비 선택이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการเลือกอุปกรณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently equipment choices isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00722",
+    "base_id": "G15-09",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把裝備選擇做好，再談其他的吧。",
+      "ja": "まず装備選びをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 장비 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการเลือกอุปกรณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get equipment choices right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00723",
+    "base_id": "G15-09",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把裝備選擇做好，再談其他的吧。",
+      "ja": "正直なところ、まず装備選びをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 장비 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการเลือกอุปกรณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get equipment choices right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00724",
+    "base_id": "G15-09",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把裝備選擇做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず装備選びをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 장비 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการเลือกอุปกรณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get equipment choices right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00725",
+    "base_id": "G15-09",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把裝備選擇做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず装備選びをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 장비 선택부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการเลือกอุปกรณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get equipment choices right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00726",
+    "base_id": "G15-10",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的裝備選擇嗎？真有意思。",
+      "ja": "これが私たちの装備選びですか。面白いですね。",
+      "ko": "이게 우리 팀의 장비 선택인가요? 흥미롭네요.",
+      "th": "นี่คือการเลือกอุปกรณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our equipment choices? Interesting."
+    }
+  },
+  {
+    "id": "TD-00727",
+    "base_id": "G15-10",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的裝備選擇嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの装備選びですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 장비 선택인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการเลือกอุปกรณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our equipment choices? Interesting."
+    }
+  },
+  {
+    "id": "TD-00728",
+    "base_id": "G15-10",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的裝備選擇嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの装備選びですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 장비 선택인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการเลือกอุปกรณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our equipment choices? Interesting."
+    }
+  },
+  {
+    "id": "TD-00729",
+    "base_id": "G15-10",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的裝備選擇嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの装備選びですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 장비 선택인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการเลือกอุปกรณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our equipment choices? Interesting."
+    }
+  },
+  {
+    "id": "TD-00730",
+    "base_id": "G15-11",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "裝備選擇需要的是行動，不是藉口。",
+      "ja": "装備選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "장비 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการเลือกอุปกรณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What equipment choices needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00731",
+    "base_id": "G15-11",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，裝備選擇需要的是行動，不是藉口。",
+      "ja": "正直なところ、装備選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 장비 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเลือกอุปกรณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what equipment choices needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00732",
+    "base_id": "G15-11",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，裝備選擇需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、装備選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 장비 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเลือกอุปกรณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what equipment choices needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00733",
+    "base_id": "G15-11",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，裝備選擇需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、装備選びに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 장비 선택에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเลือกอุปกรณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what equipment choices needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00734",
+    "base_id": "G15-12",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的裝備選擇。",
+      "ja": "もっと効果的な装備選びを見たいですね。",
+      "ko": "좀 더 효과적인 장비 선택을 보고 싶네요.",
+      "th": "อยากเห็นการเลือกอุปกรณ์ที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective equipment choices."
+    }
+  },
+  {
+    "id": "TD-00735",
+    "base_id": "G15-12",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的裝備選擇。",
+      "ja": "正直なところ、もっと効果的な装備選びを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 장비 선택을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการเลือกอุปกรณ์ที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective equipment choices."
+    }
+  },
+  {
+    "id": "TD-00736",
+    "base_id": "G15-12",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的裝備選擇。",
+      "ja": "この試合に限って言えば、もっと効果的な装備選びを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 장비 선택을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการเลือกอุปกรณ์ที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective equipment choices."
+    }
+  },
+  {
+    "id": "TD-00737",
+    "base_id": "G15-12",
+    "category": "遊戲情境",
+    "scenario": "裝備選擇",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "裝備選擇",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的裝備選擇。",
+      "ja": "別の角度から考えると、もっと効果的な装備選びを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 장비 선택을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการเลือกอุปกรณ์ที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective equipment choices."
+    }
+  }
+]

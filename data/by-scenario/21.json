@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00978",
+    "base_id": "G21-01",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "補給還有進步空間呢。",
+      "ja": "補給にはまだ伸びしろがありますね。",
+      "ko": "보급, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการเติมเสบียงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in resupply."
+    }
+  },
+  {
+    "id": "TD-00979",
+    "base_id": "G21-01",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，補給還有進步空間呢。",
+      "ja": "正直なところ、補給にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 보급, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเติมเสบียงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in resupply."
+    }
+  },
+  {
+    "id": "TD-00980",
+    "base_id": "G21-01",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，補給還有進步空間呢。",
+      "ja": "この試合に限って言えば、補給にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 보급, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเติมเสบียงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in resupply."
+    }
+  },
+  {
+    "id": "TD-00981",
+    "base_id": "G21-01",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，補給還有進步空間呢。",
+      "ja": "別の角度から考えると、補給にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 보급, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเติมเสบียงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in resupply."
+    }
+  },
+  {
+    "id": "TD-00982",
+    "base_id": "G21-02",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "補給真是讓人大開眼界。",
+      "ja": "補給には驚かされますね。",
+      "ko": "보급, 정말 놀랍네요.",
+      "th": "เรื่องการเติมเสบียงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to resupply was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00983",
+    "base_id": "G21-02",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，補給真是讓人大開眼界。",
+      "ja": "正直なところ、補給には驚かされますね。",
+      "ko": "솔직히 말해서, 보급, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเติมเสบียงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to resupply was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00984",
+    "base_id": "G21-02",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，補給真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、補給には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 보급, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเติมเสบียงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to resupply was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00985",
+    "base_id": "G21-02",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，補給真是讓人大開眼界。",
+      "ja": "別の角度から考えると、補給には驚かされますね。",
+      "ko": "다른 관점에서 보면, 보급, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเติมเสบียงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to resupply was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00986",
+    "base_id": "G21-03",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對補給的理解不太一樣。",
+      "ja": "補給についての認識が違うようですね。",
+      "ko": "보급에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการเติมเสบียงต่างกันนะ",
+      "en": "Apparently we have different ideas about resupply."
+    }
+  },
+  {
+    "id": "TD-00987",
+    "base_id": "G21-03",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對補給的理解不太一樣。",
+      "ja": "正直なところ、補給についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 보급에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการเติมเสบียงต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about resupply."
+    }
+  },
+  {
+    "id": "TD-00988",
+    "base_id": "G21-03",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對補給的理解不太一樣。",
+      "ja": "この試合に限って言えば、補給についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 보급에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการเติมเสบียงต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about resupply."
+    }
+  },
+  {
+    "id": "TD-00989",
+    "base_id": "G21-03",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對補給的理解不太一樣。",
+      "ja": "別の角度から考えると、補給についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 보급에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการเติมเสบียงต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about resupply."
+    }
+  },
+  {
+    "id": "TD-00990",
+    "base_id": "G21-04",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下補給？",
+      "ja": "まず補給を見直してみませんか？",
+      "ko": "먼저 보급부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการเติมเสบียงก่อนดีไหม",
+      "en": "Shall we reconsider resupply first?"
+    }
+  },
+  {
+    "id": "TD-00991",
+    "base_id": "G21-04",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下補給？",
+      "ja": "正直なところ、まず補給を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 보급부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการเติมเสบียงก่อนดีไหม",
+      "en": "Frankly, shall we reconsider resupply first?"
+    }
+  },
+  {
+    "id": "TD-00992",
+    "base_id": "G21-04",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下補給？",
+      "ja": "この試合に限って言えば、まず補給を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 보급부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการเติมเสบียงก่อนดีไหม",
+      "en": "In this match, shall we reconsider resupply first?"
+    }
+  },
+  {
+    "id": "TD-00993",
+    "base_id": "G21-04",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下補給？",
+      "ja": "別の角度から考えると、まず補給を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 보급부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการเติมเสบียงก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider resupply first?"
+    }
+  },
+  {
+    "id": "TD-00994",
+    "base_id": "G21-05",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了補給。",
+      "ja": "自信だけでは補給は改善しませんよ。",
+      "ko": "자신감만으로는 보급이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเติมเสบียงดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve resupply."
+    }
+  },
+  {
+    "id": "TD-00995",
+    "base_id": "G21-05",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了補給。",
+      "ja": "正直なところ、自信だけでは補給は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 보급이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเติมเสบียงดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve resupply."
+    }
+  },
+  {
+    "id": "TD-00996",
+    "base_id": "G21-05",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了補給。",
+      "ja": "この試合に限って言えば、自信だけでは補給は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 보급이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเติมเสบียงดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve resupply."
+    }
+  },
+  {
+    "id": "TD-00997",
+    "base_id": "G21-05",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了補給。",
+      "ja": "別の角度から考えると、自信だけでは補給は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 보급이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การเติมเสบียงดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve resupply."
+    }
+  },
+  {
+    "id": "TD-00998",
+    "base_id": "G21-06",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善補給。",
+      "ja": "言い争うより補給を改善したいですね。",
+      "ko": "말싸움보다는 보급 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเติมเสบียงมากกว่า",
+      "en": "I'd rather improve resupply than argue."
+    }
+  },
+  {
+    "id": "TD-00999",
+    "base_id": "G21-06",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善補給。",
+      "ja": "正直なところ、言い争うより補給を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 보급 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเติมเสบียงมากกว่า",
+      "en": "Frankly, i'd rather improve resupply than argue."
+    }
+  },
+  {
+    "id": "TD-01000",
+    "base_id": "G21-06",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善補給。",
+      "ja": "この試合に限って言えば、言い争うより補給を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 보급 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเติมเสบียงมากกว่า",
+      "en": "In this match, i'd rather improve resupply than argue."
+    }
+  },
+  {
+    "id": "TD-01001",
+    "base_id": "G21-06",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善補給。",
+      "ja": "別の角度から考えると、言い争うより補給を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 보급 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการเติมเสบียงมากกว่า",
+      "en": "Looking at it another way, i'd rather improve resupply than argue."
+    }
+  },
+  {
+    "id": "TD-01002",
+    "base_id": "G21-07",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的補給能更有說服力。",
+      "ja": "次は補給でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 보급에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการเติมเสบียงได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing resupply."
+    }
+  },
+  {
+    "id": "TD-01003",
+    "base_id": "G21-07",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的補給能更有說服力。",
+      "ja": "正直なところ、次は補給でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 보급에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการเติมเสบียงได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing resupply."
+    }
+  },
+  {
+    "id": "TD-01004",
+    "base_id": "G21-07",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的補給能更有說服力。",
+      "ja": "この試合に限って言えば、次は補給でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 보급에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการเติมเสบียงได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing resupply."
+    }
+  },
+  {
+    "id": "TD-01005",
+    "base_id": "G21-07",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的補給能更有說服力。",
+      "ja": "別の角度から考えると、次は補給でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 보급에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการเติมเสบียงได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing resupply."
+    }
+  },
+  {
+    "id": "TD-01006",
+    "base_id": "G21-08",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "補給似乎不是我們今天的強項。",
+      "ja": "今日は補給が得意とは言えなさそうですね。",
+      "ko": "오늘은 보급이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการเติมเสบียงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently resupply isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01007",
+    "base_id": "G21-08",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，補給似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は補給が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 보급이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการเติมเสบียงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently resupply isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01008",
+    "base_id": "G21-08",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，補給似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は補給が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 보급이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการเติมเสบียงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently resupply isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01009",
+    "base_id": "G21-08",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，補給似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は補給が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 보급이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการเติมเสบียงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently resupply isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01010",
+    "base_id": "G21-09",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把補給做好，再談其他的吧。",
+      "ja": "まず補給をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 보급부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการเติมเสบียงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get resupply right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01011",
+    "base_id": "G21-09",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把補給做好，再談其他的吧。",
+      "ja": "正直なところ、まず補給をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 보급부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการเติมเสบียงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get resupply right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01012",
+    "base_id": "G21-09",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把補給做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず補給をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 보급부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการเติมเสบียงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get resupply right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01013",
+    "base_id": "G21-09",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把補給做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず補給をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 보급부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการเติมเสบียงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get resupply right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01014",
+    "base_id": "G21-10",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的補給嗎？真有意思。",
+      "ja": "これが私たちの補給ですか。面白いですね。",
+      "ko": "이게 우리 팀의 보급인가요? 흥미롭네요.",
+      "th": "นี่คือการเติมเสบียงของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our resupply? Interesting."
+    }
+  },
+  {
+    "id": "TD-01015",
+    "base_id": "G21-10",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的補給嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの補給ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 보급인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการเติมเสบียงของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our resupply? Interesting."
+    }
+  },
+  {
+    "id": "TD-01016",
+    "base_id": "G21-10",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的補給嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの補給ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 보급인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการเติมเสบียงของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our resupply? Interesting."
+    }
+  },
+  {
+    "id": "TD-01017",
+    "base_id": "G21-10",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的補給嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの補給ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 보급인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการเติมเสบียงของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our resupply? Interesting."
+    }
+  },
+  {
+    "id": "TD-01018",
+    "base_id": "G21-11",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "補給需要的是行動，不是藉口。",
+      "ja": "補給に必要なのは行動であって、言い訳ではありません。",
+      "ko": "보급에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการเติมเสบียงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What resupply needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01019",
+    "base_id": "G21-11",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，補給需要的是行動，不是藉口。",
+      "ja": "正直なところ、補給に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 보급에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการเติมเสบียงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what resupply needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01020",
+    "base_id": "G21-11",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，補給需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、補給に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 보급에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการเติมเสบียงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what resupply needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01021",
+    "base_id": "G21-11",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，補給需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、補給に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 보급에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการเติมเสบียงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what resupply needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01022",
+    "base_id": "G21-12",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的補給。",
+      "ja": "もっと効果的な補給を見たいですね。",
+      "ko": "좀 더 효과적인 보급을 보고 싶네요.",
+      "th": "อยากเห็นการเติมเสบียงที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective resupply."
+    }
+  },
+  {
+    "id": "TD-01023",
+    "base_id": "G21-12",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的補給。",
+      "ja": "正直なところ、もっと効果的な補給を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 보급을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการเติมเสบียงที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective resupply."
+    }
+  },
+  {
+    "id": "TD-01024",
+    "base_id": "G21-12",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的補給。",
+      "ja": "この試合に限って言えば、もっと効果的な補給を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 보급을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการเติมเสบียงที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective resupply."
+    }
+  },
+  {
+    "id": "TD-01025",
+    "base_id": "G21-12",
+    "category": "遊戲情境",
+    "scenario": "補給",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "補給",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的補給。",
+      "ja": "別の角度から考えると、もっと効果的な補給を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 보급을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการเติมเสบียงที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective resupply."
+    }
+  }
+]

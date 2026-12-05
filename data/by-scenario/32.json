@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01506",
+    "base_id": "G32-01",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "臨場應變還有進步空間呢。",
+      "ja": "臨機応変な対応にはまだ伸びしろがありますね。",
+      "ko": "상황 대처, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการปรับตัวตามสถานการณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in adaptability."
+    }
+  },
+  {
+    "id": "TD-01507",
+    "base_id": "G32-01",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，臨場應變還有進步空間呢。",
+      "ja": "正直なところ、臨機応変な対応にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 상황 대처, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการปรับตัวตามสถานการณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in adaptability."
+    }
+  },
+  {
+    "id": "TD-01508",
+    "base_id": "G32-01",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，臨場應變還有進步空間呢。",
+      "ja": "この試合に限って言えば、臨機応変な対応にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 상황 대처, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการปรับตัวตามสถานการณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in adaptability."
+    }
+  },
+  {
+    "id": "TD-01509",
+    "base_id": "G32-01",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，臨場應變還有進步空間呢。",
+      "ja": "別の角度から考えると、臨機応変な対応にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 상황 대처, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการปรับตัวตามสถานการณ์ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in adaptability."
+    }
+  },
+  {
+    "id": "TD-01510",
+    "base_id": "G32-02",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "臨場應變真是讓人大開眼界。",
+      "ja": "臨機応変な対応には驚かされますね。",
+      "ko": "상황 대처, 정말 놀랍네요.",
+      "th": "เรื่องการปรับตัวตามสถานการณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to adaptability was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01511",
+    "base_id": "G32-02",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，臨場應變真是讓人大開眼界。",
+      "ja": "正直なところ、臨機応変な対応には驚かされますね。",
+      "ko": "솔직히 말해서, 상황 대처, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการปรับตัวตามสถานการณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to adaptability was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01512",
+    "base_id": "G32-02",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，臨場應變真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、臨機応変な対応には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 상황 대처, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการปรับตัวตามสถานการณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to adaptability was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01513",
+    "base_id": "G32-02",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，臨場應變真是讓人大開眼界。",
+      "ja": "別の角度から考えると、臨機応変な対応には驚かされますね。",
+      "ko": "다른 관점에서 보면, 상황 대처, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการปรับตัวตามสถานการณ์นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to adaptability was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01514",
+    "base_id": "G32-03",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對臨場應變的理解不太一樣。",
+      "ja": "臨機応変な対応についての認識が違うようですね。",
+      "ko": "상황 대처에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการปรับตัวตามสถานการณ์ต่างกันนะ",
+      "en": "Apparently we have different ideas about adaptability."
+    }
+  },
+  {
+    "id": "TD-01515",
+    "base_id": "G32-03",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對臨場應變的理解不太一樣。",
+      "ja": "正直なところ、臨機応変な対応についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 상황 대처에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการปรับตัวตามสถานการณ์ต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about adaptability."
+    }
+  },
+  {
+    "id": "TD-01516",
+    "base_id": "G32-03",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對臨場應變的理解不太一樣。",
+      "ja": "この試合に限って言えば、臨機応変な対応についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 상황 대처에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการปรับตัวตามสถานการณ์ต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about adaptability."
+    }
+  },
+  {
+    "id": "TD-01517",
+    "base_id": "G32-03",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對臨場應變的理解不太一樣。",
+      "ja": "別の角度から考えると、臨機応変な対応についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 상황 대처에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการปรับตัวตามสถานการณ์ต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about adaptability."
+    }
+  },
+  {
+    "id": "TD-01518",
+    "base_id": "G32-04",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下臨場應變？",
+      "ja": "まず臨機応変な対応を見直してみませんか？",
+      "ko": "먼저 상황 대처부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการปรับตัวตามสถานการณ์ก่อนดีไหม",
+      "en": "Shall we reconsider adaptability first?"
+    }
+  },
+  {
+    "id": "TD-01519",
+    "base_id": "G32-04",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下臨場應變？",
+      "ja": "正直なところ、まず臨機応変な対応を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 상황 대처부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการปรับตัวตามสถานการณ์ก่อนดีไหม",
+      "en": "Frankly, shall we reconsider adaptability first?"
+    }
+  },
+  {
+    "id": "TD-01520",
+    "base_id": "G32-04",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下臨場應變？",
+      "ja": "この試合に限って言えば、まず臨機応変な対応を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 상황 대처부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการปรับตัวตามสถานการณ์ก่อนดีไหม",
+      "en": "In this match, shall we reconsider adaptability first?"
+    }
+  },
+  {
+    "id": "TD-01521",
+    "base_id": "G32-04",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下臨場應變？",
+      "ja": "別の角度から考えると、まず臨機応変な対応を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 상황 대처부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการปรับตัวตามสถานการณ์ก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider adaptability first?"
+    }
+  },
+  {
+    "id": "TD-01522",
+    "base_id": "G32-05",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了臨場應變。",
+      "ja": "自信だけでは臨機応変な対応は改善しませんよ。",
+      "ko": "자신감만으로는 상황 대처가든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การปรับตัวตามสถานการณ์ดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve adaptability."
+    }
+  },
+  {
+    "id": "TD-01523",
+    "base_id": "G32-05",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了臨場應變。",
+      "ja": "正直なところ、自信だけでは臨機応変な対応は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 상황 대처가든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การปรับตัวตามสถานการณ์ดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve adaptability."
+    }
+  },
+  {
+    "id": "TD-01524",
+    "base_id": "G32-05",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了臨場應變。",
+      "ja": "この試合に限って言えば、自信だけでは臨機応変な対応は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 상황 대처가든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การปรับตัวตามสถานการณ์ดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve adaptability."
+    }
+  },
+  {
+    "id": "TD-01525",
+    "base_id": "G32-05",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了臨場應變。",
+      "ja": "別の角度から考えると、自信だけでは臨機応変な対応は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 상황 대처가든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การปรับตัวตามสถานการณ์ดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve adaptability."
+    }
+  },
+  {
+    "id": "TD-01526",
+    "base_id": "G32-06",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善臨場應變。",
+      "ja": "言い争うより臨機応変な対応を改善したいですね。",
+      "ko": "말싸움보다는 상황 대처 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการปรับตัวตามสถานการณ์มากกว่า",
+      "en": "I'd rather improve adaptability than argue."
+    }
+  },
+  {
+    "id": "TD-01527",
+    "base_id": "G32-06",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善臨場應變。",
+      "ja": "正直なところ、言い争うより臨機応変な対応を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 상황 대처 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการปรับตัวตามสถานการณ์มากกว่า",
+      "en": "Frankly, i'd rather improve adaptability than argue."
+    }
+  },
+  {
+    "id": "TD-01528",
+    "base_id": "G32-06",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善臨場應變。",
+      "ja": "この試合に限って言えば、言い争うより臨機応変な対応を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 상황 대처 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการปรับตัวตามสถานการณ์มากกว่า",
+      "en": "In this match, i'd rather improve adaptability than argue."
+    }
+  },
+  {
+    "id": "TD-01529",
+    "base_id": "G32-06",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善臨場應變。",
+      "ja": "別の角度から考えると、言い争うより臨機応変な対応を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 상황 대처 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการปรับตัวตามสถานการณ์มากกว่า",
+      "en": "Looking at it another way, i'd rather improve adaptability than argue."
+    }
+  },
+  {
+    "id": "TD-01530",
+    "base_id": "G32-07",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的臨場應變能更有說服力。",
+      "ja": "次は臨機応変な対応でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 상황 대처에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการปรับตัวตามสถานการณ์ได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing adaptability."
+    }
+  },
+  {
+    "id": "TD-01531",
+    "base_id": "G32-07",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的臨場應變能更有說服力。",
+      "ja": "正直なところ、次は臨機応変な対応でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 상황 대처에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการปรับตัวตามสถานการณ์ได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing adaptability."
+    }
+  },
+  {
+    "id": "TD-01532",
+    "base_id": "G32-07",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的臨場應變能更有說服力。",
+      "ja": "この試合に限って言えば、次は臨機応変な対応でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 상황 대처에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการปรับตัวตามสถานการณ์ได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing adaptability."
+    }
+  },
+  {
+    "id": "TD-01533",
+    "base_id": "G32-07",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的臨場應變能更有說服力。",
+      "ja": "別の角度から考えると、次は臨機応変な対応でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 상황 대처에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการปรับตัวตามสถานการณ์ได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing adaptability."
+    }
+  },
+  {
+    "id": "TD-01534",
+    "base_id": "G32-08",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "臨場應變似乎不是我們今天的強項。",
+      "ja": "今日は臨機応変な対応が得意とは言えなさそうですね。",
+      "ko": "오늘은 상황 대처가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการปรับตัวตามสถานการณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently adaptability isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01535",
+    "base_id": "G32-08",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，臨場應變似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は臨機応変な対応が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 상황 대처가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการปรับตัวตามสถานการณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently adaptability isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01536",
+    "base_id": "G32-08",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，臨場應變似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は臨機応変な対応が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 상황 대처가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการปรับตัวตามสถานการณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently adaptability isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01537",
+    "base_id": "G32-08",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，臨場應變似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は臨機応変な対応が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 상황 대처가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการปรับตัวตามสถานการณ์จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently adaptability isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01538",
+    "base_id": "G32-09",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把臨場應變做好，再談其他的吧。",
+      "ja": "まず臨機応変な対応をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 상황 대처부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการปรับตัวตามสถานการณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get adaptability right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01539",
+    "base_id": "G32-09",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把臨場應變做好，再談其他的吧。",
+      "ja": "正直なところ、まず臨機応変な対応をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 상황 대처부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการปรับตัวตามสถานการณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get adaptability right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01540",
+    "base_id": "G32-09",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把臨場應變做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず臨機応変な対応をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 상황 대처부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการปรับตัวตามสถานการณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get adaptability right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01541",
+    "base_id": "G32-09",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把臨場應變做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず臨機応変な対応をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 상황 대처부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการปรับตัวตามสถานการณ์ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get adaptability right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01542",
+    "base_id": "G32-10",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的臨場應變嗎？真有意思。",
+      "ja": "これが私たちの臨機応変な対応ですか。面白いですね。",
+      "ko": "이게 우리 팀의 상황 대처인가요? 흥미롭네요.",
+      "th": "นี่คือการปรับตัวตามสถานการณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our adaptability? Interesting."
+    }
+  },
+  {
+    "id": "TD-01543",
+    "base_id": "G32-10",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的臨場應變嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの臨機応変な対応ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 상황 대처인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการปรับตัวตามสถานการณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our adaptability? Interesting."
+    }
+  },
+  {
+    "id": "TD-01544",
+    "base_id": "G32-10",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的臨場應變嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの臨機応変な対応ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 상황 대처인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการปรับตัวตามสถานการณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our adaptability? Interesting."
+    }
+  },
+  {
+    "id": "TD-01545",
+    "base_id": "G32-10",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的臨場應變嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの臨機応変な対応ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 상황 대처인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการปรับตัวตามสถานการณ์ของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our adaptability? Interesting."
+    }
+  },
+  {
+    "id": "TD-01546",
+    "base_id": "G32-11",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "臨場應變需要的是行動，不是藉口。",
+      "ja": "臨機応変な対応に必要なのは行動であって、言い訳ではありません。",
+      "ko": "상황 대처에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการปรับตัวตามสถานการณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What adaptability needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01547",
+    "base_id": "G32-11",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，臨場應變需要的是行動，不是藉口。",
+      "ja": "正直なところ、臨機応変な対応に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 상황 대처에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการปรับตัวตามสถานการณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what adaptability needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01548",
+    "base_id": "G32-11",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，臨場應變需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、臨機応変な対応に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 상황 대처에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการปรับตัวตามสถานการณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what adaptability needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01549",
+    "base_id": "G32-11",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，臨場應變需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、臨機応変な対応に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 상황 대처에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการปรับตัวตามสถานการณ์ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what adaptability needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01550",
+    "base_id": "G32-12",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的臨場應變。",
+      "ja": "もっと効果的な臨機応変な対応を見たいですね。",
+      "ko": "좀 더 효과적인 상황 대처를 보고 싶네요.",
+      "th": "อยากเห็นการปรับตัวตามสถานการณ์ที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective adaptability."
+    }
+  },
+  {
+    "id": "TD-01551",
+    "base_id": "G32-12",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的臨場應變。",
+      "ja": "正直なところ、もっと効果的な臨機応変な対応を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 상황 대처를 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการปรับตัวตามสถานการณ์ที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective adaptability."
+    }
+  },
+  {
+    "id": "TD-01552",
+    "base_id": "G32-12",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的臨場應變。",
+      "ja": "この試合に限って言えば、もっと効果的な臨機応変な対応を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 상황 대처를 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการปรับตัวตามสถานการณ์ที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective adaptability."
+    }
+  },
+  {
+    "id": "TD-01553",
+    "base_id": "G32-12",
+    "category": "遊戲情境",
+    "scenario": "臨場應變",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "臨場應變",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的臨場應變。",
+      "ja": "別の角度から考えると、もっと効果的な臨機応変な対応を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 상황 대처를 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการปรับตัวตามสถานการณ์ที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective adaptability."
+    }
+  }
+]

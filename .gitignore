@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+.vite/
+*.log
+*.tsbuildinfo
+.relay/handoff.md
+corpus/reports/yue-*.json
+staging/

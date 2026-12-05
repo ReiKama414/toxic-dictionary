@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01458",
+    "base_id": "G31-01",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資訊分享還有進步空間呢。",
+      "ja": "情報共有にはまだ伸びしろがありますね。",
+      "ko": "정보 공유, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการแชร์ข้อมูลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in information sharing."
+    }
+  },
+  {
+    "id": "TD-01459",
+    "base_id": "G31-01",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資訊分享還有進步空間呢。",
+      "ja": "正直なところ、情報共有にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 정보 공유, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการแชร์ข้อมูลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in information sharing."
+    }
+  },
+  {
+    "id": "TD-01460",
+    "base_id": "G31-01",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資訊分享還有進步空間呢。",
+      "ja": "この試合に限って言えば、情報共有にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 정보 공유, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการแชร์ข้อมูลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in information sharing."
+    }
+  },
+  {
+    "id": "TD-01461",
+    "base_id": "G31-01",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資訊分享還有進步空間呢。",
+      "ja": "別の角度から考えると、情報共有にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 정보 공유, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการแชร์ข้อมูลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in information sharing."
+    }
+  },
+  {
+    "id": "TD-01462",
+    "base_id": "G31-02",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資訊分享真是讓人大開眼界。",
+      "ja": "情報共有には驚かされますね。",
+      "ko": "정보 공유, 정말 놀랍네요.",
+      "th": "เรื่องการแชร์ข้อมูลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to information sharing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01463",
+    "base_id": "G31-02",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資訊分享真是讓人大開眼界。",
+      "ja": "正直なところ、情報共有には驚かされますね。",
+      "ko": "솔직히 말해서, 정보 공유, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการแชร์ข้อมูลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to information sharing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01464",
+    "base_id": "G31-02",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資訊分享真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、情報共有には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 정보 공유, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการแชร์ข้อมูลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to information sharing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01465",
+    "base_id": "G31-02",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資訊分享真是讓人大開眼界。",
+      "ja": "別の角度から考えると、情報共有には驚かされますね。",
+      "ko": "다른 관점에서 보면, 정보 공유, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการแชร์ข้อมูลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to information sharing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01466",
+    "base_id": "G31-03",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對資訊分享的理解不太一樣。",
+      "ja": "情報共有についての認識が違うようですね。",
+      "ko": "정보 공유에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการแชร์ข้อมูลต่างกันนะ",
+      "en": "Apparently we have different ideas about information sharing."
+    }
+  },
+  {
+    "id": "TD-01467",
+    "base_id": "G31-03",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對資訊分享的理解不太一樣。",
+      "ja": "正直なところ、情報共有についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 정보 공유에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการแชร์ข้อมูลต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about information sharing."
+    }
+  },
+  {
+    "id": "TD-01468",
+    "base_id": "G31-03",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對資訊分享的理解不太一樣。",
+      "ja": "この試合に限って言えば、情報共有についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 정보 공유에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการแชร์ข้อมูลต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about information sharing."
+    }
+  },
+  {
+    "id": "TD-01469",
+    "base_id": "G31-03",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對資訊分享的理解不太一樣。",
+      "ja": "別の角度から考えると、情報共有についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 정보 공유에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการแชร์ข้อมูลต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about information sharing."
+    }
+  },
+  {
+    "id": "TD-01470",
+    "base_id": "G31-04",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下資訊分享？",
+      "ja": "まず情報共有を見直してみませんか？",
+      "ko": "먼저 정보 공유부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการแชร์ข้อมูลก่อนดีไหม",
+      "en": "Shall we reconsider information sharing first?"
+    }
+  },
+  {
+    "id": "TD-01471",
+    "base_id": "G31-04",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下資訊分享？",
+      "ja": "正直なところ、まず情報共有を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 정보 공유부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการแชร์ข้อมูลก่อนดีไหม",
+      "en": "Frankly, shall we reconsider information sharing first?"
+    }
+  },
+  {
+    "id": "TD-01472",
+    "base_id": "G31-04",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下資訊分享？",
+      "ja": "この試合に限って言えば、まず情報共有を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 정보 공유부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการแชร์ข้อมูลก่อนดีไหม",
+      "en": "In this match, shall we reconsider information sharing first?"
+    }
+  },
+  {
+    "id": "TD-01473",
+    "base_id": "G31-04",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下資訊分享？",
+      "ja": "別の角度から考えると、まず情報共有を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 정보 공유부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการแชร์ข้อมูลก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider information sharing first?"
+    }
+  },
+  {
+    "id": "TD-01474",
+    "base_id": "G31-05",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了資訊分享。",
+      "ja": "自信だけでは情報共有は改善しませんよ。",
+      "ko": "자신감만으로는 정보 공유가든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแชร์ข้อมูลดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve information sharing."
+    }
+  },
+  {
+    "id": "TD-01475",
+    "base_id": "G31-05",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了資訊分享。",
+      "ja": "正直なところ、自信だけでは情報共有は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 정보 공유가든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแชร์ข้อมูลดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve information sharing."
+    }
+  },
+  {
+    "id": "TD-01476",
+    "base_id": "G31-05",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了資訊分享。",
+      "ja": "この試合に限って言えば、自信だけでは情報共有は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 정보 공유가든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแชร์ข้อมูลดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve information sharing."
+    }
+  },
+  {
+    "id": "TD-01477",
+    "base_id": "G31-05",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了資訊分享。",
+      "ja": "別の角度から考えると、自信だけでは情報共有は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 정보 공유가든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การแชร์ข้อมูลดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve information sharing."
+    }
+  },
+  {
+    "id": "TD-01478",
+    "base_id": "G31-06",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善資訊分享。",
+      "ja": "言い争うより情報共有を改善したいですね。",
+      "ko": "말싸움보다는 정보 공유 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแชร์ข้อมูลมากกว่า",
+      "en": "I'd rather improve information sharing than argue."
+    }
+  },
+  {
+    "id": "TD-01479",
+    "base_id": "G31-06",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善資訊分享。",
+      "ja": "正直なところ、言い争うより情報共有を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 정보 공유 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแชร์ข้อมูลมากกว่า",
+      "en": "Frankly, i'd rather improve information sharing than argue."
+    }
+  },
+  {
+    "id": "TD-01480",
+    "base_id": "G31-06",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善資訊分享。",
+      "ja": "この試合に限って言えば、言い争うより情報共有を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 정보 공유 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแชร์ข้อมูลมากกว่า",
+      "en": "In this match, i'd rather improve information sharing than argue."
+    }
+  },
+  {
+    "id": "TD-01481",
+    "base_id": "G31-06",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善資訊分享。",
+      "ja": "別の角度から考えると、言い争うより情報共有を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 정보 공유 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการแชร์ข้อมูลมากกว่า",
+      "en": "Looking at it another way, i'd rather improve information sharing than argue."
+    }
+  },
+  {
+    "id": "TD-01482",
+    "base_id": "G31-07",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的資訊分享能更有說服力。",
+      "ja": "次は情報共有でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 정보 공유에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการแชร์ข้อมูลได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing information sharing."
+    }
+  },
+  {
+    "id": "TD-01483",
+    "base_id": "G31-07",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的資訊分享能更有說服力。",
+      "ja": "正直なところ、次は情報共有でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 정보 공유에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการแชร์ข้อมูลได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing information sharing."
+    }
+  },
+  {
+    "id": "TD-01484",
+    "base_id": "G31-07",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的資訊分享能更有說服力。",
+      "ja": "この試合に限って言えば、次は情報共有でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 정보 공유에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการแชร์ข้อมูลได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing information sharing."
+    }
+  },
+  {
+    "id": "TD-01485",
+    "base_id": "G31-07",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的資訊分享能更有說服力。",
+      "ja": "別の角度から考えると、次は情報共有でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 정보 공유에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการแชร์ข้อมูลได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing information sharing."
+    }
+  },
+  {
+    "id": "TD-01486",
+    "base_id": "G31-08",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資訊分享似乎不是我們今天的強項。",
+      "ja": "今日は情報共有が得意とは言えなさそうですね。",
+      "ko": "오늘은 정보 공유가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการแชร์ข้อมูลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently information sharing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01487",
+    "base_id": "G31-08",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資訊分享似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は情報共有が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 정보 공유가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการแชร์ข้อมูลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently information sharing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01488",
+    "base_id": "G31-08",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資訊分享似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は情報共有が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 정보 공유가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการแชร์ข้อมูลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently information sharing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01489",
+    "base_id": "G31-08",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資訊分享似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は情報共有が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 정보 공유가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการแชร์ข้อมูลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently information sharing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01490",
+    "base_id": "G31-09",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把資訊分享做好，再談其他的吧。",
+      "ja": "まず情報共有をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 정보 공유부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการแชร์ข้อมูลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get information sharing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01491",
+    "base_id": "G31-09",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把資訊分享做好，再談其他的吧。",
+      "ja": "正直なところ、まず情報共有をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 정보 공유부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการแชร์ข้อมูลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get information sharing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01492",
+    "base_id": "G31-09",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把資訊分享做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず情報共有をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 정보 공유부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการแชร์ข้อมูลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get information sharing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01493",
+    "base_id": "G31-09",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把資訊分享做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず情報共有をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 정보 공유부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการแชร์ข้อมูลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get information sharing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01494",
+    "base_id": "G31-10",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的資訊分享嗎？真有意思。",
+      "ja": "これが私たちの情報共有ですか。面白いですね。",
+      "ko": "이게 우리 팀의 정보 공유인가요? 흥미롭네요.",
+      "th": "นี่คือการแชร์ข้อมูลของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our information sharing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01495",
+    "base_id": "G31-10",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的資訊分享嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの情報共有ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 정보 공유인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการแชร์ข้อมูลของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our information sharing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01496",
+    "base_id": "G31-10",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的資訊分享嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの情報共有ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 정보 공유인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการแชร์ข้อมูลของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our information sharing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01497",
+    "base_id": "G31-10",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的資訊分享嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの情報共有ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 정보 공유인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการแชร์ข้อมูลของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our information sharing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01498",
+    "base_id": "G31-11",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "資訊分享需要的是行動，不是藉口。",
+      "ja": "情報共有に必要なのは行動であって、言い訳ではありません。",
+      "ko": "정보 공유에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการแชร์ข้อมูลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What information sharing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01499",
+    "base_id": "G31-11",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，資訊分享需要的是行動，不是藉口。",
+      "ja": "正直なところ、情報共有に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 정보 공유에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการแชร์ข้อมูลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what information sharing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01500",
+    "base_id": "G31-11",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，資訊分享需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、情報共有に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 정보 공유에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการแชร์ข้อมูลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what information sharing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01501",
+    "base_id": "G31-11",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，資訊分享需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、情報共有に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 정보 공유에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการแชร์ข้อมูลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what information sharing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01502",
+    "base_id": "G31-12",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的資訊分享。",
+      "ja": "もっと効果的な情報共有を見たいですね。",
+      "ko": "좀 더 효과적인 정보 공유를 보고 싶네요.",
+      "th": "อยากเห็นการแชร์ข้อมูลที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective information sharing."
+    }
+  },
+  {
+    "id": "TD-01503",
+    "base_id": "G31-12",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的資訊分享。",
+      "ja": "正直なところ、もっと効果的な情報共有を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 정보 공유를 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการแชร์ข้อมูลที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective information sharing."
+    }
+  },
+  {
+    "id": "TD-01504",
+    "base_id": "G31-12",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的資訊分享。",
+      "ja": "この試合に限って言えば、もっと効果的な情報共有を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 정보 공유를 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการแชร์ข้อมูลที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective information sharing."
+    }
+  },
+  {
+    "id": "TD-01505",
+    "base_id": "G31-12",
+    "category": "遊戲情境",
+    "scenario": "資訊分享",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "資訊分享",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的資訊分享。",
+      "ja": "別の角度から考えると、もっと効果的な情報共有を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 정보 공유를 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการแชร์ข้อมูลที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective information sharing."
+    }
+  }
+]

@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00258",
+    "base_id": "G06-01",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "目標優先順序還有進步空間呢。",
+      "ja": "目標の優先順位にはまだ伸びしろがありますね。",
+      "ko": "목표 우선순위, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการจัดลำดับเป้าหมายยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in objective priorities."
+    }
+  },
+  {
+    "id": "TD-00259",
+    "base_id": "G06-01",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，目標優先順序還有進步空間呢。",
+      "ja": "正直なところ、目標の優先順位にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 목표 우선순위, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการจัดลำดับเป้าหมายยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in objective priorities."
+    }
+  },
+  {
+    "id": "TD-00260",
+    "base_id": "G06-01",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，目標優先順序還有進步空間呢。",
+      "ja": "この試合に限って言えば、目標の優先順位にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 목표 우선순위, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการจัดลำดับเป้าหมายยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in objective priorities."
+    }
+  },
+  {
+    "id": "TD-00261",
+    "base_id": "G06-01",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，目標優先順序還有進步空間呢。",
+      "ja": "別の角度から考えると、目標の優先順位にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 목표 우선순위, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการจัดลำดับเป้าหมายยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in objective priorities."
+    }
+  },
+  {
+    "id": "TD-00262",
+    "base_id": "G06-02",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "目標優先順序真是讓人大開眼界。",
+      "ja": "目標の優先順位には驚かされますね。",
+      "ko": "목표 우선순위, 정말 놀랍네요.",
+      "th": "เรื่องการจัดลำดับเป้าหมายนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to objective priorities was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00263",
+    "base_id": "G06-02",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，目標優先順序真是讓人大開眼界。",
+      "ja": "正直なところ、目標の優先順位には驚かされますね。",
+      "ko": "솔직히 말해서, 목표 우선순위, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการจัดลำดับเป้าหมายนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to objective priorities was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00264",
+    "base_id": "G06-02",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，目標優先順序真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、目標の優先順位には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 목표 우선순위, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการจัดลำดับเป้าหมายนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to objective priorities was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00265",
+    "base_id": "G06-02",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，目標優先順序真是讓人大開眼界。",
+      "ja": "別の角度から考えると、目標の優先順位には驚かされますね。",
+      "ko": "다른 관점에서 보면, 목표 우선순위, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการจัดลำดับเป้าหมายนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to objective priorities was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00266",
+    "base_id": "G06-03",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對目標優先順序的理解不太一樣。",
+      "ja": "目標の優先順位についての認識が違うようですね。",
+      "ko": "목표 우선순위에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการจัดลำดับเป้าหมายต่างกันนะ",
+      "en": "Apparently we have different ideas about objective priorities."
+    }
+  },
+  {
+    "id": "TD-00267",
+    "base_id": "G06-03",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對目標優先順序的理解不太一樣。",
+      "ja": "正直なところ、目標の優先順位についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 목표 우선순위에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการจัดลำดับเป้าหมายต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about objective priorities."
+    }
+  },
+  {
+    "id": "TD-00268",
+    "base_id": "G06-03",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對目標優先順序的理解不太一樣。",
+      "ja": "この試合に限って言えば、目標の優先順位についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 목표 우선순위에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการจัดลำดับเป้าหมายต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about objective priorities."
+    }
+  },
+  {
+    "id": "TD-00269",
+    "base_id": "G06-03",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對目標優先順序的理解不太一樣。",
+      "ja": "別の角度から考えると、目標の優先順位についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 목표 우선순위에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการจัดลำดับเป้าหมายต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about objective priorities."
+    }
+  },
+  {
+    "id": "TD-00270",
+    "base_id": "G06-04",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下目標優先順序？",
+      "ja": "まず目標の優先順位を見直してみませんか？",
+      "ko": "먼저 목표 우선순위부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการจัดลำดับเป้าหมายก่อนดีไหม",
+      "en": "Shall we reconsider objective priorities first?"
+    }
+  },
+  {
+    "id": "TD-00271",
+    "base_id": "G06-04",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下目標優先順序？",
+      "ja": "正直なところ、まず目標の優先順位を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 목표 우선순위부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการจัดลำดับเป้าหมายก่อนดีไหม",
+      "en": "Frankly, shall we reconsider objective priorities first?"
+    }
+  },
+  {
+    "id": "TD-00272",
+    "base_id": "G06-04",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下目標優先順序？",
+      "ja": "この試合に限って言えば、まず目標の優先順位を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 목표 우선순위부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการจัดลำดับเป้าหมายก่อนดีไหม",
+      "en": "In this match, shall we reconsider objective priorities first?"
+    }
+  },
+  {
+    "id": "TD-00273",
+    "base_id": "G06-04",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下目標優先順序？",
+      "ja": "別の角度から考えると、まず目標の優先順位を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 목표 우선순위부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการจัดลำดับเป้าหมายก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider objective priorities first?"
+    }
+  },
+  {
+    "id": "TD-00274",
+    "base_id": "G06-05",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了目標優先順序。",
+      "ja": "自信だけでは目標の優先順位は改善しませんよ。",
+      "ko": "자신감만으로는 목표 우선순위가든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การจัดลำดับเป้าหมายดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve objective priorities."
+    }
+  },
+  {
+    "id": "TD-00275",
+    "base_id": "G06-05",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了目標優先順序。",
+      "ja": "正直なところ、自信だけでは目標の優先順位は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 목표 우선순위가든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การจัดลำดับเป้าหมายดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve objective priorities."
+    }
+  },
+  {
+    "id": "TD-00276",
+    "base_id": "G06-05",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了目標優先順序。",
+      "ja": "この試合に限って言えば、自信だけでは目標の優先順位は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 목표 우선순위가든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การจัดลำดับเป้าหมายดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve objective priorities."
+    }
+  },
+  {
+    "id": "TD-00277",
+    "base_id": "G06-05",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了目標優先順序。",
+      "ja": "別の角度から考えると、自信だけでは目標の優先順位は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 목표 우선순위가든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การจัดลำดับเป้าหมายดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve objective priorities."
+    }
+  },
+  {
+    "id": "TD-00278",
+    "base_id": "G06-06",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善目標優先順序。",
+      "ja": "言い争うより目標の優先順位を改善したいですね。",
+      "ko": "말싸움보다는 목표 우선순위 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการจัดลำดับเป้าหมายมากกว่า",
+      "en": "I'd rather improve objective priorities than argue."
+    }
+  },
+  {
+    "id": "TD-00279",
+    "base_id": "G06-06",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善目標優先順序。",
+      "ja": "正直なところ、言い争うより目標の優先順位を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 목표 우선순위 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการจัดลำดับเป้าหมายมากกว่า",
+      "en": "Frankly, i'd rather improve objective priorities than argue."
+    }
+  },
+  {
+    "id": "TD-00280",
+    "base_id": "G06-06",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善目標優先順序。",
+      "ja": "この試合に限って言えば、言い争うより目標の優先順位を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 목표 우선순위 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการจัดลำดับเป้าหมายมากกว่า",
+      "en": "In this match, i'd rather improve objective priorities than argue."
+    }
+  },
+  {
+    "id": "TD-00281",
+    "base_id": "G06-06",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善目標優先順序。",
+      "ja": "別の角度から考えると、言い争うより目標の優先順位を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 목표 우선순위 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการจัดลำดับเป้าหมายมากกว่า",
+      "en": "Looking at it another way, i'd rather improve objective priorities than argue."
+    }
+  },
+  {
+    "id": "TD-00282",
+    "base_id": "G06-07",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的目標優先順序能更有說服力。",
+      "ja": "次は目標の優先順位でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 목표 우선순위에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการจัดลำดับเป้าหมายได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing objective priorities."
+    }
+  },
+  {
+    "id": "TD-00283",
+    "base_id": "G06-07",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的目標優先順序能更有說服力。",
+      "ja": "正直なところ、次は目標の優先順位でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 목표 우선순위에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการจัดลำดับเป้าหมายได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing objective priorities."
+    }
+  },
+  {
+    "id": "TD-00284",
+    "base_id": "G06-07",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的目標優先順序能更有說服力。",
+      "ja": "この試合に限って言えば、次は目標の優先順位でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 목표 우선순위에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการจัดลำดับเป้าหมายได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing objective priorities."
+    }
+  },
+  {
+    "id": "TD-00285",
+    "base_id": "G06-07",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的目標優先順序能更有說服力。",
+      "ja": "別の角度から考えると、次は目標の優先順位でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 목표 우선순위에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการจัดลำดับเป้าหมายได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing objective priorities."
+    }
+  },
+  {
+    "id": "TD-00286",
+    "base_id": "G06-08",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "目標優先順序似乎不是我們今天的強項。",
+      "ja": "今日は目標の優先順位が得意とは言えなさそうですね。",
+      "ko": "오늘은 목표 우선순위가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการจัดลำดับเป้าหมายจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently objective priorities isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00287",
+    "base_id": "G06-08",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，目標優先順序似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は目標の優先順位が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 목표 우선순위가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการจัดลำดับเป้าหมายจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently objective priorities isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00288",
+    "base_id": "G06-08",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，目標優先順序似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は目標の優先順位が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 목표 우선순위가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการจัดลำดับเป้าหมายจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently objective priorities isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00289",
+    "base_id": "G06-08",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，目標優先順序似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は目標の優先順位が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 목표 우선순위가 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการจัดลำดับเป้าหมายจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently objective priorities isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00290",
+    "base_id": "G06-09",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把目標優先順序做好，再談其他的吧。",
+      "ja": "まず目標の優先順位をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 목표 우선순위부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการจัดลำดับเป้าหมายให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get objective priorities right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00291",
+    "base_id": "G06-09",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把目標優先順序做好，再談其他的吧。",
+      "ja": "正直なところ、まず目標の優先順位をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 목표 우선순위부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการจัดลำดับเป้าหมายให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get objective priorities right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00292",
+    "base_id": "G06-09",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把目標優先順序做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず目標の優先順位をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 목표 우선순위부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการจัดลำดับเป้าหมายให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get objective priorities right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00293",
+    "base_id": "G06-09",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把目標優先順序做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず目標の優先順位をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 목표 우선순위부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการจัดลำดับเป้าหมายให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get objective priorities right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00294",
+    "base_id": "G06-10",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的目標優先順序嗎？真有意思。",
+      "ja": "これが私たちの目標の優先順位ですか。面白いですね。",
+      "ko": "이게 우리 팀의 목표 우선순위인가요? 흥미롭네요.",
+      "th": "นี่คือการจัดลำดับเป้าหมายของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our objective priorities? Interesting."
+    }
+  },
+  {
+    "id": "TD-00295",
+    "base_id": "G06-10",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的目標優先順序嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの目標の優先順位ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 목표 우선순위인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการจัดลำดับเป้าหมายของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our objective priorities? Interesting."
+    }
+  },
+  {
+    "id": "TD-00296",
+    "base_id": "G06-10",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的目標優先順序嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの目標の優先順位ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 목표 우선순위인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการจัดลำดับเป้าหมายของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our objective priorities? Interesting."
+    }
+  },
+  {
+    "id": "TD-00297",
+    "base_id": "G06-10",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的目標優先順序嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの目標の優先順位ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 목표 우선순위인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการจัดลำดับเป้าหมายของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our objective priorities? Interesting."
+    }
+  },
+  {
+    "id": "TD-00298",
+    "base_id": "G06-11",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "目標優先順序需要的是行動，不是藉口。",
+      "ja": "目標の優先順位に必要なのは行動であって、言い訳ではありません。",
+      "ko": "목표 우선순위에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการจัดลำดับเป้าหมายต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What objective priorities needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00299",
+    "base_id": "G06-11",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，目標優先順序需要的是行動，不是藉口。",
+      "ja": "正直なところ、目標の優先順位に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 목표 우선순위에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการจัดลำดับเป้าหมายต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what objective priorities needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00300",
+    "base_id": "G06-11",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，目標優先順序需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、目標の優先順位に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 목표 우선순위에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการจัดลำดับเป้าหมายต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what objective priorities needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00301",
+    "base_id": "G06-11",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，目標優先順序需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、目標の優先順位に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 목표 우선순위에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการจัดลำดับเป้าหมายต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what objective priorities needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00302",
+    "base_id": "G06-12",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的目標優先順序。",
+      "ja": "もっと効果的な目標の優先順位を見たいですね。",
+      "ko": "좀 더 효과적인 목표 우선순위를 보고 싶네요.",
+      "th": "อยากเห็นการจัดลำดับเป้าหมายที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective objective priorities."
+    }
+  },
+  {
+    "id": "TD-00303",
+    "base_id": "G06-12",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的目標優先順序。",
+      "ja": "正直なところ、もっと効果的な目標の優先順位を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 목표 우선순위를 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการจัดลำดับเป้าหมายที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective objective priorities."
+    }
+  },
+  {
+    "id": "TD-00304",
+    "base_id": "G06-12",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的目標優先順序。",
+      "ja": "この試合に限って言えば、もっと効果的な目標の優先順位を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 목표 우선순위를 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการจัดลำดับเป้าหมายที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective objective priorities."
+    }
+  },
+  {
+    "id": "TD-00305",
+    "base_id": "G06-12",
+    "category": "遊戲情境",
+    "scenario": "目標優先順序",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "目標優先順序",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的目標優先順序。",
+      "ja": "別の角度から考えると、もっと効果的な目標の優先順位を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 목표 우선순위를 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการจัดลำดับเป้าหมายที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective objective priorities."
+    }
+  }
+]

@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01122",
+    "base_id": "G24-01",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "節奏控制還有進步空間呢。",
+      "ja": "ペース配分にはまだ伸びしろがありますね。",
+      "ko": "페이스 조절, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการควบคุมจังหวะยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in pacing."
+    }
+  },
+  {
+    "id": "TD-01123",
+    "base_id": "G24-01",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，節奏控制還有進步空間呢。",
+      "ja": "正直なところ、ペース配分にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 페이스 조절, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการควบคุมจังหวะยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in pacing."
+    }
+  },
+  {
+    "id": "TD-01124",
+    "base_id": "G24-01",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，節奏控制還有進步空間呢。",
+      "ja": "この試合に限って言えば、ペース配分にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 페이스 조절, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการควบคุมจังหวะยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in pacing."
+    }
+  },
+  {
+    "id": "TD-01125",
+    "base_id": "G24-01",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，節奏控制還有進步空間呢。",
+      "ja": "別の角度から考えると、ペース配分にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 페이스 조절, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการควบคุมจังหวะยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in pacing."
+    }
+  },
+  {
+    "id": "TD-01126",
+    "base_id": "G24-02",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "節奏控制真是讓人大開眼界。",
+      "ja": "ペース配分には驚かされますね。",
+      "ko": "페이스 조절, 정말 놀랍네요.",
+      "th": "เรื่องการควบคุมจังหวะนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to pacing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01127",
+    "base_id": "G24-02",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，節奏控制真是讓人大開眼界。",
+      "ja": "正直なところ、ペース配分には驚かされますね。",
+      "ko": "솔직히 말해서, 페이스 조절, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการควบคุมจังหวะนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to pacing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01128",
+    "base_id": "G24-02",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，節奏控制真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、ペース配分には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 페이스 조절, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการควบคุมจังหวะนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to pacing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01129",
+    "base_id": "G24-02",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，節奏控制真是讓人大開眼界。",
+      "ja": "別の角度から考えると、ペース配分には驚かされますね。",
+      "ko": "다른 관점에서 보면, 페이스 조절, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการควบคุมจังหวะนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to pacing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01130",
+    "base_id": "G24-03",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對節奏控制的理解不太一樣。",
+      "ja": "ペース配分についての認識が違うようですね。",
+      "ko": "페이스 조절에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการควบคุมจังหวะต่างกันนะ",
+      "en": "Apparently we have different ideas about pacing."
+    }
+  },
+  {
+    "id": "TD-01131",
+    "base_id": "G24-03",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對節奏控制的理解不太一樣。",
+      "ja": "正直なところ、ペース配分についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 페이스 조절에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการควบคุมจังหวะต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about pacing."
+    }
+  },
+  {
+    "id": "TD-01132",
+    "base_id": "G24-03",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對節奏控制的理解不太一樣。",
+      "ja": "この試合に限って言えば、ペース配分についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 페이스 조절에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการควบคุมจังหวะต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about pacing."
+    }
+  },
+  {
+    "id": "TD-01133",
+    "base_id": "G24-03",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對節奏控制的理解不太一樣。",
+      "ja": "別の角度から考えると、ペース配分についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 페이스 조절에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการควบคุมจังหวะต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about pacing."
+    }
+  },
+  {
+    "id": "TD-01134",
+    "base_id": "G24-04",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下節奏控制？",
+      "ja": "まずペース配分を見直してみませんか？",
+      "ko": "먼저 페이스 조절부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการควบคุมจังหวะก่อนดีไหม",
+      "en": "Shall we reconsider pacing first?"
+    }
+  },
+  {
+    "id": "TD-01135",
+    "base_id": "G24-04",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下節奏控制？",
+      "ja": "正直なところ、まずペース配分を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 페이스 조절부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการควบคุมจังหวะก่อนดีไหม",
+      "en": "Frankly, shall we reconsider pacing first?"
+    }
+  },
+  {
+    "id": "TD-01136",
+    "base_id": "G24-04",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下節奏控制？",
+      "ja": "この試合に限って言えば、まずペース配分を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 페이스 조절부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการควบคุมจังหวะก่อนดีไหม",
+      "en": "In this match, shall we reconsider pacing first?"
+    }
+  },
+  {
+    "id": "TD-01137",
+    "base_id": "G24-04",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下節奏控制？",
+      "ja": "別の角度から考えると、まずペース配分を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 페이스 조절부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการควบคุมจังหวะก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider pacing first?"
+    }
+  },
+  {
+    "id": "TD-01138",
+    "base_id": "G24-05",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了節奏控制。",
+      "ja": "自信だけではペース配分は改善しませんよ。",
+      "ko": "자신감만으로는 페이스 조절이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การควบคุมจังหวะดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve pacing."
+    }
+  },
+  {
+    "id": "TD-01139",
+    "base_id": "G24-05",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了節奏控制。",
+      "ja": "正直なところ、自信だけではペース配分は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 페이스 조절이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การควบคุมจังหวะดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve pacing."
+    }
+  },
+  {
+    "id": "TD-01140",
+    "base_id": "G24-05",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了節奏控制。",
+      "ja": "この試合に限って言えば、自信だけではペース配分は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 페이스 조절이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การควบคุมจังหวะดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve pacing."
+    }
+  },
+  {
+    "id": "TD-01141",
+    "base_id": "G24-05",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了節奏控制。",
+      "ja": "別の角度から考えると、自信だけではペース配分は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 페이스 조절이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การควบคุมจังหวะดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve pacing."
+    }
+  },
+  {
+    "id": "TD-01142",
+    "base_id": "G24-06",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善節奏控制。",
+      "ja": "言い争うよりペース配分を改善したいですね。",
+      "ko": "말싸움보다는 페이스 조절 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการควบคุมจังหวะมากกว่า",
+      "en": "I'd rather improve pacing than argue."
+    }
+  },
+  {
+    "id": "TD-01143",
+    "base_id": "G24-06",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善節奏控制。",
+      "ja": "正直なところ、言い争うよりペース配分を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 페이스 조절 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการควบคุมจังหวะมากกว่า",
+      "en": "Frankly, i'd rather improve pacing than argue."
+    }
+  },
+  {
+    "id": "TD-01144",
+    "base_id": "G24-06",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善節奏控制。",
+      "ja": "この試合に限って言えば、言い争うよりペース配分を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 페이스 조절 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการควบคุมจังหวะมากกว่า",
+      "en": "In this match, i'd rather improve pacing than argue."
+    }
+  },
+  {
+    "id": "TD-01145",
+    "base_id": "G24-06",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善節奏控制。",
+      "ja": "別の角度から考えると、言い争うよりペース配分を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 페이스 조절 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการควบคุมจังหวะมากกว่า",
+      "en": "Looking at it another way, i'd rather improve pacing than argue."
+    }
+  },
+  {
+    "id": "TD-01146",
+    "base_id": "G24-07",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的節奏控制能更有說服力。",
+      "ja": "次はペース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 페이스 조절에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการควบคุมจังหวะได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing pacing."
+    }
+  },
+  {
+    "id": "TD-01147",
+    "base_id": "G24-07",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的節奏控制能更有說服力。",
+      "ja": "正直なところ、次はペース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 페이스 조절에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการควบคุมจังหวะได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing pacing."
+    }
+  },
+  {
+    "id": "TD-01148",
+    "base_id": "G24-07",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的節奏控制能更有說服力。",
+      "ja": "この試合に限って言えば、次はペース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 페이스 조절에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการควบคุมจังหวะได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing pacing."
+    }
+  },
+  {
+    "id": "TD-01149",
+    "base_id": "G24-07",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的節奏控制能更有說服力。",
+      "ja": "別の角度から考えると、次はペース配分でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 페이스 조절에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการควบคุมจังหวะได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing pacing."
+    }
+  },
+  {
+    "id": "TD-01150",
+    "base_id": "G24-08",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "節奏控制似乎不是我們今天的強項。",
+      "ja": "今日はペース配分が得意とは言えなさそうですね。",
+      "ko": "오늘은 페이스 조절이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการควบคุมจังหวะจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently pacing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01151",
+    "base_id": "G24-08",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，節奏控制似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はペース配分が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 페이스 조절이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการควบคุมจังหวะจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently pacing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01152",
+    "base_id": "G24-08",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，節奏控制似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はペース配分が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 페이스 조절이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการควบคุมจังหวะจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently pacing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01153",
+    "base_id": "G24-08",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，節奏控制似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はペース配分が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 페이스 조절이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการควบคุมจังหวะจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently pacing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01154",
+    "base_id": "G24-09",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把節奏控制做好，再談其他的吧。",
+      "ja": "まずペース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 페이스 조절부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการควบคุมจังหวะให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get pacing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01155",
+    "base_id": "G24-09",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把節奏控制做好，再談其他的吧。",
+      "ja": "正直なところ、まずペース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 페이스 조절부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการควบคุมจังหวะให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get pacing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01156",
+    "base_id": "G24-09",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把節奏控制做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずペース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 페이스 조절부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการควบคุมจังหวะให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get pacing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01157",
+    "base_id": "G24-09",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把節奏控制做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずペース配分をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 페이스 조절부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการควบคุมจังหวะให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get pacing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01158",
+    "base_id": "G24-10",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的節奏控制嗎？真有意思。",
+      "ja": "これが私たちのペース配分ですか。面白いですね。",
+      "ko": "이게 우리 팀의 페이스 조절인가요? 흥미롭네요.",
+      "th": "นี่คือการควบคุมจังหวะของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our pacing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01159",
+    "base_id": "G24-10",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的節奏控制嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのペース配分ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 페이스 조절인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการควบคุมจังหวะของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our pacing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01160",
+    "base_id": "G24-10",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的節奏控制嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのペース配分ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 페이스 조절인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการควบคุมจังหวะของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our pacing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01161",
+    "base_id": "G24-10",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的節奏控制嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのペース配分ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 페이스 조절인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการควบคุมจังหวะของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our pacing? Interesting."
+    }
+  },
+  {
+    "id": "TD-01162",
+    "base_id": "G24-11",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "節奏控制需要的是行動，不是藉口。",
+      "ja": "ペース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "페이스 조절에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการควบคุมจังหวะต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What pacing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01163",
+    "base_id": "G24-11",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，節奏控制需要的是行動，不是藉口。",
+      "ja": "正直なところ、ペース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 페이스 조절에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการควบคุมจังหวะต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what pacing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01164",
+    "base_id": "G24-11",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，節奏控制需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、ペース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 페이스 조절에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการควบคุมจังหวะต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what pacing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01165",
+    "base_id": "G24-11",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，節奏控制需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、ペース配分に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 페이스 조절에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการควบคุมจังหวะต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what pacing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01166",
+    "base_id": "G24-12",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的節奏控制。",
+      "ja": "もっと効果的なペース配分を見たいですね。",
+      "ko": "좀 더 효과적인 페이스 조절을 보고 싶네요.",
+      "th": "อยากเห็นการควบคุมจังหวะที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective pacing."
+    }
+  },
+  {
+    "id": "TD-01167",
+    "base_id": "G24-12",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的節奏控制。",
+      "ja": "正直なところ、もっと効果的なペース配分を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 페이스 조절을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการควบคุมจังหวะที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective pacing."
+    }
+  },
+  {
+    "id": "TD-01168",
+    "base_id": "G24-12",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的節奏控制。",
+      "ja": "この試合に限って言えば、もっと効果的なペース配分を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 페이스 조절을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการควบคุมจังหวะที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective pacing."
+    }
+  },
+  {
+    "id": "TD-01169",
+    "base_id": "G24-12",
+    "category": "遊戲情境",
+    "scenario": "節奏控制",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "節奏控制",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的節奏控制。",
+      "ja": "別の角度から考えると、もっと効果的なペース配分を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 페이스 조절을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการควบคุมจังหวะที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective pacing."
+    }
+  }
+]

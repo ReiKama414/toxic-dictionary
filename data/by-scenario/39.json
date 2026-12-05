@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01842",
+    "base_id": "G39-01",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "戰術執行還有進步空間呢。",
+      "ja": "戦術の実行にはまだ伸びしろがありますね。",
+      "ko": "전술 실행, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการนำกลยุทธ์ไปใช้ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in tactical execution."
+    }
+  },
+  {
+    "id": "TD-01843",
+    "base_id": "G39-01",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，戰術執行還有進步空間呢。",
+      "ja": "正直なところ、戦術の実行にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 전술 실행, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการนำกลยุทธ์ไปใช้ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in tactical execution."
+    }
+  },
+  {
+    "id": "TD-01844",
+    "base_id": "G39-01",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，戰術執行還有進步空間呢。",
+      "ja": "この試合に限って言えば、戦術の実行にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 전술 실행, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการนำกลยุทธ์ไปใช้ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in tactical execution."
+    }
+  },
+  {
+    "id": "TD-01845",
+    "base_id": "G39-01",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，戰術執行還有進步空間呢。",
+      "ja": "別の角度から考えると、戦術の実行にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 전술 실행, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการนำกลยุทธ์ไปใช้ยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in tactical execution."
+    }
+  },
+  {
+    "id": "TD-01846",
+    "base_id": "G39-02",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "戰術執行真是讓人大開眼界。",
+      "ja": "戦術の実行には驚かされますね。",
+      "ko": "전술 실행, 정말 놀랍네요.",
+      "th": "เรื่องการนำกลยุทธ์ไปใช้นี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to tactical execution was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01847",
+    "base_id": "G39-02",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，戰術執行真是讓人大開眼界。",
+      "ja": "正直なところ、戦術の実行には驚かされますね。",
+      "ko": "솔직히 말해서, 전술 실행, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการนำกลยุทธ์ไปใช้นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to tactical execution was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01848",
+    "base_id": "G39-02",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，戰術執行真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、戦術の実行には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 전술 실행, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการนำกลยุทธ์ไปใช้นี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to tactical execution was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01849",
+    "base_id": "G39-02",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，戰術執行真是讓人大開眼界。",
+      "ja": "別の角度から考えると、戦術の実行には驚かされますね。",
+      "ko": "다른 관점에서 보면, 전술 실행, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการนำกลยุทธ์ไปใช้นี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to tactical execution was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01850",
+    "base_id": "G39-03",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對戰術執行的理解不太一樣。",
+      "ja": "戦術の実行についての認識が違うようですね。",
+      "ko": "전술 실행에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการนำกลยุทธ์ไปใช้ต่างกันนะ",
+      "en": "Apparently we have different ideas about tactical execution."
+    }
+  },
+  {
+    "id": "TD-01851",
+    "base_id": "G39-03",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對戰術執行的理解不太一樣。",
+      "ja": "正直なところ、戦術の実行についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 전술 실행에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการนำกลยุทธ์ไปใช้ต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about tactical execution."
+    }
+  },
+  {
+    "id": "TD-01852",
+    "base_id": "G39-03",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對戰術執行的理解不太一樣。",
+      "ja": "この試合に限って言えば、戦術の実行についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 전술 실행에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการนำกลยุทธ์ไปใช้ต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about tactical execution."
+    }
+  },
+  {
+    "id": "TD-01853",
+    "base_id": "G39-03",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對戰術執行的理解不太一樣。",
+      "ja": "別の角度から考えると、戦術の実行についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 전술 실행에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการนำกลยุทธ์ไปใช้ต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about tactical execution."
+    }
+  },
+  {
+    "id": "TD-01854",
+    "base_id": "G39-04",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下戰術執行？",
+      "ja": "まず戦術の実行を見直してみませんか？",
+      "ko": "먼저 전술 실행부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการนำกลยุทธ์ไปใช้ก่อนดีไหม",
+      "en": "Shall we reconsider tactical execution first?"
+    }
+  },
+  {
+    "id": "TD-01855",
+    "base_id": "G39-04",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下戰術執行？",
+      "ja": "正直なところ、まず戦術の実行を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 전술 실행부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการนำกลยุทธ์ไปใช้ก่อนดีไหม",
+      "en": "Frankly, shall we reconsider tactical execution first?"
+    }
+  },
+  {
+    "id": "TD-01856",
+    "base_id": "G39-04",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下戰術執行？",
+      "ja": "この試合に限って言えば、まず戦術の実行を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 전술 실행부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการนำกลยุทธ์ไปใช้ก่อนดีไหม",
+      "en": "In this match, shall we reconsider tactical execution first?"
+    }
+  },
+  {
+    "id": "TD-01857",
+    "base_id": "G39-04",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下戰術執行？",
+      "ja": "別の角度から考えると、まず戦術の実行を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 전술 실행부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการนำกลยุทธ์ไปใช้ก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider tactical execution first?"
+    }
+  },
+  {
+    "id": "TD-01858",
+    "base_id": "G39-05",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了戰術執行。",
+      "ja": "自信だけでは戦術の実行は改善しませんよ。",
+      "ko": "자신감만으로는 전술 실행이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การนำกลยุทธ์ไปใช้ดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve tactical execution."
+    }
+  },
+  {
+    "id": "TD-01859",
+    "base_id": "G39-05",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了戰術執行。",
+      "ja": "正直なところ、自信だけでは戦術の実行は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 전술 실행이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การนำกลยุทธ์ไปใช้ดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve tactical execution."
+    }
+  },
+  {
+    "id": "TD-01860",
+    "base_id": "G39-05",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了戰術執行。",
+      "ja": "この試合に限って言えば、自信だけでは戦術の実行は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 전술 실행이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การนำกลยุทธ์ไปใช้ดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve tactical execution."
+    }
+  },
+  {
+    "id": "TD-01861",
+    "base_id": "G39-05",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了戰術執行。",
+      "ja": "別の角度から考えると、自信だけでは戦術の実行は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 전술 실행이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การนำกลยุทธ์ไปใช้ดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve tactical execution."
+    }
+  },
+  {
+    "id": "TD-01862",
+    "base_id": "G39-06",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善戰術執行。",
+      "ja": "言い争うより戦術の実行を改善したいですね。",
+      "ko": "말싸움보다는 전술 실행 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการนำกลยุทธ์ไปใช้มากกว่า",
+      "en": "I'd rather improve tactical execution than argue."
+    }
+  },
+  {
+    "id": "TD-01863",
+    "base_id": "G39-06",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善戰術執行。",
+      "ja": "正直なところ、言い争うより戦術の実行を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 전술 실행 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการนำกลยุทธ์ไปใช้มากกว่า",
+      "en": "Frankly, i'd rather improve tactical execution than argue."
+    }
+  },
+  {
+    "id": "TD-01864",
+    "base_id": "G39-06",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善戰術執行。",
+      "ja": "この試合に限って言えば、言い争うより戦術の実行を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 전술 실행 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการนำกลยุทธ์ไปใช้มากกว่า",
+      "en": "In this match, i'd rather improve tactical execution than argue."
+    }
+  },
+  {
+    "id": "TD-01865",
+    "base_id": "G39-06",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善戰術執行。",
+      "ja": "別の角度から考えると、言い争うより戦術の実行を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 전술 실행 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการนำกลยุทธ์ไปใช้มากกว่า",
+      "en": "Looking at it another way, i'd rather improve tactical execution than argue."
+    }
+  },
+  {
+    "id": "TD-01866",
+    "base_id": "G39-07",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的戰術執行能更有說服力。",
+      "ja": "次は戦術の実行でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 전술 실행에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการนำกลยุทธ์ไปใช้ได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing tactical execution."
+    }
+  },
+  {
+    "id": "TD-01867",
+    "base_id": "G39-07",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的戰術執行能更有說服力。",
+      "ja": "正直なところ、次は戦術の実行でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 전술 실행에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการนำกลยุทธ์ไปใช้ได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing tactical execution."
+    }
+  },
+  {
+    "id": "TD-01868",
+    "base_id": "G39-07",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的戰術執行能更有說服力。",
+      "ja": "この試合に限って言えば、次は戦術の実行でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 전술 실행에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการนำกลยุทธ์ไปใช้ได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing tactical execution."
+    }
+  },
+  {
+    "id": "TD-01869",
+    "base_id": "G39-07",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的戰術執行能更有說服力。",
+      "ja": "別の角度から考えると、次は戦術の実行でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 전술 실행에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการนำกลยุทธ์ไปใช้ได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing tactical execution."
+    }
+  },
+  {
+    "id": "TD-01870",
+    "base_id": "G39-08",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "戰術執行似乎不是我們今天的強項。",
+      "ja": "今日は戦術の実行が得意とは言えなさそうですね。",
+      "ko": "오늘은 전술 실행이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการนำกลยุทธ์ไปใช้จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently tactical execution isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01871",
+    "base_id": "G39-08",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，戰術執行似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は戦術の実行が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 전술 실행이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการนำกลยุทธ์ไปใช้จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently tactical execution isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01872",
+    "base_id": "G39-08",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，戰術執行似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は戦術の実行が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 전술 실행이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการนำกลยุทธ์ไปใช้จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently tactical execution isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01873",
+    "base_id": "G39-08",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，戰術執行似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は戦術の実行が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 전술 실행이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการนำกลยุทธ์ไปใช้จะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently tactical execution isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01874",
+    "base_id": "G39-09",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把戰術執行做好，再談其他的吧。",
+      "ja": "まず戦術の実行をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 전술 실행부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการนำกลยุทธ์ไปใช้ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get tactical execution right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01875",
+    "base_id": "G39-09",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把戰術執行做好，再談其他的吧。",
+      "ja": "正直なところ、まず戦術の実行をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 전술 실행부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการนำกลยุทธ์ไปใช้ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get tactical execution right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01876",
+    "base_id": "G39-09",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把戰術執行做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず戦術の実行をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 전술 실행부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการนำกลยุทธ์ไปใช้ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get tactical execution right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01877",
+    "base_id": "G39-09",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把戰術執行做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず戦術の実行をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 전술 실행부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการนำกลยุทธ์ไปใช้ให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get tactical execution right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01878",
+    "base_id": "G39-10",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的戰術執行嗎？真有意思。",
+      "ja": "これが私たちの戦術の実行ですか。面白いですね。",
+      "ko": "이게 우리 팀의 전술 실행인가요? 흥미롭네요.",
+      "th": "นี่คือการนำกลยุทธ์ไปใช้ของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our tactical execution? Interesting."
+    }
+  },
+  {
+    "id": "TD-01879",
+    "base_id": "G39-10",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的戰術執行嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの戦術の実行ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 전술 실행인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการนำกลยุทธ์ไปใช้ของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our tactical execution? Interesting."
+    }
+  },
+  {
+    "id": "TD-01880",
+    "base_id": "G39-10",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的戰術執行嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの戦術の実行ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 전술 실행인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการนำกลยุทธ์ไปใช้ของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our tactical execution? Interesting."
+    }
+  },
+  {
+    "id": "TD-01881",
+    "base_id": "G39-10",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的戰術執行嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの戦術の実行ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 전술 실행인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการนำกลยุทธ์ไปใช้ของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our tactical execution? Interesting."
+    }
+  },
+  {
+    "id": "TD-01882",
+    "base_id": "G39-11",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "戰術執行需要的是行動，不是藉口。",
+      "ja": "戦術の実行に必要なのは行動であって、言い訳ではありません。",
+      "ko": "전술 실행에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการนำกลยุทธ์ไปใช้ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What tactical execution needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01883",
+    "base_id": "G39-11",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，戰術執行需要的是行動，不是藉口。",
+      "ja": "正直なところ、戦術の実行に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 전술 실행에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการนำกลยุทธ์ไปใช้ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what tactical execution needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01884",
+    "base_id": "G39-11",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，戰術執行需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、戦術の実行に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 전술 실행에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการนำกลยุทธ์ไปใช้ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what tactical execution needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01885",
+    "base_id": "G39-11",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，戰術執行需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、戦術の実行に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 전술 실행에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการนำกลยุทธ์ไปใช้ต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what tactical execution needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01886",
+    "base_id": "G39-12",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的戰術執行。",
+      "ja": "もっと効果的な戦術の実行を見たいですね。",
+      "ko": "좀 더 효과적인 전술 실행을 보고 싶네요.",
+      "th": "อยากเห็นการนำกลยุทธ์ไปใช้ที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective tactical execution."
+    }
+  },
+  {
+    "id": "TD-01887",
+    "base_id": "G39-12",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的戰術執行。",
+      "ja": "正直なところ、もっと効果的な戦術の実行を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 전술 실행을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการนำกลยุทธ์ไปใช้ที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective tactical execution."
+    }
+  },
+  {
+    "id": "TD-01888",
+    "base_id": "G39-12",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的戰術執行。",
+      "ja": "この試合に限って言えば、もっと効果的な戦術の実行を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 전술 실행을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการนำกลยุทธ์ไปใช้ที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective tactical execution."
+    }
+  },
+  {
+    "id": "TD-01889",
+    "base_id": "G39-12",
+    "category": "遊戲情境",
+    "scenario": "戰術執行",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "戰術執行",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的戰術執行。",
+      "ja": "別の角度から考えると、もっと効果的な戦術の実行を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 전술 실행을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการนำกลยุทธ์ไปใช้ที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective tactical execution."
+    }
+  }
+]

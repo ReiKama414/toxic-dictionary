@@ -1,0 +1,241 @@
+{
+ "builtAt": "2026-12-05T16:51:05.113Z",
+ "totals": {
+  "canonical": 1001,
+  "authored": 504,
+  "legacy": 497,
+  "variants": 4357,
+  "legacyPrefixVariants": 7200,
+  "notes": 174
+ },
+ "coverage": {
+  "zh-Hant": {
+   "phrases": 1001,
+   "variants": 0,
+   "notes": 22,
+   "status": {
+    "draft": 504,
+    "legacy-unverified": 497
+   }
+  },
+  "ja": {
+   "phrases": 1001,
+   "variants": 2154,
+   "notes": 50,
+   "status": {
+    "draft": 504,
+    "legacy-unverified": 497
+   }
+  },
+  "ko": {
+   "phrases": 1001,
+   "variants": 2270,
+   "notes": 57,
+   "status": {
+    "draft": 504,
+    "legacy-unverified": 497
+   }
+  },
+  "en": {
+   "phrases": 1001,
+   "variants": 2270,
+   "notes": 27,
+   "status": {
+    "draft": 504,
+    "legacy-unverified": 497
+   }
+  },
+  "th": {
+   "phrases": 1001,
+   "variants": 1855,
+   "notes": 3,
+   "status": {
+    "draft": 504,
+    "legacy-unverified": 497
+   }
+  },
+  "vi": {
+   "phrases": 504,
+   "variants": 427,
+   "notes": 5,
+   "status": {
+    "draft": 504
+   }
+  },
+  "id": {
+   "phrases": 504,
+   "variants": 433,
+   "notes": 9,
+   "status": {
+    "draft": 504
+   }
+  },
+  "zh-Hans": {
+   "phrases": 1001,
+   "variants": 0,
+   "notes": 0,
+   "status": {
+    "auto": 1001
+   }
+  },
+  "yue": {
+   "phrases": 1001,
+   "variants": 0,
+   "notes": 0,
+   "status": {
+    "draft": 504,
+    "legacy-unverified": 497
+   }
+  },
+  "ms": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "fil": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "es": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "pt": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "fr": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 1,
+   "status": {}
+  },
+  "de": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "it": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "ru": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "uk": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "pl": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "nl": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "sv": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "tr": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "ar": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  },
+  "hi": {
+   "phrases": 0,
+   "variants": 0,
+   "notes": 0,
+   "status": {}
+  }
+ },
+ "priorityMissing": {
+  "ja": 0,
+  "ko": 0,
+  "en": 0,
+  "th": 0,
+  "vi": 0,
+  "id": 0
+ },
+ "byDomain": {
+  "legacy": 0,
+  "core": 147,
+  "online": 26,
+  "social": 0,
+  "work": 57,
+  "school": 13,
+  "family": 15,
+  "love": 24,
+  "friends": 15,
+  "service": 13,
+  "neighbor": 11,
+  "life": 13,
+  "game": 513,
+  "moba": 40,
+  "fps": 34,
+  "br": 13,
+  "mmo": 12,
+  "fgc": 10,
+  "gacha": 17,
+  "card": 6,
+  "coop": 6,
+  "racing": 5,
+  "stream": 11
+ },
+ "byStyle": {
+  "yinyang": 175,
+  "humor": 133,
+  "direct": 124,
+  "cold": 140,
+  "soft": 167,
+  "logic": 106,
+  "elegant": 84,
+  "keigo": 18,
+  "blunt": 54
+ },
+ "qa": {
+  "exactDupZh": [],
+  "nearDupZh": [],
+  "nearDupEn": [],
+  "prefixLike": [],
+  "templateOpenings": [],
+  "counts": {
+   "exactDupZh": 0,
+   "nearDupZh": 0,
+   "nearDupEn": 0,
+   "prefixLike": 0,
+   "templateOpenings": 0
+  }
+ },
+ "errors": [],
+ "warnings": []
+}

@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-01170",
+    "base_id": "G25-01",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "訊號使用還有進步空間呢。",
+      "ja": "ピンの使い方にはまだ伸びしろがありますね。",
+      "ko": "핑 사용, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องการใช้สัญญาณปิงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in ping usage."
+    }
+  },
+  {
+    "id": "TD-01171",
+    "base_id": "G25-01",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，訊號使用還有進步空間呢。",
+      "ja": "正直なところ、ピンの使い方にはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 핑 사용, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการใช้สัญญาณปิงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in ping usage."
+    }
+  },
+  {
+    "id": "TD-01172",
+    "base_id": "G25-01",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，訊號使用還有進步空間呢。",
+      "ja": "この試合に限って言えば、ピンの使い方にはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 핑 사용, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการใช้สัญญาณปิงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in ping usage."
+    }
+  },
+  {
+    "id": "TD-01173",
+    "base_id": "G25-01",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，訊號使用還有進步空間呢。",
+      "ja": "別の角度から考えると、ピンの使い方にはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 핑 사용, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการใช้สัญญาณปิงยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in ping usage."
+    }
+  },
+  {
+    "id": "TD-01174",
+    "base_id": "G25-02",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "訊號使用真是讓人大開眼界。",
+      "ja": "ピンの使い方には驚かされますね。",
+      "ko": "핑 사용, 정말 놀랍네요.",
+      "th": "เรื่องการใช้สัญญาณปิงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to ping usage was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01175",
+    "base_id": "G25-02",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，訊號使用真是讓人大開眼界。",
+      "ja": "正直なところ、ピンの使い方には驚かされますね。",
+      "ko": "솔직히 말해서, 핑 사용, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องการใช้สัญญาณปิงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to ping usage was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01176",
+    "base_id": "G25-02",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，訊號使用真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、ピンの使い方には驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 핑 사용, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการใช้สัญญาณปิงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to ping usage was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01177",
+    "base_id": "G25-02",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，訊號使用真是讓人大開眼界。",
+      "ja": "別の角度から考えると、ピンの使い方には驚かされますね。",
+      "ko": "다른 관점에서 보면, 핑 사용, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการใช้สัญญาณปิงนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to ping usage was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-01178",
+    "base_id": "G25-03",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對訊號使用的理解不太一樣。",
+      "ja": "ピンの使い方についての認識が違うようですね。",
+      "ko": "핑 사용에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องการใช้สัญญาณปิงต่างกันนะ",
+      "en": "Apparently we have different ideas about ping usage."
+    }
+  },
+  {
+    "id": "TD-01179",
+    "base_id": "G25-03",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對訊號使用的理解不太一樣。",
+      "ja": "正直なところ、ピンの使い方についての認識が違うようですね。",
+      "ko": "솔직히 말해서, 핑 사용에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องการใช้สัญญาณปิงต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about ping usage."
+    }
+  },
+  {
+    "id": "TD-01180",
+    "base_id": "G25-03",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對訊號使用的理解不太一樣。",
+      "ja": "この試合に限って言えば、ピンの使い方についての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 핑 사용에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องการใช้สัญญาณปิงต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about ping usage."
+    }
+  },
+  {
+    "id": "TD-01181",
+    "base_id": "G25-03",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對訊號使用的理解不太一樣。",
+      "ja": "別の角度から考えると、ピンの使い方についての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 핑 사용에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องการใช้สัญญาณปิงต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about ping usage."
+    }
+  },
+  {
+    "id": "TD-01182",
+    "base_id": "G25-04",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下訊號使用？",
+      "ja": "まずピンの使い方を見直してみませんか？",
+      "ko": "먼저 핑 사용부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องการใช้สัญญาณปิงก่อนดีไหม",
+      "en": "Shall we reconsider ping usage first?"
+    }
+  },
+  {
+    "id": "TD-01183",
+    "base_id": "G25-04",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下訊號使用？",
+      "ja": "正直なところ、まずピンの使い方を見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 핑 사용부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องการใช้สัญญาณปิงก่อนดีไหม",
+      "en": "Frankly, shall we reconsider ping usage first?"
+    }
+  },
+  {
+    "id": "TD-01184",
+    "base_id": "G25-04",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下訊號使用？",
+      "ja": "この試合に限って言えば、まずピンの使い方を見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 핑 사용부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องการใช้สัญญาณปิงก่อนดีไหม",
+      "en": "In this match, shall we reconsider ping usage first?"
+    }
+  },
+  {
+    "id": "TD-01185",
+    "base_id": "G25-04",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下訊號使用？",
+      "ja": "別の角度から考えると、まずピンの使い方を見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 핑 사용부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องการใช้สัญญาณปิงก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider ping usage first?"
+    }
+  },
+  {
+    "id": "TD-01186",
+    "base_id": "G25-05",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了訊號使用。",
+      "ja": "自信だけではピンの使い方は改善しませんよ。",
+      "ko": "자신감만으로는 핑 사용이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การใช้สัญญาณปิงดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve ping usage."
+    }
+  },
+  {
+    "id": "TD-01187",
+    "base_id": "G25-05",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了訊號使用。",
+      "ja": "正直なところ、自信だけではピンの使い方は改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 핑 사용이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การใช้สัญญาณปิงดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve ping usage."
+    }
+  },
+  {
+    "id": "TD-01188",
+    "base_id": "G25-05",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了訊號使用。",
+      "ja": "この試合に限って言えば、自信だけではピンの使い方は改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 핑 사용이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การใช้สัญญาณปิงดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve ping usage."
+    }
+  },
+  {
+    "id": "TD-01189",
+    "base_id": "G25-05",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了訊號使用。",
+      "ja": "別の角度から考えると、自信だけではピンの使い方は改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 핑 사용이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้การใช้สัญญาณปิงดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve ping usage."
+    }
+  },
+  {
+    "id": "TD-01190",
+    "base_id": "G25-06",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善訊號使用。",
+      "ja": "言い争うよりピンの使い方を改善したいですね。",
+      "ko": "말싸움보다는 핑 사용 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการใช้สัญญาณปิงมากกว่า",
+      "en": "I'd rather improve ping usage than argue."
+    }
+  },
+  {
+    "id": "TD-01191",
+    "base_id": "G25-06",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善訊號使用。",
+      "ja": "正直なところ、言い争うよりピンの使い方を改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 핑 사용 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการใช้สัญญาณปิงมากกว่า",
+      "en": "Frankly, i'd rather improve ping usage than argue."
+    }
+  },
+  {
+    "id": "TD-01192",
+    "base_id": "G25-06",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善訊號使用。",
+      "ja": "この試合に限って言えば、言い争うよりピンの使い方を改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 핑 사용 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการใช้สัญญาณปิงมากกว่า",
+      "en": "In this match, i'd rather improve ping usage than argue."
+    }
+  },
+  {
+    "id": "TD-01193",
+    "base_id": "G25-06",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善訊號使用。",
+      "ja": "別の角度から考えると、言い争うよりピンの使い方を改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 핑 사용 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องการใช้สัญญาณปิงมากกว่า",
+      "en": "Looking at it another way, i'd rather improve ping usage than argue."
+    }
+  },
+  {
+    "id": "TD-01194",
+    "base_id": "G25-07",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的訊號使用能更有說服力。",
+      "ja": "次はピンの使い方でもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 핑 사용에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องการใช้สัญญาณปิงได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing ping usage."
+    }
+  },
+  {
+    "id": "TD-01195",
+    "base_id": "G25-07",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的訊號使用能更有說服力。",
+      "ja": "正直なところ、次はピンの使い方でもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 핑 사용에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องการใช้สัญญาณปิงได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing ping usage."
+    }
+  },
+  {
+    "id": "TD-01196",
+    "base_id": "G25-07",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的訊號使用能更有說服力。",
+      "ja": "この試合に限って言えば、次はピンの使い方でもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 핑 사용에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องการใช้สัญญาณปิงได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing ping usage."
+    }
+  },
+  {
+    "id": "TD-01197",
+    "base_id": "G25-07",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的訊號使用能更有說服力。",
+      "ja": "別の角度から考えると、次はピンの使い方でもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 핑 사용에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องการใช้สัญญาณปิงได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing ping usage."
+    }
+  },
+  {
+    "id": "TD-01198",
+    "base_id": "G25-08",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "訊號使用似乎不是我們今天的強項。",
+      "ja": "今日はピンの使い方が得意とは言えなさそうですね。",
+      "ko": "오늘은 핑 사용이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนการใช้สัญญาณปิงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently ping usage isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01199",
+    "base_id": "G25-08",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，訊號使用似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はピンの使い方が得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 핑 사용이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนการใช้สัญญาณปิงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently ping usage isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01200",
+    "base_id": "G25-08",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，訊號使用似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はピンの使い方が得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 핑 사용이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนการใช้สัญญาณปิงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently ping usage isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01201",
+    "base_id": "G25-08",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，訊號使用似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はピンの使い方が得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 핑 사용이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนการใช้สัญญาณปิงจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently ping usage isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-01202",
+    "base_id": "G25-09",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把訊號使用做好，再談其他的吧。",
+      "ja": "まずピンの使い方をしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 핑 사용부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องการใช้สัญญาณปิงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get ping usage right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01203",
+    "base_id": "G25-09",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把訊號使用做好，再談其他的吧。",
+      "ja": "正直なところ、まずピンの使い方をしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 핑 사용부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องการใช้สัญญาณปิงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get ping usage right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01204",
+    "base_id": "G25-09",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把訊號使用做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずピンの使い方をしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 핑 사용부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องการใช้สัญญาณปิงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get ping usage right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01205",
+    "base_id": "G25-09",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把訊號使用做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずピンの使い方をしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 핑 사용부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องการใช้สัญญาณปิงให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get ping usage right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-01206",
+    "base_id": "G25-10",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的訊號使用嗎？真有意思。",
+      "ja": "これが私たちのピンの使い方ですか。面白いですね。",
+      "ko": "이게 우리 팀의 핑 사용인가요? 흥미롭네요.",
+      "th": "นี่คือการใช้สัญญาณปิงของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our ping usage? Interesting."
+    }
+  },
+  {
+    "id": "TD-01207",
+    "base_id": "G25-10",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的訊號使用嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのピンの使い方ですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 핑 사용인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือการใช้สัญญาณปิงของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our ping usage? Interesting."
+    }
+  },
+  {
+    "id": "TD-01208",
+    "base_id": "G25-10",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的訊號使用嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのピンの使い方ですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 핑 사용인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือการใช้สัญญาณปิงของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our ping usage? Interesting."
+    }
+  },
+  {
+    "id": "TD-01209",
+    "base_id": "G25-10",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的訊號使用嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのピンの使い方ですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 핑 사용인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือการใช้สัญญาณปิงของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our ping usage? Interesting."
+    }
+  },
+  {
+    "id": "TD-01210",
+    "base_id": "G25-11",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "訊號使用需要的是行動，不是藉口。",
+      "ja": "ピンの使い方に必要なのは行動であって、言い訳ではありません。",
+      "ko": "핑 사용에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องการใช้สัญญาณปิงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What ping usage needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01211",
+    "base_id": "G25-11",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，訊號使用需要的是行動，不是藉口。",
+      "ja": "正直なところ、ピンの使い方に必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 핑 사용에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องการใช้สัญญาณปิงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what ping usage needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01212",
+    "base_id": "G25-11",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，訊號使用需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、ピンの使い方に必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 핑 사용에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องการใช้สัญญาณปิงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what ping usage needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01213",
+    "base_id": "G25-11",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，訊號使用需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、ピンの使い方に必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 핑 사용에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องการใช้สัญญาณปิงต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what ping usage needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-01214",
+    "base_id": "G25-12",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的訊號使用。",
+      "ja": "もっと効果的なピンの使い方を見たいですね。",
+      "ko": "좀 더 효과적인 핑 사용을 보고 싶네요.",
+      "th": "อยากเห็นการใช้สัญญาณปิงที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective ping usage."
+    }
+  },
+  {
+    "id": "TD-01215",
+    "base_id": "G25-12",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的訊號使用。",
+      "ja": "正直なところ、もっと効果的なピンの使い方を見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 핑 사용을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นการใช้สัญญาณปิงที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective ping usage."
+    }
+  },
+  {
+    "id": "TD-01216",
+    "base_id": "G25-12",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的訊號使用。",
+      "ja": "この試合に限って言えば、もっと効果的なピンの使い方を見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 핑 사용을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นการใช้สัญญาณปิงที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective ping usage."
+    }
+  },
+  {
+    "id": "TD-01217",
+    "base_id": "G25-12",
+    "category": "遊戲情境",
+    "scenario": "訊號使用",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "訊號使用",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的訊號使用。",
+      "ja": "別の角度から考えると、もっと効果的なピンの使い方を見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 핑 사용을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นการใช้สัญญาณปิงที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective ping usage."
+    }
+  }
+]

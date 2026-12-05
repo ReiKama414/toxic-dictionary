@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00354",
+    "base_id": "G08-01",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "進攻時機還有進步空間呢。",
+      "ja": "攻めるタイミングにはまだ伸びしろがありますね。",
+      "ko": "공격 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องจังหวะบุกยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in attack timing."
+    }
+  },
+  {
+    "id": "TD-00355",
+    "base_id": "G08-01",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，進攻時機還有進步空間呢。",
+      "ja": "正直なところ、攻めるタイミングにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 공격 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องจังหวะบุกยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in attack timing."
+    }
+  },
+  {
+    "id": "TD-00356",
+    "base_id": "G08-01",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，進攻時機還有進步空間呢。",
+      "ja": "この試合に限って言えば、攻めるタイミングにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 공격 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องจังหวะบุกยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in attack timing."
+    }
+  },
+  {
+    "id": "TD-00357",
+    "base_id": "G08-01",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，進攻時機還有進步空間呢。",
+      "ja": "別の角度から考えると、攻めるタイミングにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 공격 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องจังหวะบุกยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in attack timing."
+    }
+  },
+  {
+    "id": "TD-00358",
+    "base_id": "G08-02",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "進攻時機真是讓人大開眼界。",
+      "ja": "攻めるタイミングには驚かされますね。",
+      "ko": "공격 타이밍, 정말 놀랍네요.",
+      "th": "เรื่องจังหวะบุกนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to attack timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00359",
+    "base_id": "G08-02",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，進攻時機真是讓人大開眼界。",
+      "ja": "正直なところ、攻めるタイミングには驚かされますね。",
+      "ko": "솔직히 말해서, 공격 타이밍, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องจังหวะบุกนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to attack timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00360",
+    "base_id": "G08-02",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，進攻時機真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、攻めるタイミングには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 공격 타이밍, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องจังหวะบุกนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to attack timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00361",
+    "base_id": "G08-02",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，進攻時機真是讓人大開眼界。",
+      "ja": "別の角度から考えると、攻めるタイミングには驚かされますね。",
+      "ko": "다른 관점에서 보면, 공격 타이밍, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องจังหวะบุกนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to attack timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00362",
+    "base_id": "G08-03",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對進攻時機的理解不太一樣。",
+      "ja": "攻めるタイミングについての認識が違うようですね。",
+      "ko": "공격 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องจังหวะบุกต่างกันนะ",
+      "en": "Apparently we have different ideas about attack timing."
+    }
+  },
+  {
+    "id": "TD-00363",
+    "base_id": "G08-03",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對進攻時機的理解不太一樣。",
+      "ja": "正直なところ、攻めるタイミングについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 공격 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องจังหวะบุกต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about attack timing."
+    }
+  },
+  {
+    "id": "TD-00364",
+    "base_id": "G08-03",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對進攻時機的理解不太一樣。",
+      "ja": "この試合に限って言えば、攻めるタイミングについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 공격 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องจังหวะบุกต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about attack timing."
+    }
+  },
+  {
+    "id": "TD-00365",
+    "base_id": "G08-03",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對進攻時機的理解不太一樣。",
+      "ja": "別の角度から考えると、攻めるタイミングについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 공격 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องจังหวะบุกต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about attack timing."
+    }
+  },
+  {
+    "id": "TD-00366",
+    "base_id": "G08-04",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下進攻時機？",
+      "ja": "まず攻めるタイミングを見直してみませんか？",
+      "ko": "먼저 공격 타이밍부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องจังหวะบุกก่อนดีไหม",
+      "en": "Shall we reconsider attack timing first?"
+    }
+  },
+  {
+    "id": "TD-00367",
+    "base_id": "G08-04",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下進攻時機？",
+      "ja": "正直なところ、まず攻めるタイミングを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 공격 타이밍부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องจังหวะบุกก่อนดีไหม",
+      "en": "Frankly, shall we reconsider attack timing first?"
+    }
+  },
+  {
+    "id": "TD-00368",
+    "base_id": "G08-04",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下進攻時機？",
+      "ja": "この試合に限って言えば、まず攻めるタイミングを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 공격 타이밍부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องจังหวะบุกก่อนดีไหม",
+      "en": "In this match, shall we reconsider attack timing first?"
+    }
+  },
+  {
+    "id": "TD-00369",
+    "base_id": "G08-04",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下進攻時機？",
+      "ja": "別の角度から考えると、まず攻めるタイミングを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 공격 타이밍부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องจังหวะบุกก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider attack timing first?"
+    }
+  },
+  {
+    "id": "TD-00370",
+    "base_id": "G08-05",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了進攻時機。",
+      "ja": "自信だけでは攻めるタイミングは改善しませんよ。",
+      "ko": "자신감만으로는 공격 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะบุกดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve attack timing."
+    }
+  },
+  {
+    "id": "TD-00371",
+    "base_id": "G08-05",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了進攻時機。",
+      "ja": "正直なところ、自信だけでは攻めるタイミングは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 공격 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะบุกดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve attack timing."
+    }
+  },
+  {
+    "id": "TD-00372",
+    "base_id": "G08-05",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了進攻時機。",
+      "ja": "この試合に限って言えば、自信だけでは攻めるタイミングは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 공격 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะบุกดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve attack timing."
+    }
+  },
+  {
+    "id": "TD-00373",
+    "base_id": "G08-05",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了進攻時機。",
+      "ja": "別の角度から考えると、自信だけでは攻めるタイミングは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 공격 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะบุกดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve attack timing."
+    }
+  },
+  {
+    "id": "TD-00374",
+    "base_id": "G08-06",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善進攻時機。",
+      "ja": "言い争うより攻めるタイミングを改善したいですね。",
+      "ko": "말싸움보다는 공격 타이밍 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะบุกมากกว่า",
+      "en": "I'd rather improve attack timing than argue."
+    }
+  },
+  {
+    "id": "TD-00375",
+    "base_id": "G08-06",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善進攻時機。",
+      "ja": "正直なところ、言い争うより攻めるタイミングを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 공격 타이밍 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะบุกมากกว่า",
+      "en": "Frankly, i'd rather improve attack timing than argue."
+    }
+  },
+  {
+    "id": "TD-00376",
+    "base_id": "G08-06",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善進攻時機。",
+      "ja": "この試合に限って言えば、言い争うより攻めるタイミングを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 공격 타이밍 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะบุกมากกว่า",
+      "en": "In this match, i'd rather improve attack timing than argue."
+    }
+  },
+  {
+    "id": "TD-00377",
+    "base_id": "G08-06",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善進攻時機。",
+      "ja": "別の角度から考えると、言い争うより攻めるタイミングを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 공격 타이밍 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะบุกมากกว่า",
+      "en": "Looking at it another way, i'd rather improve attack timing than argue."
+    }
+  },
+  {
+    "id": "TD-00378",
+    "base_id": "G08-07",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的進攻時機能更有說服力。",
+      "ja": "次は攻めるタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 공격 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องจังหวะบุกได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing attack timing."
+    }
+  },
+  {
+    "id": "TD-00379",
+    "base_id": "G08-07",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的進攻時機能更有說服力。",
+      "ja": "正直なところ、次は攻めるタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 공격 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องจังหวะบุกได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing attack timing."
+    }
+  },
+  {
+    "id": "TD-00380",
+    "base_id": "G08-07",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的進攻時機能更有說服力。",
+      "ja": "この試合に限って言えば、次は攻めるタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 공격 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องจังหวะบุกได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing attack timing."
+    }
+  },
+  {
+    "id": "TD-00381",
+    "base_id": "G08-07",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的進攻時機能更有說服力。",
+      "ja": "別の角度から考えると、次は攻めるタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 공격 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องจังหวะบุกได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing attack timing."
+    }
+  },
+  {
+    "id": "TD-00382",
+    "base_id": "G08-08",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "進攻時機似乎不是我們今天的強項。",
+      "ja": "今日は攻めるタイミングが得意とは言えなさそうですね。",
+      "ko": "오늘은 공격 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนจังหวะบุกจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently attack timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00383",
+    "base_id": "G08-08",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，進攻時機似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日は攻めるタイミングが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 공격 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนจังหวะบุกจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently attack timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00384",
+    "base_id": "G08-08",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，進攻時機似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日は攻めるタイミングが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 공격 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนจังหวะบุกจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently attack timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00385",
+    "base_id": "G08-08",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，進攻時機似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日は攻めるタイミングが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 공격 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนจังหวะบุกจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently attack timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00386",
+    "base_id": "G08-09",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把進攻時機做好，再談其他的吧。",
+      "ja": "まず攻めるタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 공격 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องจังหวะบุกให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get attack timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00387",
+    "base_id": "G08-09",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把進攻時機做好，再談其他的吧。",
+      "ja": "正直なところ、まず攻めるタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 공격 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องจังหวะบุกให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get attack timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00388",
+    "base_id": "G08-09",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把進攻時機做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まず攻めるタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 공격 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องจังหวะบุกให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get attack timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00389",
+    "base_id": "G08-09",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把進攻時機做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まず攻めるタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 공격 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องจังหวะบุกให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get attack timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00390",
+    "base_id": "G08-10",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的進攻時機嗎？真有意思。",
+      "ja": "これが私たちの攻めるタイミングですか。面白いですね。",
+      "ko": "이게 우리 팀의 공격 타이밍인가요? 흥미롭네요.",
+      "th": "นี่คือจังหวะบุกของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our attack timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00391",
+    "base_id": "G08-10",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的進攻時機嗎？真有意思。",
+      "ja": "正直なところ、これが私たちの攻めるタイミングですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 공격 타이밍인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือจังหวะบุกของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our attack timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00392",
+    "base_id": "G08-10",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的進攻時機嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちの攻めるタイミングですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 공격 타이밍인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือจังหวะบุกของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our attack timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00393",
+    "base_id": "G08-10",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的進攻時機嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちの攻めるタイミングですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 공격 타이밍인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือจังหวะบุกของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our attack timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00394",
+    "base_id": "G08-11",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "進攻時機需要的是行動，不是藉口。",
+      "ja": "攻めるタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "공격 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องจังหวะบุกต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What attack timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00395",
+    "base_id": "G08-11",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，進攻時機需要的是行動，不是藉口。",
+      "ja": "正直なところ、攻めるタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 공격 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องจังหวะบุกต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what attack timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00396",
+    "base_id": "G08-11",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，進攻時機需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、攻めるタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 공격 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องจังหวะบุกต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what attack timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00397",
+    "base_id": "G08-11",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，進攻時機需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、攻めるタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 공격 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องจังหวะบุกต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what attack timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00398",
+    "base_id": "G08-12",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的進攻時機。",
+      "ja": "もっと効果的な攻めるタイミングを見たいですね。",
+      "ko": "좀 더 효과적인 공격 타이밍을 보고 싶네요.",
+      "th": "อยากเห็นจังหวะบุกที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective attack timing."
+    }
+  },
+  {
+    "id": "TD-00399",
+    "base_id": "G08-12",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的進攻時機。",
+      "ja": "正直なところ、もっと効果的な攻めるタイミングを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 공격 타이밍을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นจังหวะบุกที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective attack timing."
+    }
+  },
+  {
+    "id": "TD-00400",
+    "base_id": "G08-12",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的進攻時機。",
+      "ja": "この試合に限って言えば、もっと効果的な攻めるタイミングを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 공격 타이밍을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นจังหวะบุกที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective attack timing."
+    }
+  },
+  {
+    "id": "TD-00401",
+    "base_id": "G08-12",
+    "category": "遊戲情境",
+    "scenario": "進攻時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "進攻時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的進攻時機。",
+      "ja": "別の角度から考えると、もっと効果的な攻めるタイミングを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 공격 타이밍을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นจังหวะบุกที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective attack timing."
+    }
+  }
+]

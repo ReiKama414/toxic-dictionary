@@ -1,0 +1,53 @@
+{
+  "styles": {
+    "elegant": { "zh": "罵人不帶髒字", "hint": "優雅毒舌，字面客氣、殺傷力在言外" },
+    "keigo": { "zh": "敬語諷刺", "hint": "用過度禮貌的措辭製造距離與嘲諷" },
+    "yinyang": { "zh": "陰陽怪氣", "hint": "表面稱讚或關心，實則挖苦" },
+    "humor": { "zh": "幽默反擊", "hint": "用玩笑化解或回擊，讓對方接不下去" },
+    "cold": { "zh": "冷淡回覆", "hint": "極簡、不給情緒價值、終止對話" },
+    "blunt": { "zh": "辛辣直球", "hint": "不繞彎，直接戳重點但不帶髒字" },
+    "logic": { "zh": "理性反駁", "hint": "以事實與邏輯回應，降溫但不退讓" },
+    "soft": { "zh": "委婉提醒", "hint": "保留對方面子的提醒或建議" },
+    "direct": { "zh": "直接表態", "hint": "清楚說明自己的立場或要求" }
+  },
+  "variantKinds": {
+    "formal": { "zh": "正式／敬語" },
+    "casual": { "zh": "口語" },
+    "short": { "zh": "簡短" },
+    "spicy": { "zh": "辛辣" },
+    "humor": { "zh": "幽默" },
+    "yinyang": { "zh": "陰陽怪氣" },
+    "cold": { "zh": "冷淡" },
+    "meme": { "zh": "迷因" },
+    "regional": { "zh": "地區" },
+    "gaming": { "zh": "遊戲術語" },
+    "alt": { "zh": "同義改寫" },
+    "prefix": { "zh": "舊版前綴", "hidden": true }
+  },
+  "intensity": { "1": "溫和", "2": "中等", "3": "辛辣" },
+  "domains": {
+    "legacy": { "zh": "原始語料", "order": 99 },
+    "core": { "zh": "日常交鋒", "order": 1 },
+    "online": { "zh": "網路論戰", "order": 2 },
+    "social": { "zh": "社群媒體", "order": 3 },
+    "work": { "zh": "職場", "order": 4 },
+    "school": { "zh": "校園", "order": 5 },
+    "family": { "zh": "家庭親戚", "order": 6 },
+    "love": { "zh": "感情", "order": 7 },
+    "friends": { "zh": "朋友", "order": 8 },
+    "service": { "zh": "消費與客服", "order": 9 },
+    "neighbor": { "zh": "室友鄰居", "order": 10 },
+    "life": { "zh": "生活場合", "order": 11 },
+    "game": { "zh": "遊戲通用", "order": 20 },
+    "moba": { "zh": "MOBA", "order": 21 },
+    "fps": { "zh": "FPS／戰術射擊", "order": 22 },
+    "br": { "zh": "大逃殺", "order": 23 },
+    "mmo": { "zh": "MMO／RPG", "order": 24 },
+    "fgc": { "zh": "格鬥遊戲", "order": 25 },
+    "gacha": { "zh": "手遊／抽卡", "order": 26 },
+    "card": { "zh": "卡牌／策略", "order": 27 },
+    "coop": { "zh": "合作／生存", "order": 28 },
+    "racing": { "zh": "競速／運動遊戲", "order": 29 },
+    "stream": { "zh": "直播與觀眾", "order": 30 }
+  }
+}

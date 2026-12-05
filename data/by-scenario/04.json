@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "TD-00162",
+    "base_id": "G04-01",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "技能時機還有進步空間呢。",
+      "ja": "スキルを使うタイミングにはまだ伸びしろがありますね。",
+      "ko": "스킬 사용 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "เรื่องจังหวะใช้สกิลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "There's still room for improvement in ability timing."
+    }
+  },
+  {
+    "id": "TD-00163",
+    "base_id": "G04-01",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，技能時機還有進步空間呢。",
+      "ja": "正直なところ、スキルを使うタイミングにはまだ伸びしろがありますね。",
+      "ko": "솔직히 말해서, 스킬 사용 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "พูดตรง ๆ นะ เรื่องจังหวะใช้สกิลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Frankly, there's still room for improvement in ability timing."
+    }
+  },
+  {
+    "id": "TD-00164",
+    "base_id": "G04-01",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，技能時機還有進步空間呢。",
+      "ja": "この試合に限って言えば、スキルを使うタイミングにはまだ伸びしろがありますね。",
+      "ko": "이번 경기만 놓고 보면, 스킬 사용 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องจังหวะใช้สกิลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "In this match, there's still room for improvement in ability timing."
+    }
+  },
+  {
+    "id": "TD-00165",
+    "base_id": "G04-01",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，技能時機還有進步空間呢。",
+      "ja": "別の角度から考えると、スキルを使うタイミングにはまだ伸びしろがありますね。",
+      "ko": "다른 관점에서 보면, 스킬 사용 타이밍, 아직 발전할 여지가 있네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องจังหวะใช้สกิลยังมีโอกาสพัฒนาอีกนะ",
+      "en": "Looking at it another way, there's still room for improvement in ability timing."
+    }
+  },
+  {
+    "id": "TD-00166",
+    "base_id": "G04-02",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "技能時機真是讓人大開眼界。",
+      "ja": "スキルを使うタイミングには驚かされますね。",
+      "ko": "스킬 사용 타이밍, 정말 놀랍네요.",
+      "th": "เรื่องจังหวะใช้สกิลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "That approach to ability timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00167",
+    "base_id": "G04-02",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，技能時機真是讓人大開眼界。",
+      "ja": "正直なところ、スキルを使うタイミングには驚かされますね。",
+      "ko": "솔직히 말해서, 스킬 사용 타이밍, 정말 놀랍네요.",
+      "th": "พูดตรง ๆ นะ เรื่องจังหวะใช้สกิลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Frankly, that approach to ability timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00168",
+    "base_id": "G04-02",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，技能時機真是讓人大開眼界。",
+      "ja": "この試合に限って言えば、スキルを使うタイミングには驚かされますね。",
+      "ko": "이번 경기만 놓고 보면, 스킬 사용 타이밍, 정말 놀랍네요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องจังหวะใช้สกิลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "In this match, that approach to ability timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00169",
+    "base_id": "G04-02",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，技能時機真是讓人大開眼界。",
+      "ja": "別の角度から考えると、スキルを使うタイミングには驚かされますね。",
+      "ko": "다른 관점에서 보면, 스킬 사용 타이밍, 정말 놀랍네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องจังหวะใช้สกิลนี่ทำให้ทึ่งจริง ๆ",
+      "en": "Looking at it another way, that approach to ability timing was certainly eye-opening."
+    }
+  },
+  {
+    "id": "TD-00170",
+    "base_id": "G04-03",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "看來我們對技能時機的理解不太一樣。",
+      "ja": "スキルを使うタイミングについての認識が違うようですね。",
+      "ko": "스킬 사용 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ดูเหมือนเราจะเข้าใจเรื่องจังหวะใช้สกิลต่างกันนะ",
+      "en": "Apparently we have different ideas about ability timing."
+    }
+  },
+  {
+    "id": "TD-00171",
+    "base_id": "G04-03",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，看來我們對技能時機的理解不太一樣。",
+      "ja": "正直なところ、スキルを使うタイミングについての認識が違うようですね。",
+      "ko": "솔직히 말해서, 스킬 사용 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "พูดตรง ๆ นะ ดูเหมือนเราจะเข้าใจเรื่องจังหวะใช้สกิลต่างกันนะ",
+      "en": "Frankly, apparently we have different ideas about ability timing."
+    }
+  },
+  {
+    "id": "TD-00172",
+    "base_id": "G04-03",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，看來我們對技能時機的理解不太一樣。",
+      "ja": "この試合に限って言えば、スキルを使うタイミングについての認識が違うようですね。",
+      "ko": "이번 경기만 놓고 보면, 스킬 사용 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้าพูดถึงเกมนี้ ดูเหมือนเราจะเข้าใจเรื่องจังหวะใช้สกิลต่างกันนะ",
+      "en": "In this match, apparently we have different ideas about ability timing."
+    }
+  },
+  {
+    "id": "TD-00173",
+    "base_id": "G04-03",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，看來我們對技能時機的理解不太一樣。",
+      "ja": "別の角度から考えると、スキルを使うタイミングについての認識が違うようですね。",
+      "ko": "다른 관점에서 보면, 스킬 사용 타이밍에 대한 이해가 서로 다른 것 같네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ดูเหมือนเราจะเข้าใจเรื่องจังหวะใช้สกิลต่างกันนะ",
+      "en": "Looking at it another way, apparently we have different ideas about ability timing."
+    }
+  },
+  {
+    "id": "TD-00174",
+    "base_id": "G04-04",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "要不要先重新考慮一下技能時機？",
+      "ja": "まずスキルを使うタイミングを見直してみませんか？",
+      "ko": "먼저 스킬 사용 타이밍부터 다시 생각해 볼까요?",
+      "th": "ลองทบทวนเรื่องจังหวะใช้สกิลก่อนดีไหม",
+      "en": "Shall we reconsider ability timing first?"
+    }
+  },
+  {
+    "id": "TD-00175",
+    "base_id": "G04-04",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，要不要先重新考慮一下技能時機？",
+      "ja": "正直なところ、まずスキルを使うタイミングを見直してみませんか？",
+      "ko": "솔직히 말해서, 먼저 스킬 사용 타이밍부터 다시 생각해 볼까요?",
+      "th": "พูดตรง ๆ นะ ลองทบทวนเรื่องจังหวะใช้สกิลก่อนดีไหม",
+      "en": "Frankly, shall we reconsider ability timing first?"
+    }
+  },
+  {
+    "id": "TD-00176",
+    "base_id": "G04-04",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，要不要先重新考慮一下技能時機？",
+      "ja": "この試合に限って言えば、まずスキルを使うタイミングを見直してみませんか？",
+      "ko": "이번 경기만 놓고 보면, 먼저 스킬 사용 타이밍부터 다시 생각해 볼까요?",
+      "th": "ถ้าพูดถึงเกมนี้ ลองทบทวนเรื่องจังหวะใช้สกิลก่อนดีไหม",
+      "en": "In this match, shall we reconsider ability timing first?"
+    }
+  },
+  {
+    "id": "TD-00177",
+    "base_id": "G04-04",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，要不要先重新考慮一下技能時機？",
+      "ja": "別の角度から考えると、まずスキルを使うタイミングを見直してみませんか？",
+      "ko": "다른 관점에서 보면, 먼저 스킬 사용 타이밍부터 다시 생각해 볼까요?",
+      "th": "ถ้ามองอีกมุมหนึ่ง ลองทบทวนเรื่องจังหวะใช้สกิลก่อนดีไหม",
+      "en": "Looking at it another way, shall we reconsider ability timing first?"
+    }
+  },
+  {
+    "id": "TD-00178",
+    "base_id": "G04-05",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "光靠自信可改善不了技能時機。",
+      "ja": "自信だけではスキルを使うタイミングは改善しませんよ。",
+      "ko": "자신감만으로는 스킬 사용 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะใช้สกิลดีขึ้นหรอกนะ",
+      "en": "Confidence alone won't improve ability timing."
+    }
+  },
+  {
+    "id": "TD-00179",
+    "base_id": "G04-05",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，光靠自信可改善不了技能時機。",
+      "ja": "正直なところ、自信だけではスキルを使うタイミングは改善しませんよ。",
+      "ko": "솔직히 말해서, 자신감만으로는 스킬 사용 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "พูดตรง ๆ นะ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะใช้สกิลดีขึ้นหรอกนะ",
+      "en": "Frankly, confidence alone won't improve ability timing."
+    }
+  },
+  {
+    "id": "TD-00180",
+    "base_id": "G04-05",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，光靠自信可改善不了技能時機。",
+      "ja": "この試合に限って言えば、自信だけではスキルを使うタイミングは改善しませんよ。",
+      "ko": "이번 경기만 놓고 보면, 자신감만으로는 스킬 사용 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "ถ้าพูดถึงเกมนี้ ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะใช้สกิลดีขึ้นหรอกนะ",
+      "en": "In this match, confidence alone won't improve ability timing."
+    }
+  },
+  {
+    "id": "TD-00181",
+    "base_id": "G04-05",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "辛辣",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "辛辣"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，光靠自信可改善不了技能時機。",
+      "ja": "別の角度から考えると、自信だけではスキルを使うタイミングは改善しませんよ。",
+      "ko": "다른 관점에서 보면, 자신감만으로는 스킬 사용 타이밍이든 뭐든 나아지지 않아요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ความมั่นใจอย่างเดียวไม่ได้ช่วยให้จังหวะใช้สกิลดีขึ้นหรอกนะ",
+      "en": "Looking at it another way, confidence alone won't improve ability timing."
+    }
+  },
+  {
+    "id": "TD-00182",
+    "base_id": "G04-06",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "比起爭論，我更想改善技能時機。",
+      "ja": "言い争うよりスキルを使うタイミングを改善したいですね。",
+      "ko": "말싸움보다는 스킬 사용 타이밍 개선에 집중하고 싶네요.",
+      "th": "แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะใช้สกิลมากกว่า",
+      "en": "I'd rather improve ability timing than argue."
+    }
+  },
+  {
+    "id": "TD-00183",
+    "base_id": "G04-06",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，比起爭論，我更想改善技能時機。",
+      "ja": "正直なところ、言い争うよりスキルを使うタイミングを改善したいですね。",
+      "ko": "솔직히 말해서, 말싸움보다는 스킬 사용 타이밍 개선에 집중하고 싶네요.",
+      "th": "พูดตรง ๆ นะ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะใช้สกิลมากกว่า",
+      "en": "Frankly, i'd rather improve ability timing than argue."
+    }
+  },
+  {
+    "id": "TD-00184",
+    "base_id": "G04-06",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，比起爭論，我更想改善技能時機。",
+      "ja": "この試合に限って言えば、言い争うよりスキルを使うタイミングを改善したいですね。",
+      "ko": "이번 경기만 놓고 보면, 말싸움보다는 스킬 사용 타이밍 개선에 집중하고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะใช้สกิลมากกว่า",
+      "en": "In this match, i'd rather improve ability timing than argue."
+    }
+  },
+  {
+    "id": "TD-00185",
+    "base_id": "G04-06",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "理性",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "理性"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，比起爭論，我更想改善技能時機。",
+      "ja": "別の角度から考えると、言い争うよりスキルを使うタイミングを改善したいですね。",
+      "ko": "다른 관점에서 보면, 말싸움보다는 스킬 사용 타이밍 개선에 집중하고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง แทนที่จะเถียงกัน อยากปรับปรุงเรื่องจังหวะใช้สกิลมากกว่า",
+      "en": "Looking at it another way, i'd rather improve ability timing than argue."
+    }
+  },
+  {
+    "id": "TD-00186",
+    "base_id": "G04-07",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "希望下次的技能時機能更有說服力。",
+      "ja": "次はスキルを使うタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "다음에는 스킬 사용 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "หวังว่าครั้งหน้าจะทำเรื่องจังหวะใช้สกิลได้ดีกว่านี้นะ",
+      "en": "Hopefully next time we'll see more convincing ability timing."
+    }
+  },
+  {
+    "id": "TD-00187",
+    "base_id": "G04-07",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，希望下次的技能時機能更有說服力。",
+      "ja": "正直なところ、次はスキルを使うタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "솔직히 말해서, 다음에는 스킬 사용 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ หวังว่าครั้งหน้าจะทำเรื่องจังหวะใช้สกิลได้ดีกว่านี้นะ",
+      "en": "Frankly, hopefully next time we'll see more convincing ability timing."
+    }
+  },
+  {
+    "id": "TD-00188",
+    "base_id": "G04-07",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，希望下次的技能時機能更有說服力。",
+      "ja": "この試合に限って言えば、次はスキルを使うタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "이번 경기만 놓고 보면, 다음에는 스킬 사용 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ หวังว่าครั้งหน้าจะทำเรื่องจังหวะใช้สกิลได้ดีกว่านี้นะ",
+      "en": "In this match, hopefully next time we'll see more convincing ability timing."
+    }
+  },
+  {
+    "id": "TD-00189",
+    "base_id": "G04-07",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "冷淡",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "冷淡"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，希望下次的技能時機能更有說服力。",
+      "ja": "別の角度から考えると、次はスキルを使うタイミングでもう少し説得力を見せてほしいですね。",
+      "ko": "다른 관점에서 보면, 다음에는 스킬 사용 타이밍에서 좀 더 설득력 있는 모습을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง หวังว่าครั้งหน้าจะทำเรื่องจังหวะใช้สกิลได้ดีกว่านี้นะ",
+      "en": "Looking at it another way, hopefully next time we'll see more convincing ability timing."
+    }
+  },
+  {
+    "id": "TD-00190",
+    "base_id": "G04-08",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "技能時機似乎不是我們今天的強項。",
+      "ja": "今日はスキルを使うタイミングが得意とは言えなさそうですね。",
+      "ko": "오늘은 스킬 사용 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "วันนี้ดูเหมือนจังหวะใช้สกิลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Apparently ability timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00191",
+    "base_id": "G04-08",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，技能時機似乎不是我們今天的強項。",
+      "ja": "正直なところ、今日はスキルを使うタイミングが得意とは言えなさそうですね。",
+      "ko": "솔직히 말해서, 오늘은 스킬 사용 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "พูดตรง ๆ นะ วันนี้ดูเหมือนจังหวะใช้สกิลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Frankly, apparently ability timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00192",
+    "base_id": "G04-08",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，技能時機似乎不是我們今天的強項。",
+      "ja": "この試合に限って言えば、今日はスキルを使うタイミングが得意とは言えなさそうですね。",
+      "ko": "이번 경기만 놓고 보면, 오늘은 스킬 사용 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้าพูดถึงเกมนี้ วันนี้ดูเหมือนจังหวะใช้สกิลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "In this match, apparently ability timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00193",
+    "base_id": "G04-08",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "幽默",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "幽默"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，技能時機似乎不是我們今天的強項。",
+      "ja": "別の角度から考えると、今日はスキルを使うタイミングが得意とは言えなさそうですね。",
+      "ko": "다른 관점에서 보면, 오늘은 스킬 사용 타이밍이 우리 강점이라고 하긴 어렵겠네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง วันนี้ดูเหมือนจังหวะใช้สกิลจะไม่ใช่จุดแข็งของเรานะ",
+      "en": "Looking at it another way, apparently ability timing isn't our strong suit today."
+    }
+  },
+  {
+    "id": "TD-00194",
+    "base_id": "G04-09",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "先把技能時機做好，再談其他的吧。",
+      "ja": "まずスキルを使うタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "먼저 스킬 사용 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ทำเรื่องจังหวะใช้สกิลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Let's get ability timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00195",
+    "base_id": "G04-09",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，先把技能時機做好，再談其他的吧。",
+      "ja": "正直なところ、まずスキルを使うタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "솔직히 말해서, 먼저 스킬 사용 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "พูดตรง ๆ นะ ทำเรื่องจังหวะใช้สกิลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Frankly, let's get ability timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00196",
+    "base_id": "G04-09",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，先把技能時機做好，再談其他的吧。",
+      "ja": "この試合に限って言えば、まずスキルを使うタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "이번 경기만 놓고 보면, 먼저 스킬 사용 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้าพูดถึงเกมนี้ ทำเรื่องจังหวะใช้สกิลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "In this match, let's get ability timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00197",
+    "base_id": "G04-09",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，先把技能時機做好，再談其他的吧。",
+      "ja": "別の角度から考えると、まずスキルを使うタイミングをしっかりやってから、他の話をしましょう。",
+      "ko": "다른 관점에서 보면, 먼저 스킬 사용 타이밍부터 제대로 하고 다른 얘기를 하죠.",
+      "th": "ถ้ามองอีกมุมหนึ่ง ทำเรื่องจังหวะใช้สกิลให้ดีก่อน แล้วค่อยคุยเรื่องอื่นเถอะ",
+      "en": "Looking at it another way, let's get ability timing right before discussing anything else."
+    }
+  },
+  {
+    "id": "TD-00198",
+    "base_id": "G04-10",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "這就是我們的技能時機嗎？真有意思。",
+      "ja": "これが私たちのスキルを使うタイミングですか。面白いですね。",
+      "ko": "이게 우리 팀의 스킬 사용 타이밍인가요? 흥미롭네요.",
+      "th": "นี่คือจังหวะใช้สกิลของทีมเราสินะ น่าสนใจดี",
+      "en": "So this is our ability timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00199",
+    "base_id": "G04-10",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，這就是我們的技能時機嗎？真有意思。",
+      "ja": "正直なところ、これが私たちのスキルを使うタイミングですか。面白いですね。",
+      "ko": "솔직히 말해서, 이게 우리 팀의 스킬 사용 타이밍인가요? 흥미롭네요.",
+      "th": "พูดตรง ๆ นะ นี่คือจังหวะใช้สกิลของทีมเราสินะ น่าสนใจดี",
+      "en": "Frankly, so this is our ability timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00200",
+    "base_id": "G04-10",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，這就是我們的技能時機嗎？真有意思。",
+      "ja": "この試合に限って言えば、これが私たちのスキルを使うタイミングですか。面白いですね。",
+      "ko": "이번 경기만 놓고 보면, 이게 우리 팀의 스킬 사용 타이밍인가요? 흥미롭네요.",
+      "th": "ถ้าพูดถึงเกมนี้ นี่คือจังหวะใช้สกิลของทีมเราสินะ น่าสนใจดี",
+      "en": "In this match, so this is our ability timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00201",
+    "base_id": "G04-10",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "反諷",
+    "intensity": 3,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "反諷"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，這就是我們的技能時機嗎？真有意思。",
+      "ja": "別の角度から考えると、これが私たちのスキルを使うタイミングですか。面白いですね。",
+      "ko": "다른 관점에서 보면, 이게 우리 팀의 스킬 사용 타이밍인가요? 흥미롭네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง นี่คือจังหวะใช้สกิลของทีมเราสินะ น่าสนใจดี",
+      "en": "Looking at it another way, so this is our ability timing? Interesting."
+    }
+  },
+  {
+    "id": "TD-00202",
+    "base_id": "G04-11",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "技能時機需要的是行動，不是藉口。",
+      "ja": "スキルを使うタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "스킬 사용 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "เรื่องจังหวะใช้สกิลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "What ability timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00203",
+    "base_id": "G04-11",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，技能時機需要的是行動，不是藉口。",
+      "ja": "正直なところ、スキルを使うタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "솔직히 말해서, 스킬 사용 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "พูดตรง ๆ นะ เรื่องจังหวะใช้สกิลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Frankly, what ability timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00204",
+    "base_id": "G04-11",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，技能時機需要的是行動，不是藉口。",
+      "ja": "この試合に限って言えば、スキルを使うタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "이번 경기만 놓고 보면, 스킬 사용 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้าพูดถึงเกมนี้ เรื่องจังหวะใช้สกิลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "In this match, what ability timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00205",
+    "base_id": "G04-11",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "直接",
+    "intensity": 2,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "直接"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，技能時機需要的是行動，不是藉口。",
+      "ja": "別の角度から考えると、スキルを使うタイミングに必要なのは行動であって、言い訳ではありません。",
+      "ko": "다른 관점에서 보면, 스킬 사용 타이밍에 필요한 건 행동이지 변명이 아니에요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง เรื่องจังหวะใช้สกิลต้องใช้การลงมือทำ ไม่ใช่ข้ออ้าง",
+      "en": "Looking at it another way, what ability timing needs is action, not excuses."
+    }
+  },
+  {
+    "id": "TD-00206",
+    "base_id": "G04-12",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_base",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "我想看看更有效的技能時機。",
+      "ja": "もっと効果的なスキルを使うタイミングを見たいですね。",
+      "ko": "좀 더 효과적인 스킬 사용 타이밍을 보고 싶네요.",
+      "th": "อยากเห็นจังหวะใช้สกิลที่ได้ผลกว่านี้นะ",
+      "en": "I'd like to see more effective ability timing."
+    }
+  },
+  {
+    "id": "TD-00207",
+    "base_id": "G04-12",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "說真的，我想看看更有效的技能時機。",
+      "ja": "正直なところ、もっと効果的なスキルを使うタイミングを見たいですね。",
+      "ko": "솔직히 말해서, 좀 더 효과적인 스킬 사용 타이밍을 보고 싶네요.",
+      "th": "พูดตรง ๆ นะ อยากเห็นจังหวะใช้สกิลที่ได้ผลกว่านี้นะ",
+      "en": "Frankly, i'd like to see more effective ability timing."
+    }
+  },
+  {
+    "id": "TD-00208",
+    "base_id": "G04-12",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "就這場而言，我想看看更有效的技能時機。",
+      "ja": "この試合に限って言えば、もっと効果的なスキルを使うタイミングを見たいですね。",
+      "ko": "이번 경기만 놓고 보면, 좀 더 효과적인 스킬 사용 타이밍을 보고 싶네요.",
+      "th": "ถ้าพูดถึงเกมนี้ อยากเห็นจังหวะใช้สกิลที่ได้ผลกว่านี้นะ",
+      "en": "In this match, i'd like to see more effective ability timing."
+    }
+  },
+  {
+    "id": "TD-00209",
+    "base_id": "G04-12",
+    "category": "遊戲情境",
+    "scenario": "技能時機",
+    "tone": "委婉",
+    "intensity": 1,
+    "contains_profanity": false,
+    "keywords": [
+      "技能時機",
+      "遊戲",
+      "不帶髒字",
+      "委婉"
+    ],
+    "source_type": "template_variant",
+    "review_status": "unverified",
+    "translations": {
+      "zh-Hant": "換個角度想，我想看看更有效的技能時機。",
+      "ja": "別の角度から考えると、もっと効果的なスキルを使うタイミングを見たいですね。",
+      "ko": "다른 관점에서 보면, 좀 더 효과적인 스킬 사용 타이밍을 보고 싶네요.",
+      "th": "ถ้ามองอีกมุมหนึ่ง อยากเห็นจังหวะใช้สกิลที่ได้ผลกว่านี้นะ",
+      "en": "Looking at it another way, i'd like to see more effective ability timing."
+    }
+  }
+]
