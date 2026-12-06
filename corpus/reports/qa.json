@@ -1,89 +1,89 @@
 {
- "builtAt": "2026-12-05T16:51:05.113Z",
+ "builtAt": "2026-12-06T12:21:38.745Z",
  "totals": {
-  "canonical": 1001,
-  "authored": 504,
+  "canonical": 1871,
+  "authored": 1374,
   "legacy": 497,
-  "variants": 4357,
+  "variants": 7745,
   "legacyPrefixVariants": 7200,
   "notes": 174
  },
  "coverage": {
   "zh-Hant": {
-   "phrases": 1001,
+   "phrases": 1871,
    "variants": 0,
    "notes": 22,
    "status": {
-    "draft": 504,
+    "draft": 1374,
     "legacy-unverified": 497
    }
   },
   "ja": {
-   "phrases": 1001,
-   "variants": 2154,
+   "phrases": 1871,
+   "variants": 2585,
    "notes": 50,
    "status": {
-    "draft": 504,
+    "draft": 1374,
     "legacy-unverified": 497
    }
   },
   "ko": {
-   "phrases": 1001,
-   "variants": 2270,
+   "phrases": 1871,
+   "variants": 2696,
    "notes": 57,
    "status": {
-    "draft": 504,
+    "draft": 1374,
     "legacy-unverified": 497
    }
   },
   "en": {
-   "phrases": 1001,
-   "variants": 2270,
+   "phrases": 1871,
+   "variants": 2720,
    "notes": 27,
    "status": {
-    "draft": 504,
+    "draft": 1374,
     "legacy-unverified": 497
    }
   },
   "th": {
-   "phrases": 1001,
-   "variants": 1855,
+   "phrases": 1871,
+   "variants": 2264,
    "notes": 3,
    "status": {
-    "draft": 504,
+    "draft": 1374,
     "legacy-unverified": 497
    }
   },
   "vi": {
-   "phrases": 504,
-   "variants": 427,
+   "phrases": 1374,
+   "variants": 838,
    "notes": 5,
    "status": {
-    "draft": 504
+    "draft": 1374
    }
   },
   "id": {
-   "phrases": 504,
-   "variants": 433,
+   "phrases": 1374,
+   "variants": 841,
    "notes": 9,
    "status": {
-    "draft": 504
+    "draft": 1374
    }
   },
   "zh-Hans": {
-   "phrases": 1001,
+   "phrases": 1871,
    "variants": 0,
    "notes": 0,
    "status": {
-    "auto": 1001
+    "auto": 1871
    }
   },
   "yue": {
-   "phrases": 1001,
-   "variants": 0,
+   "phrases": 1871,
+   "variants": 404,
    "notes": 0,
    "status": {
-    "draft": 504,
+    "draft": 1374,
     "legacy-unverified": 497
    }
   },
@@ -188,39 +188,41 @@
  },
  "byDomain": {
   "legacy": 0,
-  "core": 147,
-  "online": 26,
-  "social": 0,
-  "work": 57,
-  "school": 13,
-  "family": 15,
-  "love": 24,
-  "friends": 15,
-  "service": 13,
-  "neighbor": 11,
-  "life": 13,
-  "game": 513,
-  "moba": 40,
-  "fps": 34,
-  "br": 13,
-  "mmo": 12,
-  "fgc": 10,
-  "gacha": 17,
-  "card": 6,
-  "coop": 6,
-  "racing": 5,
-  "stream": 11
+  "core": 207,
+  "online": 81,
+  "social": 60,
+  "work": 107,
+  "school": 27,
+  "family": 27,
+  "love": 49,
+  "friends": 30,
+  "service": 25,
+  "neighbor": 22,
+  "life": 24,
+  "game": 568,
+  "moba": 105,
+  "fps": 94,
+  "br": 48,
+  "mmo": 42,
+  "fgc": 25,
+  "gacha": 52,
+  "card": 18,
+  "coop": 18,
+  "racing": 16,
+  "stream": 46,
+  "ow": 120,
+  "pubg": 60
  },
  "byStyle": {
-  "yinyang": 175,
-  "humor": 133,
-  "direct": 124,
-  "cold": 140,
-  "soft": 167,
-  "logic": 106,
-  "elegant": 84,
-  "keigo": 18,
-  "blunt": 54
+  "yinyang": 368,
+  "humor": 309,
+  "direct": 134,
+  "cold": 281,
+  "soft": 176,
+  "logic": 140,
+  "elegant": 147,
+  "blunt": 220,
+  "keigo": 96
  },
  "qa": {
   "exactDupZh": [],

@@ -48,6 +48,8 @@
     "card": { "zh": "卡牌／策略", "order": 27 },
     "coop": { "zh": "合作／生存", "order": 28 },
     "racing": { "zh": "競速／運動遊戲", "order": 29 },
-    "stream": { "zh": "直播與觀眾", "order": 30 }
+    "stream": { "zh": "直播與觀眾", "order": 30 },
+    "ow": { "zh": "OW／鬥陣特攻", "order": 31 },
+    "pubg": { "zh": "PUBG／絕地求生", "order": 32 }
   }
 }
